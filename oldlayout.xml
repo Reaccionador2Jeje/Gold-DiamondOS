@@ -156,6 +156,8 @@ Your sources have been sync'd successfully.
            revision="refs/heads/chromeos-2.6.38" />
   <project path="src/third_party/flimflam"
            name="chromiumos/platform/flimflam" />
+  <project path="src/third_party/xf86-input-cmt"
+           name="chromiumos/third_party/xf86-input-cmt" />
   <project path="src/third_party/xf86-input-synaptics"
            name="chromiumos/third_party/xf86-input-synaptics" />
   <project path="src/third_party/u-boot/files"
