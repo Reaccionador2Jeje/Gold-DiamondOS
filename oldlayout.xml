@@ -203,6 +203,9 @@ Your sources have been sync'd successfully.
            revision="refs/heads/master" />
   <project path="chromium/src/build/util/support" name="chromium/support"
            revision="refs/heads/master" />
+  <project path="src/third_party/protofiles"
+           name="chromium/src/chrome/browser/policy/proto"
+           revision="refs/heads/master" />
   <project path="chromium/src/chrome/test/data/extensions/api_te/permissions/nacl_enabled/bin"
            name="native_client/src/native_client/tests/prebuilt"
            revision="refs/heads/master" />
