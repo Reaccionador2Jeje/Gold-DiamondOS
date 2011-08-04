@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAD3//9Xw\u003d",
+        "filename": "oldlayout.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1000032
+      },
+      "writtenOn": "2011-08-04T05:43:16Z",
+      "side": 1,
+      "message": "sorry to nit pick.. but can you group it under src/third_party/ category",
+      "revId": "0906f2b73ee35dd01c0cd4df79af81c837c88ae0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAD3//9Xk\u003d",
+        "filename": "oldlayout.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1000032
+      },
+      "writtenOn": "2011-08-04T05:43:16Z",
+      "side": 1,
+      "message": "You want to be just above this project.",
+      "revId": "0906f2b73ee35dd01c0cd4df79af81c837c88ae0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
