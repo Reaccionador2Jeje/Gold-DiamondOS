@@ -18,6 +18,10 @@ Your sources have been sync'd successfully.
     <copyfile src="LICENSE" dest="LICENSE" />
   </project>
   <project path="src/platform/acpi" name="chromiumos/platform/acpi" />
+  <project path="src/third_party/alsa-lib"
+           name="chromiumos/third_party/alsa-lib"/>
+  <project path="src/third_party/alsa-utils"
+           name="chromiumos/third_party/alsa-utils"/>
   <project path="src/platform/assets" name="chromiumos/platform/assets" />
   <project path="src/platform/autox" name="chromiumos/platform/autox" />
   <project path="src/platform/bootstat" name="chromiumos/platform/bootstat" />
