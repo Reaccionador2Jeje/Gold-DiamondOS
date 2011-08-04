@@ -137,6 +137,10 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/ply-image" />
   <project path="src/third_party/seabios"
            name="chromiumos/third_party/seabios" />
+  <project path="src/third_party/alsa-utils"
+           name="chromiumos/third_party/alsa-utils"/>
+  <project path="src/third_party/alsa-lib"
+           name="chromiumos/third_party/alsa-lib"/>
 
   <project path="src/overlays"
            name="chromiumos/overlays/board-overlays" />
