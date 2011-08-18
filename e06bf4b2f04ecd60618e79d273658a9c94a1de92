@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAEH//9xE\u003d",
+        "filename": "oldlayout.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 1000032
+      },
+      "writtenOn": "2011-08-18T00:05:57Z",
+      "side": 1,
+      "message": "remove whitespace",
+      "revId": "e06bf4b2f04ecd60618e79d273658a9c94a1de92",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
