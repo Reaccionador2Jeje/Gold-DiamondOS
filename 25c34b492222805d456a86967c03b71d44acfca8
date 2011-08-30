@@ -1,0 +1,7 @@
+Code-Review+2: Vadim Bendebury <vbendeb@chromium.org>
+Verified+1: Simon Glass <sjg@chromium.org>
+Submitted-by: Simon Glass <sjg@chromium.org>
+Submitted-at: Tue, 30 Aug 2011 13:00:38 -0700
+Reviewed-on: http://gerrit.chromium.org/gerrit/6905
+Project: chromiumos/manifest
+Branch: refs/heads/master
