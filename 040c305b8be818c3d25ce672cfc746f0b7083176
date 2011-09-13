@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAFX///hs\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000071
+      },
+      "writtenOn": "2011-09-13T18:52:51Z",
+      "side": 1,
+      "message": "Make sure you test this by running repo sync with the new manifest before submitting.",
+      "revId": "040c305b8be818c3d25ce672cfc746f0b7083176",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
