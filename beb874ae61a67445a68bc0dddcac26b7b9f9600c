@@ -1,0 +1,8 @@
+Code-Review+2: Anush Elangovan <anush@google.com>
+Commit-Ready+1: Mandeep Singh Baines <msb@chromium.org>
+Verified+1: Mandeep Singh Baines <msb@chromium.org>
+Submitted-by: Mandeep Singh Baines <msb@chromium.org>
+Submitted-at: Fri, 21 Oct 2011 10:10:42 -0700
+Reviewed-on: http://gerrit.chromium.org/gerrit/10468
+Project: chromiumos/manifest
+Branch: refs/heads/master
