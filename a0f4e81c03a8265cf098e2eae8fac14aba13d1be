@@ -1,0 +1,8 @@
+Change-Id: Ia0f4e81c03a8265cf098e2eae8fac14aba13d1be
+Code-Review+2: Todd Broch <tbroch@chromium.org>
+Verified+1: Todd Broch <tbroch@chromium.org>
+Submitted-by: Todd Broch <tbroch@chromium.org>
+Submitted-at: Tue, 16 Aug 2011 11:57:16 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/6090
+Project: chromiumos/manifest
+Branch: refs/heads/master

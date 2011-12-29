@@ -1,0 +1,8 @@
+Change-Id: If132507dd96e58a5aa3b5cfbd0721c6ea3144666
+Code-Review+2: Chris Masone <cmasone@chromium.org>
+Verified+1: Anush Elangovan <anush@chromium.org>
+Submitted-by: Anush Elangovan <anush@chromium.org>
+Submitted-at: Tue, 07 Jun 2011 22:06:41 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/2280
+Project: chromiumos/manifest
+Branch: refs/heads/master

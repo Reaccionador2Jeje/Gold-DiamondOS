@@ -1,0 +1,8 @@
+Change-Id: I79c7a9ca340b91d150962228482a8dc4dc7c8d63
+Code-Review+2: Daniel Kurtz <djkurtz@chromium.org>
+Verified+1: Andrew de los Reyes <adlr@chromium.org>
+Submitted-by: Andrew de los Reyes <adlr@chromium.org>
+Submitted-at: Tue, 21 Jun 2011 07:45:10 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/2882
+Project: chromiumos/manifest
+Branch: refs/heads/master
