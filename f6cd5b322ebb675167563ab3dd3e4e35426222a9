@@ -1,0 +1,8 @@
+Commit-Ready+1: Walter Murphy <wmurphy@google.com>
+Verified+1: Walter Murphy <wmurphy@google.com>
+Code-Review+2: Katie Roberts-Hoffman <katierh@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Fri, 17 Feb 2012 17:10:02 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/16204
+Project: chromiumos/manifest
+Branch: refs/heads/master
