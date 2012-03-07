@@ -1,0 +1,9 @@
+Commit-Ready+1: Vadim Bendebury <vbendeb@chromium.org>
+Verified+1: Vadim Bendebury <vbendeb@chromium.org>
+Code-Review+2: David James <davidjames@chromium.org>
+Code-Review+1: Gabe Black (Do Not Use) <gabeblack@google.com>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Wed, 07 Mar 2012 10:52:39 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/17463
+Project: chromiumos/manifest
+Branch: refs/heads/master
