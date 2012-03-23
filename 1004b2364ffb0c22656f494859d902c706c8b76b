@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAHn//Ma0\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2012-03-23T21:16:51Z",
+      "side": 1,
+      "message": "s/obsolte/obsolete/",
+      "revId": "1004b2364ffb0c22656f494859d902c706c8b76b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
