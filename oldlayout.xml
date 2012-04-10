@@ -40,7 +40,6 @@ Your sources have been sync'd successfully.
            name="chromiumos/platform/crostestutils" />
   <project path="src/platform/cryptohome"
            name="chromiumos/platform/cryptohome" />
-  <project path="src/platform/dbusfuzz" name="chromiumos/platform/dbusfuzz" />
   <project path="src/platform/debugd" name="chromiumos/platform/debugd" />
   <project path="src/platform/dev" name="chromiumos/platform/dev-util" />
   <project path="src/platform/dump-syms" name="chromiumos/platform/dump-syms" />
@@ -110,6 +109,8 @@ Your sources have been sync'd successfully.
   <project path="src/platform/vpd" name="chromiumos/platform/vpd" />
   <project path="src/platform/vpn-manager"
            name="chromiumos/platform/vpn-manager" />
+  <project path="src/platform/window_manager"
+           name="chromiumos/platform/window_manager" />
   <project path="src/platform/workarounds"
            name="chromiumos/platform/workarounds" />
   <project path="src/platform/xf86-input-cmt"
@@ -147,8 +148,6 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/khronos" />
   <project path="src/third_party/ktop"
            name="chromiumos/third_party/ktop" />
-  <project path="src/third_party/leveldb"
-           name="chromiumos/third_party/leveldb" />
   <project path="src/third_party/libscrypt"
            name="chromiumos/third_party/libscrypt" />
   <project path="src/third_party/libc-bench"
@@ -201,7 +200,7 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/trousers" />
   <project path="src/third_party/kernel/files"
            name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-3.2" />
+           revision="refs/heads/chromeos-3.0" />
   <project path="src/third_party/kernel-next"
            name="chromiumos/third_party/kernel-next"
            revision="refs/heads/chromeos-3.2" />
@@ -219,7 +218,7 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/xf86-input-synaptics" />
   <project path="src/third_party/u-boot/files"
            name="chromiumos/third_party/u-boot"
-           revision="refs/heads/chromeos-v2011.06" />
+           revision="refs/heads/chromeos-v2011.12" />
   <project path="src/third_party/wpa_supplicant"
            name="chromiumos/third_party/hostap" />
   <project path="src/third_party/portage"
@@ -256,6 +255,9 @@ Your sources have been sync'd successfully.
            revision="refs/heads/master" />
   <project path="chromium/src/tools/page_cycler/acid3"
            name="chromium/deps/acid3"
+           revision="refs/heads/master" />
+  <project path="chromium/src/third_party/ffmpeg"
+           name="chromium/deps/ffmpeg"
            revision="refs/heads/master" />
   <project path="chromium/src/third_party/flac"
            name="chromium/deps/flac"
@@ -316,12 +318,6 @@ Your sources have been sync'd successfully.
            revision="refs/heads/master" />
   <project path="chromium/src/build/util/support"
            name="chromium/support"
-           revision="refs/heads/master" />
-  <project path="chromium/src/third_party/ffmpeg"
-           name="chromium/third_party/ffmpeg"
-           revision="refs/heads/master" />
-  <project path="chromium/src/tools/deps2git"
-           name="chromium/tools/deps2git"
            revision="refs/heads/master" />
   <project path="chromium/src/third_party/WebKit"
            name="external/WebKit_trimmed"
@@ -432,7 +428,7 @@ Your sources have been sync'd successfully.
            name="external/v8-i18n"
            revision="refs/heads/master" />
   <project path="chromium/src/third_party/webrtc"
-           name="external/webrtc/stable/src"
+           name="external/webrtc/src"
            revision="refs/heads/master" />
   <project path="chromium/src/native_client"
            name="native_client/src/native_client"
