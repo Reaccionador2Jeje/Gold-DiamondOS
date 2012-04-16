@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAKn///ZA\u003d",
+        "filename": "oldlayout.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2012-04-16T20:34:21Z",
+      "side": 1,
+      "message": "no tabs",
+      "revId": "a9cc72ae9f88819c65f1b94485736f212c2f74ab",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
