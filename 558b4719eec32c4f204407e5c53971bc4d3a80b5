@@ -1,0 +1,8 @@
+Code-Review+2: Hung-Te Lin <hungte@chromium.org>
+Commit-Ready+1: Tammo Spalink <tammo@chromium.org>
+Verified+1: Tammo Spalink <tammo@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Mon, 07 May 2012 21:21:48 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/21951
+Project: chromiumos/manifest
+Branch: refs/heads/master
