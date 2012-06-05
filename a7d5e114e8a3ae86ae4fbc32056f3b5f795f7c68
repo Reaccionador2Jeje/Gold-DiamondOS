@@ -1,0 +1,8 @@
+Code-Review+2: Anush Elangovan <anush@google.com>
+Commit-Ready+1: Olof Johansson <olofj@chromium.org>
+Verified+1: Olof Johansson <olofj@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Mon, 04 Jun 2012 20:01:45 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/24447
+Project: chromiumos/manifest
+Branch: refs/heads/master
