@@ -1,0 +1,10 @@
+Commit-Ready+1: Daniel Kurtz <djkurtz@chromium.org>
+Code-Review+2: Daniel Kurtz <djkurtz@chromium.org>
+Verified+1: Daniel Kurtz <djkurtz@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Code-Review+1: Chung-yih Wang <cywang@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Wed, 13 Jun 2012 16:25:29 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/25197
+Project: chromiumos/manifest
+Branch: refs/heads/master
