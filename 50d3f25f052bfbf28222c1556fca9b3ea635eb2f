@@ -1,0 +1,8 @@
+Commit-Ready+1: Mike Frysinger <vapier@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Fri, 15 Jun 2012 21:50:29 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/25260
+Project: chromiumos/manifest
+Branch: refs/heads/master
