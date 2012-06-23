@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAALH//5FM\u003d",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2012-06-23T02:20:49Z",
+      "side": 1,
+      "message": "shouldn\u0027t that be \"profiling\" ?\n\ni\u0027m assuming you\u0027re submitting an update to the internal manifest too ...",
+      "revId": "ff9c2e50bf1c098430c0299748f4f9d06d8b16f8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
