@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAALH//2eU\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2012-06-27T17:42:18Z",
+      "side": 1,
+      "message": "Can you check whether cros_workon still works and adds repositories to the local_manifest appropriately? Right now it\u0027s hardcoded to checking the value of the manifest.xml symlink, which seems would no longer work with your change...",
+      "revId": "5fe4fbda861d9783f7804c756d39e0d0f0631ee5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
