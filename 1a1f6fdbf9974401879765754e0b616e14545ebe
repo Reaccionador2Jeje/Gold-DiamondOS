@@ -1,0 +1,8 @@
+Code-Review+2: Satoru Takabayashi <satorux@chromium.org>
+Commit-Ready+1: Mike Frysinger <vapier@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Wed, 27 Jun 2012 16:50:48 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/26277
+Project: chromiumos/manifest
+Branch: refs/heads/master
