@@ -7,7 +7,9 @@
            remote="cros" sync-j="8" />
 
   <notice>
-Your sources have been sync'd successfully.
+minilayout.xml is no longer supported, nor expected to fully
+work.  Please run loman --upgrade-minilayout ; that will convert
+your existing checkout to the new minilayout workflow.
   </notice>
 
   <project path="src/repohooks" name="chromiumos/repohooks" />
