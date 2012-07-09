@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAALn//8H0\u003d",
+        "filename": "minilayout.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000001
+      },
+      "writtenOn": "2012-07-09T17:02:27Z",
+      "side": 1,
+      "message": "may help if we provided an example here .. \"repo init -u .. -g minilayout\"  ?\n\nAnd also a date when this .xml will be deleted in favor of -g",
+      "revId": "a8ed8fec3a3f9e18ee5f5b3547b5c4d45c9e8019",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
