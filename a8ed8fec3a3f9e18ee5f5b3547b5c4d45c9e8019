@@ -16,6 +16,24 @@
       "revId": "a8ed8fec3a3f9e18ee5f5b3547b5c4d45c9e8019",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAALn//7wk\u003d",
+        "filename": "minilayout.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2012-07-10T15:24:13Z",
+      "side": 1,
+      "message": "I\u0027d actually prefer people do the loman upgrade over the repo init; to see this message, they already have a minilayout checkout; loman upgrades transparently.\n\nA repo init mostly works, but current repo (v1.9.4) has some reinit issues that make that undesirable for users to invoke it directly.\n\nEither way, doc updates are intended after this CL lands.\n\nWill sort out a date for removal also.",
+      "parentUuid": "AAAALn//8H0\u003d",
+      "revId": "a8ed8fec3a3f9e18ee5f5b3547b5c4d45c9e8019",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
