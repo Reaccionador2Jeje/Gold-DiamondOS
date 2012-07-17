@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAALn//1Qk\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2012-07-17T17:08:14Z",
+      "side": 1,
+      "message": "This should have the following at the bottom:\n\nChange-Id: I8578967f42c6199c3d32525c2572bd35b3742018\n\nAlso, could you add the usual BUG\u003d and TEST\u003d to your commit?",
+      "revId": "8578967f42c6199c3d32525c2572bd35b3742018",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
