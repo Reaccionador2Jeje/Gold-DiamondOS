@@ -3,6 +3,16 @@ Code-Review+2: Anush Elangovan <anush@google.com>
 Commit-Ready+1: Mandeep Singh Baines <msb@chromium.org>
 Verified+1: Mandeep Singh Baines <msb@chromium.org>
 Submitted-by: Mandeep Singh Baines <msb@chromium.org>
+Submitted-at: Fri, 21 Oct 2011 10:10:42 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/10468
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Ib8012bb7f9fcac4015f59fa582b453ed08e77c35
+Code-Review+2: Anush Elangovan <anush@google.com>
+Commit-Ready+1: Mandeep Singh Baines <msb@chromium.org>
+Verified+1: Mandeep Singh Baines <msb@chromium.org>
+Submitted-by: Mandeep Singh Baines <msb@chromium.org>
 Submitted-at: Fri, 21 Oct 2011 09:10:42 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/10468
 Project: chromiumos/manifest

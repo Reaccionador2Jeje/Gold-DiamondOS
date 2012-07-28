@@ -1,0 +1,8 @@
+Change-Id: I5c47fd05e543ac83f79226ff146bbb6922beaf1c
+Verified+1: Ben Chan <benchan@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Ben Chan <benchan@chromium.org>
+Submitted-at: Thu, 24 May 2012 20:54:41 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/23598
+Project: chromiumos/manifest
+Branch: refs/heads/release-R20-2268.B

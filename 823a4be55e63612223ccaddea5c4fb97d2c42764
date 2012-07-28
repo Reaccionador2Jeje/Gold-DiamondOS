@@ -1,0 +1,9 @@
+Change-Id: I81bacfcbb4c562ae6462dfba2b89eceeb560e445
+Commit-Ready+1: Dennis Kempin <denniskempin@chromium.org>
+Code-Review+2: Dennis Kempin <denniskempin@chromium.org>
+Verified+1: Dennis Kempin <denniskempin@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Thu, 14 Jun 2012 15:27:35 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/25230
+Project: chromiumos/manifest
+Branch: refs/heads/master

@@ -1,0 +1,9 @@
+Change-Id: I33b0b498b4f32268acf9b2cc1bec0929b4fc96fd
+Code-Review+2: David James <davidjames@chromium.org>
+Code-Review+1: asharif <asharif@chromium.org>
+Verified+1: Zdenek Behan <zbehan@chromium.org>
+Submitted-by: Zdenek Behan <zbehan@chromium.org>
+Submitted-at: Tue, 24 Jan 2012 16:45:36 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/14630
+Project: chromiumos/manifest
+Branch: refs/heads/master

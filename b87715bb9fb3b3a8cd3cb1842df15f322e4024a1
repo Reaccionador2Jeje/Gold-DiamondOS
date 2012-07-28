@@ -1,0 +1,8 @@
+Change-Id: Ib87715bb9fb3b3a8cd3cb1842df15f322e4024a1
+Code-Review+2: Brian Harring <ferringb@chromium.org>
+Verified+1: Brian Harring <ferringb@chromium.org>
+Submitted-by: Brian Harring <ferringb@chromium.org>
+Submitted-at: Thu, 10 May 2012 00:12:29 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/22339
+Project: chromiumos/manifest
+Branch: refs/heads/master

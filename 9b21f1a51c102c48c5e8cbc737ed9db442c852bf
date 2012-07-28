@@ -4,6 +4,17 @@ Code-Review+2: Will Drewry <wad@chromium.org>
 Verified+1: Will Drewry <wad@chromium.org>
 Code-Review+2: Chris Sosa <sosa@chromium.org>
 Submitted-by: Will Drewry <wad@chromium.org>
+Submitted-at: Fri, 18 Nov 2011 12:42:30 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/11918
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I9b21f1a51c102c48c5e8cbc737ed9db442c852bf
+Commit-Ready+1: Will Drewry <wad@chromium.org>
+Code-Review+2: Will Drewry <wad@chromium.org>
+Verified+1: Will Drewry <wad@chromium.org>
+Code-Review+2: Chris Sosa <sosa@chromium.org>
+Submitted-by: Will Drewry <wad@chromium.org>
 Submitted-at: Fri, 18 Nov 2011 11:42:30 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/11918
 Project: chromiumos/manifest

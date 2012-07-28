@@ -1,0 +1,9 @@
+Change-Id: I158dacd3b53b6c5ba143d81fe921b69e2734fc31
+Code-Review+2: Elly Jones <ellyjones@chromium.org>
+Commit-Ready+1: Jim Hebert <jimhebert@chromium.org>
+Verified+1: Jim Hebert <jimhebert@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Thu, 26 Jan 2012 10:59:05 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/14888
+Project: chromiumos/manifest
+Branch: refs/heads/master

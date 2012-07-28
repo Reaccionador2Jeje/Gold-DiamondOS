@@ -1,0 +1,8 @@
+Commit-Ready+1: Terry Lambert <tlambert@chromium.org>
+Code-Review+2: Terry Lambert <tlambert@chromium.org>
+Verified+1: Terry Lambert <tlambert@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Wed, 27 Jun 2012 12:54:31 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/26190
+Project: chromiumos/manifest
+Branch: refs/heads/master

@@ -1,0 +1,9 @@
+Change-Id: If40720c11fd4b5b728f423088661d1f884f4e57d
+Commit-Ready+1: Ben Chan <benchan@chromium.org>
+Verified+1: Ben Chan <benchan@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Thu, 10 May 2012 16:26:09 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/22416
+Project: chromiumos/manifest
+Branch: refs/heads/master

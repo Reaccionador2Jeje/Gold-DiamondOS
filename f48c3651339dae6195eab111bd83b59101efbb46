@@ -1,6 +1,14 @@
 Code-Review+2: Brian Harring <ferringb@chromium.org>
 Verified+1: Brian Harring <ferringb@chromium.org>
 Submitted-by: Brian Harring <ferringb@chromium.org>
+Submitted-at: Wed, 21 Dec 2011 17:23:10 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/13273
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: Brian Harring <ferringb@chromium.org>
+Verified+1: Brian Harring <ferringb@chromium.org>
+Submitted-by: Brian Harring <ferringb@chromium.org>
 Submitted-at: Wed, 21 Dec 2011 16:23:10 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/13273
 Project: chromiumos/manifest

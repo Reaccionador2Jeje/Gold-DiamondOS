@@ -2,6 +2,15 @@ Change-Id: I2badc4d9a67811da54d75588a3abbe1ef4d6554c
 Verified+1: Anush Elangovan <anush@chromium.org>
 Code-Review+2: Raymes Khoury <raymes@chromium.org>
 Submitted-by: Anush Elangovan <anush@chromium.org>
+Submitted-at: Wed, 03 Aug 2011 13:02:38 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/5227
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I2badc4d9a67811da54d75588a3abbe1ef4d6554c
+Verified+1: Anush Elangovan <anush@chromium.org>
+Code-Review+2: Raymes Khoury <raymes@chromium.org>
+Submitted-by: Anush Elangovan <anush@chromium.org>
 Submitted-at: Wed, 03 Aug 2011 12:02:38 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/5227
 Project: chromiumos/manifest

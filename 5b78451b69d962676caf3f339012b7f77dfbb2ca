@@ -1,4 +1,13 @@
 Change-Id: Ibeb2d8a7f2c43b5789346276bb9118eacd7be712
+Code-Review+2: Paul Taysom <taysom@chromium.org>
+Verified+1: Paul Taysom <taysom@chromium.org>
+Submitted-by: Paul Taysom <taysom@chromium.org>
+Submitted-at: Thu, 23 Jun 2011 10:09:14 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/2932
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Ibeb2d8a7f2c43b5789346276bb9118eacd7be712
 Code-Review+2: Paul Taysom <taysom@google.com>
 Verified+1: Paul Taysom <taysom@google.com>
 Submitted-by: Paul Taysom <taysom@google.com>

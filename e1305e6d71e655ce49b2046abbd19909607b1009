@@ -1,0 +1,9 @@
+Change-Id: Ie1305e6d71e655ce49b2046abbd19909607b1009
+Code-Review+2: Dave Parker <dparker@chromium.org>
+Commit-Ready+1: David Hendricks <dhendrix@chromium.org>
+Verified+1: David Hendricks <dhendrix@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Tue, 01 May 2012 11:53:41 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/21530
+Project: chromiumos/manifest
+Branch: refs/heads/master

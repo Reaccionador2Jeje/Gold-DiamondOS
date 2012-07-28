@@ -1,0 +1,9 @@
+Change-Id: I4aca6113bb2fe108f8af5d99973c66b2fba3d868
+Code-Review+2: Simon Que <sque@chromium.org>
+Commit-Ready+1: Mike Frysinger <vapier@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Sat, 30 Jun 2012 16:24:40 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/26524
+Project: chromiumos/manifest
+Branch: refs/heads/master

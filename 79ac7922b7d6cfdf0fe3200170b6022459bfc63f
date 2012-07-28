@@ -1,0 +1,8 @@
+Change-Id: I79ac7922b7d6cfdf0fe3200170b6022459bfc63f
+Verified+1: Vadim Bendebury <vbendeb@chromium.org>
+Code-Review+2: David James <davidjames@chromium.org>
+Submitted-by: Vadim Bendebury <vbendeb@chromium.org>
+Submitted-at: Mon, 12 Mar 2012 11:01:24 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/17846
+Project: chromiumos/manifest
+Branch: refs/heads/master
