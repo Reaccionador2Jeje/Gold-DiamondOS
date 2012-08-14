@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAPH//1MU\u003d",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2012-08-14T00:47:39Z",
+      "side": 1,
+      "message": "Can you make the formatting look a little nicer? E.g. \n\u003c!-- DO NOT REMOVE THIS SECTION! Section required to be empty. --\u003e",
+      "revId": "cbe194de5417c39adee30fced1739494915e3b67",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
