@@ -1,0 +1,8 @@
+Commit-Ready+1: Brian Harring <ferringb@chromium.org>
+Code-Review+2: Brian Harring <ferringb@chromium.org>
+Verified+1: Brian Harring <ferringb@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Wed, 22 Aug 2012 19:09:59 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/26893
+Project: chromiumos/manifest
+Branch: refs/heads/master
