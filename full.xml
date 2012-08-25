@@ -3,6 +3,8 @@
   <remote  name="cros"
            fetch="https://git.chromium.org/git"
            review="gerrit.chromium.org/gerrit" />
+  <remote  name="mainline-kernel"
+	   fetch="git://git.kernel.org/pub/scm/linux/kernel/git" />
   <default revision="refs/heads/master"
            remote="cros" sync-j="8" />
 
@@ -218,9 +220,9 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/tpm-emulator" />
   <project path="src/third_party/trousers"
            name="chromiumos/third_party/trousers" />
-  <project path="src/third_party/kernel/files"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-3.4" />
+  <project remote="mainline-kernel" path="src/third_party/kernel/files"
+           name="next/linux-next.git"
+           revision="refs/heads/master" />
   <project path="src/third_party/kernel-next"
            name="chromiumos/third_party/kernel-next"
            revision="refs/heads/chromeos-3.4" />
