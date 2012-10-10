@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAQH//4Lk\u003d",
+        "filename": "minilayout.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2012-10-10T02:14:15Z",
+      "side": 1,
+      "message": "delete this section too ?",
+      "revId": "07be8a309c3ed6982a256df0676a35b06920afc8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
