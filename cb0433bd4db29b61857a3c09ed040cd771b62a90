@@ -16,6 +16,24 @@
       "revId": "cb0433bd4db29b61857a3c09ed040cd771b62a90",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAQX//+0M\u003d",
+        "filename": "full.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2012-10-11T04:39:04Z",
+      "side": 0,
+      "message": "yeah, it can vary per manifest (we don\u0027t for the most part, but there\u0027s not blocking us from having a manifest that points at factories, instead of master, after all).  If I could move the sync-j into the underlying remote, I would, but this is the best I can manage.",
+      "parentUuid": "AAAAQX//+9I\u003d",
+      "revId": "cb0433bd4db29b61857a3c09ed040cd771b62a90",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
