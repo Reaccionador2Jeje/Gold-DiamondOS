@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "AAAAQX//+9I\u003d",
+        "filename": "full.xml",
+        "patchSetId": 4
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2012-10-11T01:28:15Z",
+      "side": 0,
+      "message": "optional: Any reason why the default revision wasn\u0027t moved into _remotes.xml ? Does it not work if you move it there?",
+      "revId": "cb0433bd4db29b61857a3c09ed040cd771b62a90",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
