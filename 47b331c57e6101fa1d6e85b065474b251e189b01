@@ -13,6 +13,16 @@ Code-Review+2: Daniel Kurtz <djkurtz@chromium.org>
 Verified+1: Daniel Kurtz <djkurtz@chromium.org>
 Code-Review+2: David James <davidjames@chromium.org>
 Submitted-by: Daniel Kurtz <djkurtz@chromium.org>
+Submitted-at: Thu, 25 Aug 2011 11:45:06 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/6662
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I47b331c57e6101fa1d6e85b065474b251e189b01
+Code-Review+2: Daniel Kurtz <djkurtz@chromium.org>
+Verified+1: Daniel Kurtz <djkurtz@chromium.org>
+Code-Review+2: David James <davidjames@chromium.org>
+Submitted-by: Daniel Kurtz <djkurtz@chromium.org>
 Submitted-at: Thu, 25 Aug 2011 10:45:06 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/6662
 Project: chromiumos/manifest

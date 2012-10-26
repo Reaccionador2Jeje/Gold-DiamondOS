@@ -9,6 +9,14 @@ Branch: refs/heads/master
 Code-Review+2: Anush Elangovan <anush@google.com>
 Verified+1: Ryan Cui <rcui@chromium.org>
 Submitted-by: Ryan Cui <rcui@chromium.org>
+Submitted-at: Mon, 17 Oct 2011 12:31:35 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/10183
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: Anush Elangovan <anush@google.com>
+Verified+1: Ryan Cui <rcui@chromium.org>
+Submitted-by: Ryan Cui <rcui@chromium.org>
 Submitted-at: Mon, 17 Oct 2011 11:31:35 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/10183
 Project: chromiumos/manifest

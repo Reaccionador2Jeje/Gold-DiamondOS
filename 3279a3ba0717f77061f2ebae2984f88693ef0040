@@ -11,6 +11,15 @@ Change-Id: I3279a3ba0717f77061f2ebae2984f88693ef0040
 Code-Review+2: Anton Staaf <robotboy@chromium.org>
 Verified+1: Che-Liang Chiou <clchiou@chromium.org>
 Submitted-by: Che-Liang Chiou <clchiou@chromium.org>
+Submitted-at: Tue, 11 Oct 2011 19:05:11 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/9838
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I3279a3ba0717f77061f2ebae2984f88693ef0040
+Code-Review+2: Anton Staaf <robotboy@chromium.org>
+Verified+1: Che-Liang Chiou <clchiou@chromium.org>
+Submitted-by: Che-Liang Chiou <clchiou@chromium.org>
 Submitted-at: Tue, 11 Oct 2011 18:05:11 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/9838
 Project: chromiumos/manifest

@@ -11,6 +11,15 @@ Change-Id: I6d4ef73a26df56f23d50ff3b35e70b9978524b3d
 Code-Review+2: Anush Elangovan <anush@chromium.org>
 Verified+1: Vadim Bendebury <vbendeb@chromium.org>
 Submitted-by: Vadim Bendebury <vbendeb@chromium.org>
+Submitted-at: Wed, 08 Jun 2011 13:27:44 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/2301
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I6d4ef73a26df56f23d50ff3b35e70b9978524b3d
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Verified+1: Vadim Bendebury <vbendeb@chromium.org>
+Submitted-by: Vadim Bendebury <vbendeb@chromium.org>
 Submitted-at: Wed, 08 Jun 2011 12:27:44 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/2301
 Project: chromiumos/manifest

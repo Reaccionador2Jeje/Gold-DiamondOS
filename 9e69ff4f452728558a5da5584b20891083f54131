@@ -11,6 +11,15 @@ Change-Id: I9e69ff4f452728558a5da5584b20891083f54131
 Code-Review+2: Anush Elangovan <anush@chromium.org>
 Verified+1: Gaurav Shah <gauravsh@chromium.org>
 Submitted-by: Gaurav Shah <gauravsh@chromium.org>
+Submitted-at: Thu, 28 Jul 2011 14:02:35 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/4882
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I9e69ff4f452728558a5da5584b20891083f54131
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Verified+1: Gaurav Shah <gauravsh@chromium.org>
+Submitted-by: Gaurav Shah <gauravsh@chromium.org>
 Submitted-at: Thu, 28 Jul 2011 13:02:35 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/4882
 Project: chromiumos/manifest
