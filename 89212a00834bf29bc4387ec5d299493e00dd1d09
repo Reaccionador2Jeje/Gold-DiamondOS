@@ -43,6 +43,16 @@ Code-Review+2: Grant Grundler <grundler@chromium.org>
 Verified+1: Olof Johansson <olofj@chromium.org>
 Code-Review+2: Mandeep Singh Baines <msb@chromium.org>
 Submitted-by: Olof Johansson <olofj@chromium.org>
+Submitted-at: Mon, 07 Nov 2011 21:24:08 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/11282
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I89212a00834bf29bc4387ec5d299493e00dd1d09
+Code-Review+2: Grant Grundler <grundler@chromium.org>
+Verified+1: Olof Johansson <olofj@chromium.org>
+Code-Review+2: Mandeep Singh Baines <msb@chromium.org>
+Submitted-by: Olof Johansson <olofj@chromium.org>
 Submitted-at: Mon, 07 Nov 2011 20:24:08 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/11282
 Project: chromiumos/manifest

@@ -38,6 +38,15 @@ Change-Id: Ifbe004933c55c1a781f7639d12ddea60186bea2f
 Code-Review+2: Darren Krahn <dkrahn@chromium.org>
 Verified+1: Darren Krahn <dkrahn@chromium.org>
 Submitted-by: Darren Krahn <dkrahn@chromium.org>
+Submitted-at: Thu, 08 Sep 2011 08:51:20 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/7402
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Ifbe004933c55c1a781f7639d12ddea60186bea2f
+Code-Review+2: Darren Krahn <dkrahn@chromium.org>
+Verified+1: Darren Krahn <dkrahn@chromium.org>
+Submitted-by: Darren Krahn <dkrahn@chromium.org>
 Submitted-at: Thu, 08 Sep 2011 07:51:20 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/7402
 Project: chromiumos/manifest

@@ -33,6 +33,14 @@ Branch: refs/heads/master
 Code-Review+2: David James <davidjames@chromium.org>
 Verified+1: Abhishek Shroff <shroff@chromium.org>
 Submitted-by: Abhishek Shroff <shroff@chromium.org>
+Submitted-at: Tue, 09 Aug 2011 16:50:45 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/5291
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: David James <davidjames@chromium.org>
+Verified+1: Abhishek Shroff <shroff@chromium.org>
+Submitted-by: Abhishek Shroff <shroff@chromium.org>
 Submitted-at: Tue, 09 Aug 2011 15:50:45 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/5291
 Project: chromiumos/manifest

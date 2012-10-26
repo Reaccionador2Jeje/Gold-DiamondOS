@@ -38,6 +38,15 @@ Change-Id: Icf6514fb4901d87ef7ef8693e18410de17f4ca36
 Code-Review+2: Anush Elangovan <anush@chromium.org>
 Verified+1: Olof Johansson <olofj@chromium.org>
 Submitted-by: Olof Johansson <olofj@chromium.org>
+Submitted-at: Fri, 23 Sep 2011 10:25:40 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/8186
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Icf6514fb4901d87ef7ef8693e18410de17f4ca36
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Verified+1: Olof Johansson <olofj@chromium.org>
+Submitted-by: Olof Johansson <olofj@chromium.org>
 Submitted-at: Fri, 23 Sep 2011 09:25:40 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/8186
 Project: chromiumos/manifest

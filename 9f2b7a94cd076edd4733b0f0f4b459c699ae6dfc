@@ -38,6 +38,15 @@ Change-Id: I9f2b7a94cd076edd4733b0f0f4b459c699ae6dfc
 Verified+1: Luigi Semenzato <semenzato@chromium.org>
 Code-Review+2: David James <davidjames@chromium.org>
 Submitted-by: Luigi Semenzato <semenzato@chromium.org>
+Submitted-at: Mon, 29 Aug 2011 14:10:59 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/6781
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I9f2b7a94cd076edd4733b0f0f4b459c699ae6dfc
+Verified+1: Luigi Semenzato <semenzato@chromium.org>
+Code-Review+2: David James <davidjames@chromium.org>
+Submitted-by: Luigi Semenzato <semenzato@chromium.org>
 Submitted-at: Mon, 29 Aug 2011 13:10:59 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/6781
 Project: chromiumos/manifest

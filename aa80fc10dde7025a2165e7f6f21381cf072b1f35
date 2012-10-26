@@ -43,6 +43,16 @@ Code-Review+2: Ryan Cui <rcui@chromium.org>
 Commit-Ready+1: Brian Harring <ferringb@chromium.org>
 Verified+1: Brian Harring <ferringb@chromium.org>
 Submitted-by: Brian Harring <ferringb@chromium.org>
+Submitted-at: Wed, 28 Dec 2011 17:52:11 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/13395
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+1: Chase Phillips <cmp@chromium.org>
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Commit-Ready+1: Brian Harring <ferringb@chromium.org>
+Verified+1: Brian Harring <ferringb@chromium.org>
+Submitted-by: Brian Harring <ferringb@chromium.org>
 Submitted-at: Wed, 28 Dec 2011 16:52:11 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/13395
 Project: chromiumos/manifest
