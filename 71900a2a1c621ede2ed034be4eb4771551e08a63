@@ -17,6 +17,14 @@ Branch: refs/heads/master
 Verified+1: Jason Glasgow <jglasgow@chromium.org>
 Code-Review+2: Anush Elangovan <anush@chromium.org>
 Submitted-by: Jason Glasgow <jglasgow@chromium.org>
+Submitted-at: Wed, 29 Jun 2011 14:10:06 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/3379
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Verified+1: Jason Glasgow <jglasgow@chromium.org>
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Submitted-by: Jason Glasgow <jglasgow@chromium.org>
 Submitted-at: Wed, 29 Jun 2011 13:10:06 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/3379
 Project: chromiumos/manifest

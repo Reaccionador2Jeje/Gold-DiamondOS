@@ -20,6 +20,15 @@ Code-Review+2: Anush Elangovan <anush@chromium.org>
 Verified+1: David James <davidjames@chromium.org>
 Code-Review+1: Simon Que <sque@chromium.org>
 Submitted-by: David James <davidjames@chromium.org>
+Submitted-at: Tue, 10 May 2011 22:23:05 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/652
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Verified+1: David James <davidjames@chromium.org>
+Code-Review+1: Simon Que <sque@chromium.org>
+Submitted-by: David James <davidjames@chromium.org>
 Submitted-at: Tue, 10 May 2011 21:23:05 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/652
 Project: chromiumos/manifest

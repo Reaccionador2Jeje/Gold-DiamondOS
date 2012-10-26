@@ -17,6 +17,14 @@ Branch: refs/heads/master
 Code-Review+2: Anton Staaf <robotboy@chromium.org>
 Verified+1: Anton Staaf <robotboy@chromium.org>
 Submitted-by: Anton Staaf <robotboy@chromium.org>
+Submitted-at: Thu, 18 Aug 2011 11:04:20 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/6104
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: Anton Staaf <robotboy@chromium.org>
+Verified+1: Anton Staaf <robotboy@chromium.org>
+Submitted-by: Anton Staaf <robotboy@chromium.org>
 Submitted-at: Thu, 18 Aug 2011 10:04:20 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/6104
 Project: chromiumos/manifest

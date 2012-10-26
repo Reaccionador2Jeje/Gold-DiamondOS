@@ -20,6 +20,15 @@ Change-Id: I067fc07deadddc3a1b1de352b12b073d15916674
 Code-Review+2: Vadim Bendebury <vbendeb@chromium.org>
 Verified+1: Simon Glass <sjg@chromium.org>
 Submitted-by: Simon Glass <sjg@chromium.org>
+Submitted-at: Tue, 30 Aug 2011 13:00:38 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/6905
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I067fc07deadddc3a1b1de352b12b073d15916674
+Code-Review+2: Vadim Bendebury <vbendeb@chromium.org>
+Verified+1: Simon Glass <sjg@chromium.org>
+Submitted-by: Simon Glass <sjg@chromium.org>
 Submitted-at: Tue, 30 Aug 2011 12:00:38 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/6905
 Project: chromiumos/manifest

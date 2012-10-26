@@ -17,6 +17,14 @@ Branch: refs/heads/master
 Code-Review+2: Anush Elangovan <anush@chromium.org>
 Verified+1: Ryan Cui <rcui@chromium.org>
 Submitted-by: Ryan Cui <rcui@chromium.org>
+Submitted-at: Mon, 22 Aug 2011 19:13:31 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/6456
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Verified+1: Ryan Cui <rcui@chromium.org>
+Submitted-by: Ryan Cui <rcui@chromium.org>
 Submitted-at: Mon, 22 Aug 2011 18:13:31 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/6456
 Project: chromiumos/manifest
