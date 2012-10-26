@@ -29,6 +29,15 @@ Change-Id: Id498ea0dd516c21ed59c4843c23d96ffd728d2aa
 Verified+1: Dave Parker <dparker@chromium.org>
 Code-Review+2: Hung-Te Lin <hungte@chromium.org>
 Submitted-by: Dave Parker <dparker@chromium.org>
+Submitted-at: Thu, 27 Oct 2011 10:31:51 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/10765
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Id498ea0dd516c21ed59c4843c23d96ffd728d2aa
+Verified+1: Dave Parker <dparker@chromium.org>
+Code-Review+2: Hung-Te Lin <hungte@chromium.org>
+Submitted-by: Dave Parker <dparker@chromium.org>
 Submitted-at: Thu, 27 Oct 2011 09:31:51 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/10765
 Project: chromiumos/manifest

@@ -37,6 +37,17 @@ Verified+1: Jason Glasgow <jglasgow@chromium.org>
 Code-Review+1: David Rochberg <rochberg@chromium.org>
 Code-Review+2: David James <davidjames@chromium.org>
 Submitted-by: Jason Glasgow <jglasgow@chromium.org>
+Submitted-at: Wed, 21 Dec 2011 08:58:30 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/13319
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I14bc6762a6f4a92a17a1f5afa2b6a3e34ac19420
+Commit-Ready+1: Jason Glasgow <jglasgow@chromium.org>
+Verified+1: Jason Glasgow <jglasgow@chromium.org>
+Code-Review+1: David Rochberg <rochberg@chromium.org>
+Code-Review+2: David James <davidjames@chromium.org>
+Submitted-by: Jason Glasgow <jglasgow@chromium.org>
 Submitted-at: Wed, 21 Dec 2011 07:58:30 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/13319
 Project: chromiumos/manifest

@@ -29,6 +29,15 @@ Change-Id: Ic92980fbd3834f675e9c715e19dd939aa6bdfca2
 Code-Review+2: Micah Catlin <micahc@chromium.org>
 Verified+1: Micah Catlin <micahc@chromium.org>
 Submitted-by: Micah Catlin <micahc@chromium.org>
+Submitted-at: Mon, 06 Jun 2011 10:50:50 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/2165
+Project: chromiumos/manifest
+Branch: refs/heads/0.13.509.B
+
+Change-Id: Ic92980fbd3834f675e9c715e19dd939aa6bdfca2
+Code-Review+2: Micah Catlin <micahc@chromium.org>
+Verified+1: Micah Catlin <micahc@chromium.org>
+Submitted-by: Micah Catlin <micahc@chromium.org>
 Submitted-at: Mon, 06 Jun 2011 09:50:50 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/2165
 Project: chromiumos/manifest

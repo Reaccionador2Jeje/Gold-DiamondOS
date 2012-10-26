@@ -37,6 +37,17 @@ Verified+1: Anush Elangovan <anush@chromium.org>
 Code-Review+2: David James <davidjames@chromium.org>
 Code-Review+1: Bill Richardson <wfrichar@chromium.org>
 Submitted-by: Anush Elangovan <anush@chromium.org>
+Submitted-at: Mon, 21 Nov 2011 14:43:30 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/11975
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Id7b739277f14f435e5ac3716ea770276030bf3c8
+Commit-Ready+1: Anush Elangovan <anush@chromium.org>
+Verified+1: Anush Elangovan <anush@chromium.org>
+Code-Review+2: David James <davidjames@chromium.org>
+Code-Review+1: Bill Richardson <wfrichar@chromium.org>
+Submitted-by: Anush Elangovan <anush@chromium.org>
 Submitted-at: Mon, 21 Nov 2011 13:43:30 -0800
 Reviewed-on: https://gerrit.chromium.org/gerrit/11975
 Project: chromiumos/manifest
