@@ -1,0 +1,9 @@
+Commit-Ready+1: Grant Grundler <grundler@chromium.org>
+Code-Review+1: Grant Grundler <grundler@chromium.org>
+Verified+1: Grant Grundler <grundler@chromium.org>
+Code-Review+2: Doug Anderson <dianders@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Fri, 16 Nov 2012 17:21:48 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/38237
+Project: chromiumos/manifest
+Branch: refs/heads/master
