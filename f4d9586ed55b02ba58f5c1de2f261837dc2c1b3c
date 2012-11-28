@@ -2,6 +2,15 @@ Commit-Ready+1: Zdenek Behan <zbehan@chromium.org>
 Code-Review+2: Zdenek Behan <zbehan@chromium.org>
 Verified+1: Zdenek Behan <zbehan@chromium.org>
 Submitted-by: Zdenek Behan <zbehan@chromium.org>
+Submitted-at: Thu, 23 Feb 2012 14:40:45 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/16541
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Commit-Ready+1: Zdenek Behan <zbehan@chromium.org>
+Code-Review+2: Zdenek Behan <zbehan@chromium.org>
+Verified+1: Zdenek Behan <zbehan@chromium.org>
+Submitted-by: Zdenek Behan <zbehan@chromium.org>
 Submitted-at: Thu, 23 Feb 2012 15:40:45 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/16541
 Project: chromiumos/manifest

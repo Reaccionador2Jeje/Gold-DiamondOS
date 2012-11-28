@@ -3,6 +3,16 @@ Code-Review+2: Anush Elangovan <anush@chromium.org>
 Verified+1: Olof Johansson <olofj@chromium.org>
 Code-Review+2: Mandeep Singh Baines <msb@chromium.org>
 Submitted-by: Olof Johansson <olofj@chromium.org>
+Submitted-at: Fri, 06 May 2011 08:44:42 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/365
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Ia658be517d00792551b452a1b54cc9073c5cf92b
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Verified+1: Olof Johansson <olofj@chromium.org>
+Code-Review+2: Mandeep Singh Baines <msb@chromium.org>
+Submitted-by: Olof Johansson <olofj@chromium.org>
 Submitted-at: Fri, 06 May 2011 09:44:42 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/365
 Project: chromiumos/manifest

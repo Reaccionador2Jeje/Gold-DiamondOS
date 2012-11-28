@@ -3,6 +3,16 @@ Code-Review+2: Anush Elangovan <anush@chromium.org>
 Code-Review+2: David James <davidjames@chromium.org>
 Verified+1: Nick Sanders <nsanders@chromium.org>
 Submitted-by: Nick Sanders <nsanders@chromium.org>
+Submitted-at: Thu, 04 Aug 2011 14:23:05 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/5299
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I07ccfa085513f28d28f6b91400e1e14831230737
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Code-Review+2: David James <davidjames@chromium.org>
+Verified+1: Nick Sanders <nsanders@chromium.org>
+Submitted-by: Nick Sanders <nsanders@chromium.org>
 Submitted-at: Thu, 04 Aug 2011 15:23:05 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/5299
 Project: chromiumos/manifest

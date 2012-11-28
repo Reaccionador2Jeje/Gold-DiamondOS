@@ -4,6 +4,17 @@ Code-Review+1: asharif <asharif@google.com>
 Commit-Ready+1: Zdenek Behan <zbehan@chromium.org>
 Verified+1: Zdenek Behan <zbehan@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Mon, 30 Jan 2012 09:38:17 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/15006
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Ibc7fd19109c9732475964bb0d9dd61f2ebe19b70
+Code-Review+2: David James <davidjames@chromium.org>
+Code-Review+1: asharif <asharif@google.com>
+Commit-Ready+1: Zdenek Behan <zbehan@chromium.org>
+Verified+1: Zdenek Behan <zbehan@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Mon, 30 Jan 2012 10:38:17 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/15006
 Project: chromiumos/manifest

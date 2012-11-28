@@ -6,6 +6,19 @@ Verified+1: Dave Parker <dparker@chromium.org>
 Code-Review+2: Randall Spangler <rspangler@chromium.org>
 Code-Review+1: David Hendricks <dhendrix@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Tue, 14 Feb 2012 15:29:02 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/15844
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Ic0b6b4a950f5ad6408e873dcf52b0a4bbd50b60e
+Code-Review+1: Vincent Palatin <vpalatin@chromium.org>
+Code-Review+2: Bill Richardson <wfrichar@chromium.org>
+Commit-Ready+1: Dave Parker <dparker@chromium.org>
+Verified+1: Dave Parker <dparker@chromium.org>
+Code-Review+2: Randall Spangler <rspangler@chromium.org>
+Code-Review+1: David Hendricks <dhendrix@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Tue, 14 Feb 2012 16:29:02 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/15844
 Project: chromiumos/manifest

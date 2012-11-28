@@ -3,6 +3,16 @@ Code-Review+2: Jason Glasgow <jglasgow@chromium.org>
 Commit-Ready+1: Nathan J. Williams <njw@chromium.org>
 Verified+1: Nathan J. Williams <njw@chromium.org>
 Submitted-by: Nathan J. Williams <njw@chromium.org>
+Submitted-at: Tue, 10 Jan 2012 14:11:45 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/13958
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I0f5a660586ddcb9e1464929a4f584ad7a47b9a6d
+Code-Review+2: Jason Glasgow <jglasgow@chromium.org>
+Commit-Ready+1: Nathan J. Williams <njw@chromium.org>
+Verified+1: Nathan J. Williams <njw@chromium.org>
+Submitted-by: Nathan J. Williams <njw@chromium.org>
 Submitted-at: Tue, 10 Jan 2012 15:11:45 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/13958
 Project: chromiumos/manifest

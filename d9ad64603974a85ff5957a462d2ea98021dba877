@@ -1,3 +1,12 @@
+Commit-Ready+1: asharif <asharif@google.com>
+Verified+1: asharif <asharif@google.com>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Mon, 25 Jun 2012 10:26:45 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/25858
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
 Commit-Ready+1: asharif <asharif@chromium.org>
 Verified+1: asharif <asharif@chromium.org>
 Code-Review+2: Mike Frysinger <vapier@chromium.org>

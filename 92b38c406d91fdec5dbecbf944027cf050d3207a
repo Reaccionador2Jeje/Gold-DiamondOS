@@ -2,6 +2,15 @@ Code-Review+2: David James <davidjames@chromium.org>
 Commit-Ready+1: Brian Harring <ferringb@chromium.org>
 Verified+1: Brian Harring <ferringb@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Wed, 10 Oct 2012 21:21:26 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/35079
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: David James <davidjames@chromium.org>
+Commit-Ready+1: Brian Harring <ferringb@chromium.org>
+Verified+1: Brian Harring <ferringb@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Wed, 10 Oct 2012 22:21:26 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/35079
 Project: chromiumos/manifest

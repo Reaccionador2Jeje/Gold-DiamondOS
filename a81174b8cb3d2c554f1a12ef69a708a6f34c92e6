@@ -3,6 +3,16 @@ Commit-Ready+1: Brian Harring <ferringb@chromium.org>
 Verified+1: Brian Harring <ferringb@chromium.org>
 Code-Review+2: Mike Frysinger <vapier@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Fri, 28 Sep 2012 21:13:44 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/33385
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+1: David James <davidjames@chromium.org>
+Commit-Ready+1: Brian Harring <ferringb@chromium.org>
+Verified+1: Brian Harring <ferringb@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Fri, 28 Sep 2012 22:13:44 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/33385
 Project: chromiumos/manifest

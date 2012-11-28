@@ -2,6 +2,15 @@ Code-Review+2: Zdenek Behan <zbehan@chromium.org>
 Commit-Ready+1: Mike Frysinger <vapier@chromium.org>
 Verified+1: Mike Frysinger <vapier@chromium.org>
 Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Fri, 19 Oct 2012 09:05:55 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/36060
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: Zdenek Behan <zbehan@chromium.org>
+Commit-Ready+1: Mike Frysinger <vapier@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
 Submitted-at: Fri, 19 Oct 2012 10:05:55 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/36060
 Project: chromiumos/manifest

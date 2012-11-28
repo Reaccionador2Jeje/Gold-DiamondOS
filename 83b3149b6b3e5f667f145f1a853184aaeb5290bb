@@ -3,6 +3,16 @@ Code-Review+2: Vadim Bendebury <vbendeb@chromium.org>
 Commit-Ready+1: Stefan Reinauer <reinauer@chromium.org>
 Verified+1: Stefan Reinauer <reinauer@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Wed, 16 May 2012 11:51:17 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/22720
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I83b3149b6b3e5f667f145f1a853184aaeb5290bb
+Code-Review+2: Vadim Bendebury <vbendeb@chromium.org>
+Commit-Ready+1: Stefan Reinauer <reinauer@chromium.org>
+Verified+1: Stefan Reinauer <reinauer@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Wed, 16 May 2012 12:51:17 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/22720
 Project: chromiumos/manifest

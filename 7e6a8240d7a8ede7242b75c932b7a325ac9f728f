@@ -3,6 +3,16 @@ Commit-Ready+1: Mandeep Singh Baines <msb@chromium.org>
 Verified+1: Mandeep Singh Baines <msb@chromium.org>
 Code-Review+2: Mike Frysinger <vapier@chromium.org>
 Submitted-by: Mandeep Singh Baines <msb@chromium.org>
+Submitted-at: Sat, 14 Apr 2012 13:49:18 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/20295
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I7e6a8240d7a8ede7242b75c932b7a325ac9f728f
+Commit-Ready+1: Mandeep Singh Baines <msb@chromium.org>
+Verified+1: Mandeep Singh Baines <msb@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mandeep Singh Baines <msb@chromium.org>
 Submitted-at: Sat, 14 Apr 2012 14:49:18 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/20295
 Project: chromiumos/manifest

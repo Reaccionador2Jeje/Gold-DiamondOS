@@ -2,6 +2,15 @@ Change-Id: I63eacc21ad1c9699393ba137fc328f7de7f51646
 Code-Review+2: Anush Elangovan <anush@chromium.org>
 Verified+1: Olof Johansson <olofj@chromium.org>
 Submitted-by: Olof Johansson <olofj@chromium.org>
+Submitted-at: Wed, 04 May 2011 10:12:38 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/186
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I63eacc21ad1c9699393ba137fc328f7de7f51646
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Verified+1: Olof Johansson <olofj@chromium.org>
+Submitted-by: Olof Johansson <olofj@chromium.org>
 Submitted-at: Wed, 04 May 2011 11:12:38 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/186
 Project: chromiumos/manifest

@@ -2,6 +2,15 @@ Commit-Ready+1: Ben Chan <benchan@chromium.org>
 Verified+1: Ben Chan <benchan@chromium.org>
 Code-Review+2: Mike Frysinger <vapier@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Thu, 06 Sep 2012 20:57:35 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/32499
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Commit-Ready+1: Ben Chan <benchan@chromium.org>
+Verified+1: Ben Chan <benchan@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Thu, 06 Sep 2012 21:57:35 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/32499
 Project: chromiumos/manifest

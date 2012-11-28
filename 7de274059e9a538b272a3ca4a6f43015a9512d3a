@@ -2,6 +2,15 @@ Commit-Ready+1: Ryan Cui <rcui@chromium.org>
 Code-Review+2: Ryan Cui <rcui@chromium.org>
 Verified+1: Ryan Cui <rcui@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Mon, 13 Aug 2012 17:02:09 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/30079
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Commit-Ready+1: Ryan Cui <rcui@chromium.org>
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Verified+1: Ryan Cui <rcui@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Mon, 13 Aug 2012 18:02:09 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/30079
 Project: chromiumos/manifest

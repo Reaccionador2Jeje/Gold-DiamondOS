@@ -4,6 +4,17 @@ Commit-Ready+1: Terry Lambert <tlambert@chromium.org>
 Code-Review+2: Terry Lambert <tlambert@chromium.org>
 Verified+1: Terry Lambert <tlambert@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Fri, 20 Jul 2012 10:09:21 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/27978
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I89c8b0a1f64f9505cc6448a821a2136104040824
+Code-Review+2: David James <davidjames@chromium.org>
+Commit-Ready+1: Terry Lambert <tlambert@chromium.org>
+Code-Review+2: Terry Lambert <tlambert@chromium.org>
+Verified+1: Terry Lambert <tlambert@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Fri, 20 Jul 2012 11:09:21 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/27978
 Project: chromiumos/manifest

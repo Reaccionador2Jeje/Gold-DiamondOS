@@ -2,6 +2,15 @@ Code-Review+2: Mike Frysinger <vapier@chromium.org>
 Commit-Ready+1: Dylan Reid <dgreid@chromium.org>
 Verified+1: Dylan Reid <dgreid@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Thu, 26 Apr 2012 13:26:39 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/21162
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Ready+1: Dylan Reid <dgreid@chromium.org>
+Verified+1: Dylan Reid <dgreid@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Thu, 26 Apr 2012 14:26:39 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/21162
 Project: chromiumos/manifest

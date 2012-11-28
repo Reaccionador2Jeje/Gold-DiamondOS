@@ -2,6 +2,15 @@ Change-Id: Icfeebefd0058252af0c15c56cd0058743e2c73d4
 Code-Review+2: Yung-Chieh Lo <yjlou@chromium.org>
 Verified+1: Yung-Chieh Lo <yjlou@chromium.org>
 Submitted-by: Yung-Chieh Lo <yjlou@chromium.org>
+Submitted-at: Fri, 21 Oct 2011 19:41:44 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/10469
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: Icfeebefd0058252af0c15c56cd0058743e2c73d4
+Code-Review+2: Yung-Chieh Lo <yjlou@chromium.org>
+Verified+1: Yung-Chieh Lo <yjlou@chromium.org>
+Submitted-by: Yung-Chieh Lo <yjlou@chromium.org>
 Submitted-at: Fri, 21 Oct 2011 20:41:44 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/10469
 Project: chromiumos/manifest

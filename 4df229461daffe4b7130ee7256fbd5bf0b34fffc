@@ -4,6 +4,17 @@ Verified+1: David McMahon <djmm@chromium.org>
 Verified+1: Dave Parker <dparker@chromium.org>
 Code-Review+2: Ryan Cui <rcui@chromium.org>
 Submitted-by: Dave Parker <dparker@chromium.org>
+Submitted-at: Thu, 19 Apr 2012 18:07:08 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/20550
+Project: chromiumos/manifest
+Branch: refs/heads/firmware-kiev-2.112.B
+
+Change-Id: I4df229461daffe4b7130ee7256fbd5bf0b34fffc
+Code-Review+2: David McMahon <djmm@chromium.org>
+Verified+1: David McMahon <djmm@chromium.org>
+Verified+1: Dave Parker <dparker@chromium.org>
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Submitted-by: Dave Parker <dparker@chromium.org>
 Submitted-at: Thu, 19 Apr 2012 19:07:08 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/20550
 Project: chromiumos/manifest

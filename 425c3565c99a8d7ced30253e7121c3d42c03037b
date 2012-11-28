@@ -3,6 +3,16 @@ Code-Review+2: Grant Grundler <grundler@chromium.org>
 Commit-Ready+1: Olof Johansson <olofj@chromium.org>
 Verified+1: Olof Johansson <olofj@chromium.org>
 Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Fri, 18 May 2012 16:57:13 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/23088
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Change-Id: I425c3565c99a8d7ced30253e7121c3d42c03037b
+Code-Review+2: Grant Grundler <grundler@chromium.org>
+Commit-Ready+1: Olof Johansson <olofj@chromium.org>
+Verified+1: Olof Johansson <olofj@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
 Submitted-at: Fri, 18 May 2012 17:57:13 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/23088
 Project: chromiumos/manifest

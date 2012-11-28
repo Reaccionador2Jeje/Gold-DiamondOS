@@ -1,6 +1,14 @@
 Code-Review+2: Mike Frysinger <vapier@chromium.org>
 Verified+1: Lei Zhang <thestig@chromium.org>
 Submitted-by: Lei Zhang <thestig@chromium.org>
+Submitted-at: Fri, 03 Aug 2012 09:11:16 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/29135
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Verified+1: Lei Zhang <thestig@chromium.org>
+Submitted-by: Lei Zhang <thestig@chromium.org>
 Submitted-at: Fri, 03 Aug 2012 10:11:16 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/29135
 Project: chromiumos/manifest

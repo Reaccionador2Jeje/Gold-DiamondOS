@@ -1,6 +1,14 @@
 Code-Review+2: Benson Leung <bleung@chromium.org>
 Verified+1: Andrew de los Reyes <adlr@chromium.org>
 Submitted-by: Andrew de los Reyes <adlr@chromium.org>
+Submitted-at: Tue, 17 Jan 2012 13:11:06 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/14300
+Project: chromiumos/manifest
+Branch: refs/heads/master
+
+Code-Review+2: Benson Leung <bleung@chromium.org>
+Verified+1: Andrew de los Reyes <adlr@chromium.org>
+Submitted-by: Andrew de los Reyes <adlr@chromium.org>
 Submitted-at: Tue, 17 Jan 2012 14:11:06 -0700
 Reviewed-on: https://gerrit.chromium.org/gerrit/14300
 Project: chromiumos/manifest
