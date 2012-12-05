@@ -1,0 +1,8 @@
+Commit-Ready+1: Mike Truty <truty@chromium.org>
+Verified+1: Mike Truty <truty@chromium.org>
+Code-Review+2: Olof Johansson <olofj@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Wed, 05 Dec 2012 09:14:48 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/39246
+Project: chromiumos/manifest
+Branch: refs/heads/master
