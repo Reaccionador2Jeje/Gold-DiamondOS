@@ -1,0 +1,9 @@
+Commit-Ready+1: Olof Johansson <olofj@chromium.org>
+Verified+1: Olof Johansson <olofj@chromium.org>
+Code-Review+2: David James <davidjames@chromium.org>
+Code-Review+2: Sonny Rao <sonnyrao@chromium.org>
+Submitted-by: Gerrit <chrome-bot@google.com>
+Submitted-at: Fri, 07 Dec 2012 16:41:35 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/39323
+Project: chromiumos/manifest
+Branch: refs/heads/master
