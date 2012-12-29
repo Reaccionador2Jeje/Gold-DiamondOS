@@ -16,6 +16,24 @@
       "revId": "339a63cff49cfa3544cf408647123de506d6d82d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "AAAAUn///Eg\u003d",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 256,
+      "author": {
+        "id": 1000649
+      },
+      "writtenOn": "2012-12-29T01:47:06Z",
+      "side": 1,
+      "message": "I\u0027d rather leave it in tbh; consider it an explicit \"this repo _really_ should be sync-c\u0027d only\".\n\nI\u0027m still kicking around the \u0027how\u0027, but I\u0027d like the default sync-c to be overridable during repo init; as such, having this project level hint will be useful then.",
+      "parentUuid": "AAAAUn///HI\u003d",
+      "revId": "339a63cff49cfa3544cf408647123de506d6d82d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
