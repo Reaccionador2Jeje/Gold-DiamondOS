@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "AAAAUn//+xM\u003d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000049
+      },
+      "writtenOn": "2013-01-01T22:03:45Z",
+      "side": 1,
+      "message": "Can you do clobber release tryjobs for this on all builders and verify there are no projects that are falling back to direct git checkout instead of using the one from repo?\n\nYou can verify that no projects are falling back to direct git checkout by disabling the fallback in cros-workon.eclass\n\nNote that clobber builds are required to really test this because otherwise they\u0027ll have left-over git objects in the repo. Furthermore, release tryjobs are required because paladin builds will just use binary packages and not checkout any source.",
+      "revId": "339a63cff49cfa3544cf408647123de506d6d82d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "AAAAUn///HI\u003d",
         "filename": "full.xml",
         "patchSetId": 2
