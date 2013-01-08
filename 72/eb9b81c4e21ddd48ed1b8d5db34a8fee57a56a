@@ -1,0 +1,8 @@
+Code-Review+2: Che-Liang Chiou <clchiou@chromium.org>
+Commit-Queue+1: Brian Harring <ferringb@chromium.org>
+Verified+1: Brian Harring <ferringb@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Tue, 08 Jan 2013 07:17:23 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/40533
+Project: chromiumos/manifest
+Branch: refs/heads/master
