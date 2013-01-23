@@ -1,0 +1,8 @@
+Commit-Queue+1: Elly Jones <ellyjones@chromium.org>
+Verified+1: Elly Jones <ellyjones@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Wed, 23 Jan 2013 13:23:13 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/41840
+Project: chromiumos/manifest
+Branch: refs/heads/master
