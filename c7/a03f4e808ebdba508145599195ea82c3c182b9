@@ -1,0 +1,9 @@
+Code-Review+1: Robert Flack <flackr@chromium.org>
+Commit-Queue+1: Andrew de los Reyes <adlr@chromium.org>
+Code-Review+2: Andrew de los Reyes <adlr@chromium.org>
+Verified+1: Andrew de los Reyes <adlr@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Thu, 07 Feb 2013 09:06:25 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/42814
+Project: chromiumos/manifest
+Branch: refs/heads/master
