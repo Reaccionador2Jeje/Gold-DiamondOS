@@ -1,0 +1,7 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Verified+1: Liam McLoughlin <lmcloughlin@chromium.org>
+Submitted-by: Liam McLoughlin <lmcloughlin@chromium.org>
+Submitted-at: Thu, 07 Feb 2013 11:09:32 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/42303
+Project: chromiumos/manifest
+Branch: refs/heads/master
