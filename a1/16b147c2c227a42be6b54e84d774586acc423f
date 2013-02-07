@@ -1,0 +1,8 @@
+Code-Review+2: Andrew de los Reyes <adlr@chromium.org>
+Commit-Queue+1: Dennis Kempin <denniskempin@chromium.org>
+Verified+1: Dennis Kempin <denniskempin@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Thu, 07 Feb 2013 11:43:58 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/42750
+Project: chromiumos/manifest
+Branch: refs/heads/master
