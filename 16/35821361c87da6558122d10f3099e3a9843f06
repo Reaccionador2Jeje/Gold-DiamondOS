@@ -1,0 +1,9 @@
+Code-Review+2: Anush Elangovan <anush@chromium.org>
+Code-Review+2: Olof Johansson <olofj@chromium.org>
+Commit-Queue+1: Sonny Rao <sonnyrao@chromium.org>
+Verified+1: Sonny Rao <sonnyrao@chromium.org>
+Submitted-by: Sonny Rao <sonnyrao@chromium.org>
+Submitted-at: Mon, 25 Feb 2013 18:06:44 -0800
+Reviewed-on: https://gerrit.chromium.org/gerrit/43976
+Project: chromiumos/manifest
+Branch: refs/heads/master
