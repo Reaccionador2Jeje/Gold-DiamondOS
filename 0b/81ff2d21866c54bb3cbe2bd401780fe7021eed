@@ -1,0 +1,9 @@
+Commit-Queue+1: Don Garrett <dgarrett@chromium.org>
+Verified+1: Don Garrett <dgarrett@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Code-Review+1: Ben Henry <benhenry@google.com>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Wed, 20 Mar 2013 17:42:18 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/46047
+Project: chromiumos/manifest
+Branch: refs/heads/master
