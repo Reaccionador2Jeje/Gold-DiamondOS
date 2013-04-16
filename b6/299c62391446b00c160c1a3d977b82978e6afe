@@ -1,0 +1,9 @@
+Code-Review+1: Allen Martin <amartin@nvidia.com>
+Code-Review+2: Simon Glass <sjg@chromium.org>
+Commit-Queue+1: Andrew Chew <achew@nvidia.com>
+Verified+1: Andrew Chew <achew@nvidia.com>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Tue, 16 Apr 2013 13:49:44 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/48178
+Project: chromiumos/manifest
+Branch: refs/heads/master
