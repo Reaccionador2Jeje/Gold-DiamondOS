@@ -1,0 +1,8 @@
+Code-Review+2: mukesh agrawal <quiche@chromium.org>
+Commit-Queue+1: Paul Stewart <pstew@chromium.org>
+Verified+1: Paul Stewart <pstew@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Tue, 21 May 2013 16:15:26 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/56068
+Project: chromiumos/manifest
+Branch: refs/heads/master
