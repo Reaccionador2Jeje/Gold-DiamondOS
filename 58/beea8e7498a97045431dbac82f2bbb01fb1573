@@ -1,0 +1,8 @@
+Commit-Queue+1: Ben Chan <benchan@chromium.org>
+Verified+1: Ben Chan <benchan@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Sat, 25 May 2013 21:51:04 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/56689
+Project: chromiumos/manifest
+Branch: refs/heads/master
