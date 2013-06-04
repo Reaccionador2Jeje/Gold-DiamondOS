@@ -1,0 +1,9 @@
+Code-Review+2: Vadim Bendebury <vbendeb@chromium.org>
+Code-Review+1: Doug Anderson <dianders@chromium.org>
+Commit-Queue+1: Simon Glass <sjg@chromium.org>
+Verified+1: Simon Glass <sjg@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Tue, 04 Jun 2013 14:09:21 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/57235
+Project: chromiumos/manifest
+Branch: refs/heads/master
