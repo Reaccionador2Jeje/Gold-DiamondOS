@@ -271,7 +271,8 @@ Your sources have been sync'd successfully.
            name="chromiumos/overlays/chromiumos-overlay"
            groups="minilayout" />
   <project path="src/third_party/modemmanager-next"
-           name="chromiumos/third_party/modemmanager-next" />
+           name="chromiumos/third_party/modemmanager-next"
+           revision="refs/heads/upstream" />
   <project path="src/third_party/libresample"
            name="chromiumos/third_party/libresample" />
   <project path="src/third_party/rootdev"
