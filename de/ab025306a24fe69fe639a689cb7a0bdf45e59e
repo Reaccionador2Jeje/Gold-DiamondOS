@@ -1,0 +1,8 @@
+Commit-Queue+1: Yung-Chieh Lo <yjlou@chromium.org>
+Verified+1: Yung-Chieh Lo <yjlou@chromium.org>
+Code-Review+2: Hung-Te Lin <hungte@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Wed, 26 Jun 2013 18:31:21 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/60109
+Project: chromiumos/manifest
+Branch: refs/heads/master
