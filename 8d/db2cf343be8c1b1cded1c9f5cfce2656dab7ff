@@ -1,0 +1,8 @@
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Commit-Queue+1: Ben Chan <benchan@chromium.org>
+Verified+1: Ben Chan <benchan@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Tue, 09 Jul 2013 18:00:52 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/61117
+Project: chromiumos/manifest
+Branch: refs/heads/master
