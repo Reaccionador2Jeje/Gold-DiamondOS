@@ -1,0 +1,7 @@
+Code-Review+2: Ryan Cui <rcui@chromium.org>
+Verified+1: Ryan Cui <rcui@chromium.org>
+Submitted-by: Ryan Cui <rcui@chromium.org>
+Submitted-at: Thu, 25 Jul 2013 12:24:37 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/63375
+Project: chromiumos/manifest
+Branch: refs/heads/stabilize-4443.B
