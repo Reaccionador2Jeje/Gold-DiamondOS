@@ -1,0 +1,8 @@
+Commit-Queue+1: Don Garrett <dgarrett@chromium.org>
+Verified+1: Don Garrett <dgarrett@chromium.org>
+Code-Review+2: Gilad Arnold <garnold@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Mon, 29 Jul 2013 11:07:39 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/63419
+Project: chromiumos/manifest
+Branch: refs/heads/master
