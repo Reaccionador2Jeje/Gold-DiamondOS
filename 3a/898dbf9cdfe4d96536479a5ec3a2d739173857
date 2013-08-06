@@ -1,0 +1,9 @@
+Code-Review+2: Stefan Reinauer <reinauer@google.com>
+Commit-Queue+1: Dave Parker <dparker@chromium.org>
+Verified+1: Dave Parker <dparker@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: ChromeBot <chrome-bot@google.com>
+Submitted-at: Mon, 05 Aug 2013 20:53:25 -0700
+Reviewed-on: https://gerrit.chromium.org/gerrit/64674
+Project: chromiumos/manifest
+Branch: refs/heads/master
