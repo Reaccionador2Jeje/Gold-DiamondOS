@@ -1,0 +1,7 @@
+Code-Review+2: Dave Parker <dparker@chromium.org>
+Verified+1: Dave Parker <dparker@chromium.org>
+Submitted-by: Dave Parker <dparker@chromium.org>
+Submitted-at: Thu, 29 Aug 2013 01:03:12 +0000
+Reviewed-on: https://chromium-review.googlesource.com/167410
+Project: chromiumos/manifest
+Branch: refs/heads/firmware-falco_peppy-4389.B
