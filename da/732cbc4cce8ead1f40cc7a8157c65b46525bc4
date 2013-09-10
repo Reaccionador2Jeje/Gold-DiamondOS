@@ -1,0 +1,9 @@
+Code-Review+2: Wai-Hong Tam <waihong@chromium.org>
+Code-Review+2: Richard Barnette <jrbarnette@chromium.org>
+Commit-Queue+1: Yusuf Mohsinally <mohsinally@chromium.org>
+Verified+1: Yusuf Mohsinally <mohsinally@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 10 Sep 2013 19:39:30 +0000
+Reviewed-on: https://chromium-review.googlesource.com/168448
+Project: chromiumos/manifest
+Branch: refs/heads/master
