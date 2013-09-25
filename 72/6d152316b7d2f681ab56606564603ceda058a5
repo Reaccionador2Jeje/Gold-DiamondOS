@@ -1,0 +1,8 @@
+Code-Review+2: Dave Parker <dparker@chromium.org>
+Commit-Queue+1: Bowgo Tsai <bowgotsai@chromium.org>
+Verified+1: Bowgo Tsai <bowgotsai@chromium.org>
+Submitted-by: Bowgo Tsai <bowgotsai@chromium.org>
+Submitted-at: Wed, 25 Sep 2013 06:35:22 +0000
+Reviewed-on: https://chromium-review.googlesource.com/170580
+Project: chromiumos/manifest
+Branch: refs/heads/factory-4455.B
