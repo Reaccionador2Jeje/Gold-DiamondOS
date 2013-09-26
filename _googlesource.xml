@@ -199,10 +199,6 @@ This is a manifest purely for testing; do not use it.
   <project path="src/third_party/tlsdate"
            name="third_party/tlsdate"
            revision="refs/heads/upstream" />
-  <project path="src/third_party/wayland"
-           name="third_party/wayland" />
-  <project path="src/third_party/wayland-demos"
-           name="third_party/wayland-demos" />
   <project path="src/third_party/xf86-video-armsoc"
            name="third_party/xf86-video-armsoc" />
 
