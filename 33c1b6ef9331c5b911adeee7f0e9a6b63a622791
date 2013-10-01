@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e425db90_e694de93",
+        "filename": "codereview.settings",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-10-01T03:53:10Z",
+      "side": 1,
+      "message": "just delete this file entirely.  we don\u0027t use the chromium review tool which means this file isn\u0027t checked.",
+      "revId": "33c1b6ef9331c5b911adeee7f0e9a6b63a622791",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
