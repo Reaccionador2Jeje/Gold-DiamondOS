@@ -16,6 +16,24 @@
       "revId": "33c1b6ef9331c5b911adeee7f0e9a6b63a622791",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "242c537a_4b7db96c",
+        "filename": "codereview.settings",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002100
+      },
+      "writtenOn": "2013-10-01T16:15:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e425db90_e694de93",
+      "revId": "33c1b6ef9331c5b911adeee7f0e9a6b63a622791",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
