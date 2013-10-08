@@ -1,0 +1,8 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Bowgo Tsai <bowgotsai@chromium.org>
+Verified+1: Bowgo Tsai <bowgotsai@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 08 Oct 2013 14:45:52 +0000
+Reviewed-on: https://chromium-review.googlesource.com/172055
+Project: chromiumos/manifest
+Branch: refs/heads/factory-2985.B
