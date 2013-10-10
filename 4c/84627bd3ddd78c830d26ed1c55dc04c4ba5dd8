@@ -1,0 +1,8 @@
+Commit-Queue+1: Katie Roberts-Hoffman <katierh@chromium.org>
+Verified+1: Katie Roberts-Hoffman <katierh@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Katie Roberts-Hoffman <katierh@chromium.org>
+Submitted-at: Thu, 10 Oct 2013 17:45:17 +0000
+Reviewed-on: https://chromium-review.googlesource.com/172611
+Project: chromiumos/manifest
+Branch: refs/heads/factory-2723.14.B
