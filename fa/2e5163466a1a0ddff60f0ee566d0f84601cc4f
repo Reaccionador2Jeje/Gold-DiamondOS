@@ -1,0 +1,8 @@
+Code-Review+2: David James <davidjames@chromium.org>
+Commit-Queue+1: Benson Leung <bleung@chromium.org>
+Verified+1: Benson Leung <bleung@chromium.org>
+Submitted-by: Benson Leung <bleung@chromium.org>
+Submitted-at: Wed, 20 Nov 2013 19:53:00 +0000
+Reviewed-on: https://chromium-review.googlesource.com/177407
+Project: chromiumos/manifest
+Branch: refs/heads/master
