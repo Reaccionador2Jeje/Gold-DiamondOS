@@ -1,0 +1,9 @@
+Code-Review+1: Grant Grundler <grundler@chromium.org>
+Commit-Queue+1: Grant Grundler <grundler@chromium.org>
+Verified+1: Grant Grundler <grundler@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Grant Grundler <grundler@chromium.org>
+Submitted-at: Tue, 10 Dec 2013 21:28:36 +0000
+Reviewed-on: https://chromium-review.googlesource.com/179336
+Project: chromiumos/manifest
+Branch: refs/heads/master
