@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a82f3bb4_f13a5247",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 284,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2013-12-13T00:08:18Z",
+      "side": 1,
+      "message": "needs groups\u003dminilayout",
+      "revId": "7fbb5a3481c4c3a791482eedec1a5fbb205cc75f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
