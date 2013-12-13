@@ -1,0 +1,8 @@
+Code-Review+2: Sonny Rao <sonnyrao@chromium.org>
+Commit-Queue+1: Mike Frysinger <vapier@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Fri, 13 Dec 2013 06:33:33 +0000
+Reviewed-on: https://chromium-review.googlesource.com/179795
+Project: chromiumos/manifest
+Branch: refs/heads/master
