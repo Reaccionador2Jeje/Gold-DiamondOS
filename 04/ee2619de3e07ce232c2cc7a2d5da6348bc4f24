@@ -1,0 +1,9 @@
+Code-Review+2: Benson Leung <bleung@chromium.org>
+Code-Review+2: Gwendal Grignou <gwendal@chromium.org>
+Commit-Queue+1: Gwendal Grignou <gwendal@chromium.org>
+Verified+1: Gwendal Grignou <gwendal@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 17 Dec 2013 01:32:13 +0000
+Reviewed-on: https://chromium-review.googlesource.com/180350
+Project: chromiumos/manifest
+Branch: refs/heads/master
