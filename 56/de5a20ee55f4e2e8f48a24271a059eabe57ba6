@@ -1,0 +1,8 @@
+Commit-Queue+1: Dennis Kempin <denniskempin@chromium.org>
+Verified+1: Dennis Kempin <denniskempin@chromium.org>
+Code-Review+2: Charles Mooney <charliemooney@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 31 Dec 2013 00:54:44 +0000
+Reviewed-on: https://chromium-review.googlesource.com/180386
+Project: chromiumos/manifest
+Branch: refs/heads/master
