@@ -1,0 +1,7 @@
+Code-Review+2: Doug Anderson <dianders@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Sat, 11 Jan 2014 02:43:09 +0000
+Reviewed-on: https://chromium-review.googlesource.com/181191
+Project: chromiumos/manifest
+Branch: refs/heads/master
