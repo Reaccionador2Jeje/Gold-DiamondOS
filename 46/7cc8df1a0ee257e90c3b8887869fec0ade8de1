@@ -1,0 +1,9 @@
+Code-Review+2: David James <davidjames@chromium.org>
+Commit-Queue+1: Gabe Black <gabeblack@chromium.org>
+Verified+1: Gabe Black <gabeblack@chromium.org>
+Code-Review+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Fri, 24 Jan 2014 23:51:07 +0000
+Reviewed-on: https://chromium-review.googlesource.com/183554
+Project: chromiumos/manifest
+Branch: refs/heads/master
