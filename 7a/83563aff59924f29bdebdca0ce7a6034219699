@@ -1,0 +1,8 @@
+Verified+1: Matt Tennant <mtennant@chromium.org>
+Code-Review+2: David James <davidjames@chromium.org>
+Commit-Queue+1: Matt Tennant <mtennant@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Fri, 14 Mar 2014 01:23:34 +0000
+Reviewed-on: https://chromium-review.googlesource.com/189717
+Project: chromiumos/manifest
+Branch: refs/heads/master
