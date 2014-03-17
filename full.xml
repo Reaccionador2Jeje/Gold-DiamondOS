@@ -151,7 +151,7 @@ Your sources have been sync'd successfully.
   <project name="chromiumos/third_party/trousers" path="src/third_party/trousers" />
   <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/files" />
   <project name="chromiumos/third_party/kernel-next" path="src/third_party/kernel-next" revision="refs/heads/factory-rambi-5517.B-chromeos-3.8" />
-  <project name="chromiumos/third_party/kernel-next" path="src/third_party/kernel/3.10" revision="refs/heads/factory-rambi-5517.B-chromeos-3.10" />
+  <project name="chromiumos/third_party/kernel-next" path="src/third_party/kernel/3.10" revision="refs/heads/release-R34-5500.B-chromeos-3.10" />
   <project name="chromiumos/third_party/gcc" path="src/third_party/gcc" />
   <project name="chromiumos/third_party/glibc" path="src/third_party/glibc" />
   <project name="chromiumos/third_party/glibc-ports" path="src/third_party/glibc-ports" />
