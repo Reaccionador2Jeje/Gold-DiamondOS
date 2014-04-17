@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "653ad3c6_60ad9cbd",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 307,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-04-17T23:31:49Z",
+      "side": 0,
+      "message": "style wise, might be nice to keep a blank line and a comment pointing out this section is for Chromium deps. otherwise, it looks like the file is unsorted.",
+      "revId": "7caa9da5572f677937fe2659675ff8cd79f7df90",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
