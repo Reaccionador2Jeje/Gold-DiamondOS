@@ -266,7 +266,7 @@ Your sources have been sync'd successfully.
            revision="refs/heads/chromeos-3.8" />
   <project path="src/third_party/kernel/3.10"
            name="chromiumos/third_party/kernel-next"
-           revision="refs/heads/chromeos-3.10" />
+           revision="refs/sandbox/benzh@chromium.org/rebase-verify-04-22-2014-test" />
   <project path="src/third_party/kernel/3.14"
            name="chromiumos/third_party/kernel-next"
            revision="refs/heads/chromeos-3.14-experiment" />
