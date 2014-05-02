@@ -1,0 +1,8 @@
+Code-Review+2: Jorge Lucangeli Obes <jorgelo@chromium.org>
+Verified+1: Gaurav Shah <gauravsh@chromium.org>
+Commit-Queue+1: Gaurav Shah <gauravsh@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Fri, 02 May 2014 01:09:46 +0000
+Reviewed-on: https://chromium-review.googlesource.com/197815
+Project: chromiumos/manifest
+Branch: refs/heads/master
