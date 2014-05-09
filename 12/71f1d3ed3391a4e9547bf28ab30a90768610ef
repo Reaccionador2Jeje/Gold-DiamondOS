@@ -1,0 +1,8 @@
+Code-Review+2: Olof Johansson <olofj@chromium.org>
+Verified+1: Gaurav Shah <gauravsh@chromium.org>
+Commit-Queue+1: Gaurav Shah <gauravsh@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Fri, 09 May 2014 19:47:19 +0000
+Reviewed-on: https://chromium-review.googlesource.com/198028
+Project: chromiumos/manifest
+Branch: refs/heads/master
