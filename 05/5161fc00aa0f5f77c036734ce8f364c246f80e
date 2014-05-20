@@ -1,0 +1,9 @@
+Verified+1: Olof Johansson <olofj@chromium.org>
+Code-Review+2: Sonny Rao <sonnyrao@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Olof Johansson <olofj@chromium.org>
+Submitted-by: Olof Johansson <olofj@chromium.org>
+Submitted-at: Tue, 20 May 2014 20:24:17 +0000
+Reviewed-on: https://chromium-review.googlesource.com/200591
+Project: chromiumos/manifest
+Branch: refs/heads/master
