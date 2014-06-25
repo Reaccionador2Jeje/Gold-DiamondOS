@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c4cd45a8_f77afafd",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-06-25T20:17:51Z",
+      "side": 1,
+      "message": "looks like you\u0027ve got a bad merge",
+      "revId": "f8e75ce0a95c05bc3c406dd2a41e6fde888ab306",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
