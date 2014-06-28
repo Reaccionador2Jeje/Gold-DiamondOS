@@ -1,0 +1,8 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Ben Chan <benchan@chromium.org>
+Verified+1: Ben Chan <benchan@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Sat, 28 Jun 2014 00:56:01 +0000
+Reviewed-on: https://chromium-review.googlesource.com/205587
+Project: chromiumos/manifest
+Branch: refs/heads/master
