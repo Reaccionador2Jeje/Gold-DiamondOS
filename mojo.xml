@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <include name="_remotes.xml" />
+
+  <project path="src/third_party/chromium_build"
+           name="chromium/src/build"
+           revision="refs/heads/master" remote="chromium" />
+  <project path="src/third_party/mojo"
+           name="chromium/src/mojo"
+           revision="refs/heads/master" remote="chromium" />
+
+</manifest>
