@@ -74,6 +74,8 @@ Your sources have been sync'd successfully.
            name="chromiumos/platform/gobi-cromo-plugin" />
   <project path="src/platform/google-breakpad"
            name="chromiumos/platform/google-breakpad" />
+  <project path="src/third_party/hwcplus-drm"
+           name="chromiumos/third_party/hwcplus-drm" />
   <project path="src/platform/init" name="chromiumos/platform/init" />
   <project path="src/platform/initramfs" name="chromiumos/platform/initramfs" />
   <project path="src/platform/inputcontrol" name="chromiumos/platform/inputcontrol" />
@@ -283,6 +285,9 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/mobile-broadband-provider-info" />
 
   <!-- Chromium repositories. -->
+  <project path="chromium/src/third_party/hwcplus"
+           name="chromium/src/third_party/hwcplus"
+           revision="refs/heads/master" remote="chromium" />
   <project path="chromium/src/third_party/libmtp"
            name="chromium/deps/libmtp"
            revision="refs/heads/master" remote="chromium" />
