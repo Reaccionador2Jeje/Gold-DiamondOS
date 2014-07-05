@@ -1,0 +1,8 @@
+Verified+1: Alex Vakulenko <avakulenko@chromium.org>
+Code-Review+2: Bertrand Simonnet <bsimonnet@chromium.org>
+Commit-Queue+1: Alex Vakulenko <avakulenko@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Sat, 05 Jul 2014 03:15:42 +0000
+Reviewed-on: https://chromium-review.googlesource.com/206548
+Project: chromiumos/manifest
+Branch: refs/heads/master
