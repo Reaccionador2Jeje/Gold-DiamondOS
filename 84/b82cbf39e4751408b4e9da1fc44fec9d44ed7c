@@ -1,0 +1,8 @@
+Code-Review+2: Gaurav Shah <gauravsh@chromium.org>
+Verified+1: Ben Chan <benchan@chromium.org>
+Commit-Queue+1: Ben Chan <benchan@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Fri, 11 Jul 2014 17:00:31 +0000
+Reviewed-on: https://chromium-review.googlesource.com/207239
+Project: chromiumos/manifest
+Branch: refs/heads/master
