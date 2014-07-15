@@ -1,0 +1,7 @@
+Code-Review+2: Bertrand Simonnet <bsimonnet@chromium.org>
+Verified+1: Alex Vakulenko <avakulenko@chromium.org>
+Submitted-by: Alex Vakulenko <avakulenko@chromium.org>
+Submitted-at: Tue, 15 Jul 2014 17:25:11 +0000
+Reviewed-on: https://chromium-review.googlesource.com/208118
+Project: chromiumos/manifest
+Branch: refs/heads/master
