@@ -1,0 +1,7 @@
+Code-Review+2: Alex Vakulenko <avakulenko@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Wed, 13 Aug 2014 23:28:32 +0000
+Reviewed-on: https://chromium-review.googlesource.com/212221
+Project: chromiumos/manifest
+Branch: refs/heads/master
