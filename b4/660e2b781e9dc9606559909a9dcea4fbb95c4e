@@ -1,0 +1,7 @@
+Code-Review+2: David James <davidjames@chromium.org>
+Verified+1: Stefan Zager <szager@chromium.org>
+Submitted-by: Stefan Zager <szager@chromium.org>
+Submitted-at: Thu, 21 Aug 2014 21:11:51 +0000
+Reviewed-on: https://chromium-review.googlesource.com/213524
+Project: chromiumos/manifest
+Branch: refs/heads/master
