@@ -1,0 +1,8 @@
+Verified+1: Chris Masone <cmasone@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Chris Masone <cmasone@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Thu, 28 Aug 2014 15:21:29 +0000
+Reviewed-on: https://chromium-review.googlesource.com/214660
+Project: chromiumos/manifest
+Branch: refs/heads/master
