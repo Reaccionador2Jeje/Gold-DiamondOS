@@ -1,0 +1,8 @@
+Code-Review+2: Aaron Durbin <adurbin@chromium.org>
+Commit-Queue+1: Stefan Reinauer <reinauer@chromium.org>
+Verified+1: Stefan Reinauer <reinauer@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 11 Nov 2014 00:10:20 +0000
+Reviewed-on: https://chromium-review.googlesource.com/227502
+Project: chromiumos/manifest
+Branch: refs/heads/master
