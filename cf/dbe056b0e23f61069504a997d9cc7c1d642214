@@ -1,0 +1,8 @@
+Code-Review+2: Vadim Shtayura <vadimsh@chromium.org>
+Commit-Queue+1: Charles Mooney <charliemooney@chromium.org>
+Verified+1: Charles Mooney <charliemooney@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 18 Nov 2014 03:32:58 +0000
+Reviewed-on: https://chromium-review.googlesource.com/230181
+Project: chromiumos/manifest
+Branch: refs/heads/master
