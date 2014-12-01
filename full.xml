@@ -27,6 +27,9 @@ Your sources have been sync'd successfully.
            name="external/swarming.client"
            revision="27f03da8d26f0be8ab26fb39847d1d456681936b"
            remote="chromium" />
+  <project path="chromium/src/components/metrics"
+           name="chromium/src/components/metrics"
+           revision="98a769a9a70b2ff0dbcf4962c5d79b29a60c8860" />
   <project path="src/platform2" name="chromiumos/platform2" />
   <project path="src/platform/assets" name="chromiumos/platform/assets" />
   <project path="src/platform/audiotest" name="chromiumos/platform/audiotest" />
