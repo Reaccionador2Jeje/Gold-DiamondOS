@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dfc5197a_d92293d0",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-02T04:40:44Z",
+      "side": 1,
+      "message": "i think you want that down here",
+      "revId": "67ad58baf95dad7770923bca007418f588149d02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
