@@ -16,6 +16,24 @@
       "revId": "67ad58baf95dad7770923bca007418f588149d02",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfb999d9_5c7c1158",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 1108774
+      },
+      "writtenOn": "2014-12-02T16:29:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dfc5197a_d92293d0",
+      "revId": "67ad58baf95dad7770923bca007418f588149d02",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
