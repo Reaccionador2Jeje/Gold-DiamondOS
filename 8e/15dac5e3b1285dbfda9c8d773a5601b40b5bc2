@@ -1,0 +1,8 @@
+Code-Review+2: Chung-yih Wang <cywang@chromium.org>
+Commit-Queue+1: Shyh-In Hwang <josephsih@chromium.org>
+Verified+1: Shyh-In Hwang <josephsih@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Tue, 02 Dec 2014 12:45:51 +0000
+Reviewed-on: https://chromium-review.googlesource.com/231636
+Project: chromiumos/manifest
+Branch: refs/heads/master
