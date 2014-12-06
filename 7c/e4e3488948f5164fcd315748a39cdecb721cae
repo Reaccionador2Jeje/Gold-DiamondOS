@@ -1,0 +1,8 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Nam Nguyen <namnguyen@chromium.org>
+Verified+1: Nam Nguyen <namnguyen@chromium.org>
+Submitted-by: chrome-internal-fetch <chrome-internal-fetch@google.com>
+Submitted-at: Sat, 06 Dec 2014 02:34:28 +0000
+Reviewed-on: https://chromium-review.googlesource.com/233624
+Project: chromiumos/manifest
+Branch: refs/heads/master
