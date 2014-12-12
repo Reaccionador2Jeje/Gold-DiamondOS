@@ -16,6 +16,24 @@
       "revId": "61453e23062b716f6c2846d725ff39b97eb6c1f8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "04e04612_b487c6f3",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 259,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-12T16:00:51Z",
+      "side": 1,
+      "message": "thanks, i\u0027ve updated another CL to fix it",
+      "parentUuid": "a4ba1aec_3bb5033e",
+      "revId": "61453e23062b716f6c2846d725ff39b97eb6c1f8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
