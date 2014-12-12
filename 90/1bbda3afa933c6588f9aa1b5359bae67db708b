@@ -1,0 +1,7 @@
+Code-Review+2: Nam Nguyen <namnguyen@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Fri, 12 Dec 2014 20:01:04 +0000
+Reviewed-on: https://chromium-review.googlesource.com/234812
+Project: chromiumos/manifest
+Branch: refs/heads/master
