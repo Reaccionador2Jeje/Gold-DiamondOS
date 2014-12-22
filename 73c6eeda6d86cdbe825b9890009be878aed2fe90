@@ -16,6 +16,24 @@
       "revId": "73c6eeda6d86cdbe825b9890009be878aed2fe90",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "01faf8f2_feec5d1d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2014-12-22T18:28:11Z",
+      "side": 1,
+      "message": "the internal manifest lists the public and private manifests, but the public repo can only list the public manifest",
+      "parentUuid": "e10884db_dd299f74",
+      "revId": "73c6eeda6d86cdbe825b9890009be878aed2fe90",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
