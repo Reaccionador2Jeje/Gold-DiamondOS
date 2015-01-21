@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4beecfc7_8d6c8174",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1002073
+      },
+      "writtenOn": "2015-01-21T00:06:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8b2527f1_8ad8eb81",
+      "revId": "46e6ecaad5b2809045a2c71ea970bf4e29ab6068",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b1ab3b5_c95f952e",
         "filename": "full.xml",
         "patchSetId": 1
@@ -47,6 +65,24 @@
       "writtenOn": "2015-01-20T23:35:30Z",
       "side": 1,
       "message": "convert tab to spaces?",
+      "revId": "46e6ecaad5b2809045a2c71ea970bf4e29ab6068",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4beecfc7_ed79c530",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1002073
+      },
+      "writtenOn": "2015-01-21T00:06:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8b2527f1_8a0aab41",
       "revId": "46e6ecaad5b2809045a2c71ea970bf4e29ab6068",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
