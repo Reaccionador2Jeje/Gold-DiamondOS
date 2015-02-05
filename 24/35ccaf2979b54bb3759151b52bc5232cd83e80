@@ -1,0 +1,7 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Verified+1: David Riley <davidriley@chromium.org>
+Submitted-by: David Riley <davidriley@chromium.org>
+Submitted-at: Thu, 05 Feb 2015 05:38:48 +0000
+Reviewed-on: https://chromium-review.googlesource.com/246160
+Project: chromiumos/manifest
+Branch: refs/heads/factory-ryu-6486.14.B
