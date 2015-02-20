@@ -1,0 +1,9 @@
+Code-Review+2: Katie Roberts-Hoffman <katierh@chromium.org>
+Commit-Queue+1: Daniel Kurtz <djkurtz@chromium.org>
+Trybot-Ready+1: Daniel Kurtz <djkurtz@chromium.org>
+Verified+1: Daniel Kurtz <djkurtz@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Fri, 20 Feb 2015 01:26:55 +0000
+Reviewed-on: https://chromium-review.googlesource.com/250246
+Project: chromiumos/manifest
+Branch: refs/heads/master
