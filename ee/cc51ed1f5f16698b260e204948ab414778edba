@@ -1,0 +1,8 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Commit-Queue+1: Yiming Chen <yimingc@chromium.org>
+Verified+1: Yiming Chen <yimingc@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Thu, 05 Mar 2015 01:11:43 +0000
+Reviewed-on: https://chromium-review.googlesource.com/255680
+Project: chromiumos/manifest
+Branch: refs/heads/master
