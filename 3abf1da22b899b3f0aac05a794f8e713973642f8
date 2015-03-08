@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7d41c2f_3923cbd7",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1000021
+      },
+      "writtenOn": "2015-03-08T16:10:31Z",
+      "side": 1,
+      "message": "Just curious but a few of the cl\u0027s have added trailing linefeeds.  Is this purposeful?",
+      "range": {
+        "startLine": 221,
+        "startChar": 51,
+        "endLine": 221,
+        "endChar": 53
+      },
+      "revId": "3abf1da22b899b3f0aac05a794f8e713973642f8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
