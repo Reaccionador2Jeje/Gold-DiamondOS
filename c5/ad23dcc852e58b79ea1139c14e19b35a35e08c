@@ -1,0 +1,7 @@
+Code-Review+2: Mike Truty <truty@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Mon, 09 Mar 2015 16:43:28 +0000
+Reviewed-on: https://chromium-review.googlesource.com/257241
+Project: chromiumos/manifest
+Branch: refs/heads/master
