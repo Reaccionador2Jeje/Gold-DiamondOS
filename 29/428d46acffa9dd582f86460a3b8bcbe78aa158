@@ -1,0 +1,7 @@
+Code-Review+2: Darren Krahn <dkrahn@chromium.org>
+Verified+1: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Wed, 11 Mar 2015 02:52:14 +0000
+Reviewed-on: https://chromium-review.googlesource.com/256801
+Project: chromiumos/manifest
+Branch: refs/heads/master
