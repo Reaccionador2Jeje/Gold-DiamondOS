@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "43d246e8_759b024c",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2015-03-26T20:24:50Z",
+      "side": 1,
+      "message": "Should repositories that list a branch be pinned, or not?",
+      "revId": "07c4d3c33039a5889b0c07e5183608004a52a309",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "a37b02ac_b54740a8",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2015-03-26T20:24:50Z",
+      "side": 1,
+      "message": "Should every repository that lists an explicit revision be pinned?",
+      "revId": "07c4d3c33039a5889b0c07e5183608004a52a309",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
