@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "a37b02ac_58f2a1b6",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1002639
+      },
+      "writtenOn": "2015-03-26T20:54:59Z",
+      "side": 1,
+      "message": "There is no heuristic with the explicit tags. \nIf branch-mode\u003d\"create\", a new barnch is created in the git-repo, and new branch name is used.\nIf branch-mode\u003d\"pin\", they\u0027ll be pinned to sha1, if branch-mode\u003d\"tot\", they\u0027ll continue pointing to the same branch as here.\n\nAdded unittests to ensure I\u0027m not lying.",
+      "parentUuid": "43d246e8_759b024c",
+      "revId": "07c4d3c33039a5889b0c07e5183608004a52a309",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a37b02ac_b54740a8",
         "filename": "full.xml",
         "patchSetId": 1
@@ -30,6 +48,24 @@
       "writtenOn": "2015-03-26T20:24:50Z",
       "side": 1,
       "message": "Should every repository that lists an explicit revision be pinned?",
+      "revId": "07c4d3c33039a5889b0c07e5183608004a52a309",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "43d246e8_3527ba6a",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1002639
+      },
+      "writtenOn": "2015-03-26T20:54:59Z",
+      "side": 1,
+      "message": "No.\nThat wasn\u0027t the old behaviour. It isn\u0027t the new behaviour.\nThose two things are independent.\n\n\u003c project revision\u003d\"sha1\" branch-mode\u003d\"create\" /\u003e\nGives:\n  A new branch is created in the git-repo.\n  branched manifest has:\n    \u003c project revision\u003d\"sha1\" branch-mode\u003d\"create\" /\u003e\n\n\n\u003c project revision\u003d\"sha1\" branch-mode\u003d\"pin\" /\u003e\nGives:\n  No new branch is created in the git-repo\n  branched manifest has:\n    \u003c project revision\u003d\"sha1\" branch-mode\u003d\"create\" /\u003e\n\n\u003c project revision\u003d\"sha1\" branch-mode\u003d\"tot\" /\u003e\nGives:\n  No new branch is created in the git-repo\n  branched manifest has:\n    \u003c project revision\u003d\"sha1\" branch-mode\u003d\"tot\" /\u003e\n  This is a weird case, because there is no way to even know what \"tot\" is. So we leave it pinned to sha1.\n\nAdded unittests to ensure I\u0027m not lying.",
+      "parentUuid": "a37b02ac_b54740a8",
       "revId": "07c4d3c33039a5889b0c07e5183608004a52a309",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
