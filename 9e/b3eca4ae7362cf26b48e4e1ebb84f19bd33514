@@ -1,0 +1,8 @@
+Trybot-Ready+1: Prathmesh Prabhu <pprabhu@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Verified+1: Prathmesh Prabhu <pprabhu@chromium.org>
+Submitted-by: Prathmesh Prabhu <pprabhu@chromium.org>
+Submitted-at: Tue, 31 Mar 2015 23:50:48 +0000
+Reviewed-on: https://chromium-review.googlesource.com/263176
+Project: chromiumos/manifest
+Branch: refs/heads/master
