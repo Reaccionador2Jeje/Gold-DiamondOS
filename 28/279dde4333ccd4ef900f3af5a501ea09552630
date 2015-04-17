@@ -1,0 +1,8 @@
+Code-Review+2: Sonny Rao <sonnyrao@chromium.org>
+Commit-Queue+1: Bernie Thompson <bhthompson@chromium.org>
+Verified+1: Bernie Thompson <bhthompson@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Fri, 17 Apr 2015 21:49:39 +0000
+Reviewed-on: https://chromium-review.googlesource.com/265931
+Project: chromiumos/manifest
+Branch: refs/heads/factory-rambi-6420.B
