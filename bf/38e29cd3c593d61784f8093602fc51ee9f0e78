@@ -1,0 +1,9 @@
+Verified+1: Bryan Freed <bfreed@chromium.org>
+Code-Review+2: Filipe Brandenburger <filbranden@chromium.org>
+Code-Review+2: Sameer Nanda <snanda@chromium.org>
+Commit-Queue+1: Bryan Freed <bfreed@chromium.org>
+Submitted-by: Bryan Freed <bfreed@chromium.org>
+Submitted-at: Mon, 27 Apr 2015 22:29:55 +0000
+Reviewed-on: https://chromium-review.googlesource.com/267085
+Project: chromiumos/manifest
+Branch: refs/heads/master
