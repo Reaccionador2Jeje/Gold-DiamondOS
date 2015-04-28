@@ -1,0 +1,7 @@
+Code-Review+2: Bertrand Simonnet <bsimonnet@chromium.org>
+Verified+1: Don Garrett <dgarrett@chromium.org>
+Submitted-by: Don Garrett <dgarrett@chromium.org>
+Submitted-at: Tue, 28 Apr 2015 18:31:49 +0000
+Reviewed-on: https://chromium-review.googlesource.com/267561
+Project: chromiumos/manifest
+Branch: refs/heads/master
