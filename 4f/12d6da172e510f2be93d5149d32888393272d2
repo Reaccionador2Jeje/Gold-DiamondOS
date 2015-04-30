@@ -1,0 +1,8 @@
+Code-Review+2: Bryan Freed <bfreed@chromium.org>
+Commit-Queue+1: Bryan Freed <bfreed@chromium.org>
+Verified+1: Bryan Freed <bfreed@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Thu, 30 Apr 2015 05:56:57 +0000
+Reviewed-on: https://chromium-review.googlesource.com/267817
+Project: chromiumos/manifest
+Branch: refs/heads/master
