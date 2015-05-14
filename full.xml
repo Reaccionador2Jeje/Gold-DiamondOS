@@ -58,7 +58,8 @@ Your sources have been sync'd successfully.
   <project path="src/platform/dev" name="chromiumos/platform/dev-util"
            groups="minilayout,project_sdk,buildtools" />
   <project path="src/platform/drm-tests" name="chromiumos/platform/drm-tests" />
-  <project path="src/platform/ec" name="chromiumos/platform/ec" />
+  <project path="src/platform/ec" name="chromiumos/platform/ec"
+           groups="minilayout,project_sdk,buildtools" />
   <project path="src/third_party/edk2"
            name="chromiumos/third_party/edk2"
            revision="refs/heads/chromeos-2014.04" />
