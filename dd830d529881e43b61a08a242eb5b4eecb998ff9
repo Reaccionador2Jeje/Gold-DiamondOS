@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cd302581_4a500330",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1002124
+      },
+      "writtenOn": "2015-05-20T13:43:19Z",
+      "side": 1,
+      "message": "CQ-DEPEND on the config CL and have it point back here.",
+      "revId": "dd830d529881e43b61a08a242eb5b4eecb998ff9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
