@@ -52,6 +52,24 @@
       "revId": "9889760980a3c53ac3e8d58a09ea835a470163ef",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d343566_b6f90096",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-05-20T17:30:10Z",
+      "side": 1,
+      "message": "sounds fine.  let\u0027s use u-boot/next then.",
+      "parentUuid": "2d37016d_9b1e50e3",
+      "revId": "9889760980a3c53ac3e8d58a09ea835a470163ef",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
