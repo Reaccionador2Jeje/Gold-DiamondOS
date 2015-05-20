@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ed8ec97f_55ef5c30",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2015-05-20T06:01:46Z",
+      "side": 1,
+      "message": "can we get rid of this ugly files/ convention too while we\u0027re here ?  we\u0027ve fixed it in most other places too.",
+      "revId": "9889760980a3c53ac3e8d58a09ea835a470163ef",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
