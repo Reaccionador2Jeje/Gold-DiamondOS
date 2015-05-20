@@ -34,6 +34,24 @@
       "revId": "9889760980a3c53ac3e8d58a09ea835a470163ef",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d37016d_9b1e50e3",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000294
+      },
+      "writtenOn": "2015-05-20T17:16:05Z",
+      "side": 1,
+      "message": "My intent is that this would not last long, and would eventually go away. I\u0027m not sure we want multiple versions of U-Boot to exist for longer than necessary.",
+      "parentUuid": "4d343566_6bf5d1cd",
+      "revId": "9889760980a3c53ac3e8d58a09ea835a470163ef",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
