@@ -70,6 +70,24 @@
       "revId": "9889760980a3c53ac3e8d58a09ea835a470163ef",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "8d2aad12_48d6cfed",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 261,
+      "author": {
+        "id": 1000294
+      },
+      "writtenOn": "2015-05-20T17:48:04Z",
+      "side": 1,
+      "message": "OK. If we end up adding an old version for some reason I\u0027ll make sure to do it as you say.",
+      "parentUuid": "4d343566_b6f90096",
+      "revId": "9889760980a3c53ac3e8d58a09ea835a470163ef",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
