@@ -22,6 +22,30 @@
       "revId": "7dc4c3e23a473b47d290dfe9049fa80f01db58c8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ed4089d5_ce174b43",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1000039
+      },
+      "writtenOn": "2015-05-21T19:07:52Z",
+      "side": 1,
+      "message": "ah, makes sense - I just saw that it is not sorted and decided to add it in the end, but it is partially sorted, moved.",
+      "parentUuid": "adfdb1c1_b0d903f7",
+      "range": {
+        "startLine": 230,
+        "startChar": 0,
+        "endLine": 230,
+        "endChar": 1
+      },
+      "revId": "7dc4c3e23a473b47d290dfe9049fa80f01db58c8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
