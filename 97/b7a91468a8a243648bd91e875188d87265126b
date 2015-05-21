@@ -1,0 +1,8 @@
+Commit-Queue+1: Stefan Reinauer <reinauer@chromium.org>
+Verified+1: Stefan Reinauer <reinauer@chromium.org>
+Code-Review+2: Patrick Georgi <pgeorgi@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Thu, 21 May 2015 17:39:13 +0000
+Reviewed-on: https://chromium-review.googlesource.com/272479
+Project: chromiumos/manifest
+Branch: refs/heads/master
