@@ -1,0 +1,9 @@
+Commit-Queue+1: Simon Glass <sjg@chromium.org>
+Trybot-Ready+1: Simon Glass <sjg@chromium.org>
+Verified+1: Simon Glass <sjg@chromium.org>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Fri, 22 May 2015 04:10:17 +0000
+Reviewed-on: https://chromium-review.googlesource.com/271614
+Project: chromiumos/manifest
+Branch: refs/heads/master
