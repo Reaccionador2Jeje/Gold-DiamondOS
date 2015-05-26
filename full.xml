@@ -126,6 +126,11 @@ Your sources have been sync'd successfully.
   <project path="src/third_party/android_mtdutils"
            name="chromiumos/third_party/android_mtdutils"
            revision="chromeos" />
+  <project path="src/third_party/arm-trusted-firmware"
+           name="chromiumos/third_party/arm-trusted-firmware"
+           revision="c163ec455b9f7432a8f677b8d35981e6d11b39cb">
+    <annotation name="branch-mode" value="pin" />
+  </project>
   <project path="src/third_party/atheros"
            name="chromiumos/third_party/atheros" />
   <project path="src/third_party/bluez"
