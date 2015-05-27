@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ed56c9ec_789895bf",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2015-05-27T21:55:59Z",
+      "side": 1,
+      "message": "I have no idea what this line means, I just saw it somewhere else and thought it looked nice. If it doesn\u0027t belong here please let me know.",
+      "revId": "fa1fa550fb5e2cd005e419937c7e4315e41b1035",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
