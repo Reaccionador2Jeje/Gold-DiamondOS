@@ -34,6 +34,24 @@
       "revId": "fa1fa550fb5e2cd005e419937c7e4315e41b1035",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d54fde2_6463928c",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2015-05-27T23:19:48Z",
+      "side": 1,
+      "message": "Oh, okay, that was not the intention. I do want us to create normal firmware branches for this. When they\u0027re initially branched off they should point to the revision that was pinned here in the manifest at that time, but then they should be unaffected by later manifest changes and instead we should be able to upload normal changes and cherry-picks onto the branch via Gerrit.\n\nCan I get that behavior somehow? Would just leaving the annotation here out do that?",
+      "parentUuid": "0d54fde2_c4cc3e3d",
+      "revId": "fa1fa550fb5e2cd005e419937c7e4315e41b1035",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
