@@ -70,6 +70,24 @@
       "revId": "fa1fa550fb5e2cd005e419937c7e4315e41b1035",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cd3d85a0_7a85de09",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1002133
+      },
+      "writtenOn": "2015-05-27T23:47:10Z",
+      "side": 1,
+      "message": "Almost, but how would I move refs/heads/master? This is something that might need to change a lot during development of a new board, I think assigning a bug to Chrome Infra every time wouldn\u0027t really scale to our needs. The nice thing about the manifest is that any developer on the firmware team can simply put a CL with the new commit SHA on Gerrit, get it +2ed, get the benefit of a CQ on submission, etc. We need something that doesn\u0027t require magic git access rights and that still makes sure we can\u0027t accidentally break the tree when moving to an incompatible new version (which is the only reason to not auto-uprev this all the time anyway, otherwise that\u0027s what I would want).",
+      "parentUuid": "0d54fde2_c47a7ee9",
+      "revId": "fa1fa550fb5e2cd005e419937c7e4315e41b1035",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
