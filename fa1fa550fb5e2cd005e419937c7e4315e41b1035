@@ -52,6 +52,24 @@
       "revId": "fa1fa550fb5e2cd005e419937c7e4315e41b1035",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d54fde2_c47a7ee9",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1002639
+      },
+      "writtenOn": "2015-05-27T23:31:19Z",
+      "side": 1,
+      "message": "From what you say it looks like there is some version c163ec upstream that you want to track on the CrOS tot. Then, when branching, you want to create a branch on the project at that version, and be able to work on that branch from that point onwards.\n\nThe way to do that is to make refs/heads/master for your project be at c163ec, and do no revision pinning at all in the manifest.\nBranching will work as usual, and create the branch from the right revision.\n\nIf in the future, you decide you want tot to track some later revision, it\u0027s as simple as moving your refs/heads/master.\n\nThat\u0027s how we usually track upstream projects. Have our master be non-tracking, and update our master as needed.\nThis relates to our discussion on the bug as well.\n\nDoes that satisfy your needs?",
+      "parentUuid": "0d54fde2_6463928c",
+      "revId": "fa1fa550fb5e2cd005e419937c7e4315e41b1035",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
