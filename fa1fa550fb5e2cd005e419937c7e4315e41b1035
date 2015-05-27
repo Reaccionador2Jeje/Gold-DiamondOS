@@ -16,6 +16,24 @@
       "revId": "fa1fa550fb5e2cd005e419937c7e4315e41b1035",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0d54fde2_c4cc3e3d",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1002639
+      },
+      "writtenOn": "2015-05-27T23:13:32Z",
+      "side": 1,
+      "message": "That\u0027s the right way to pin a repo to a particular git sha.\nIt tells our branching scripts to not try to branch from the pinned sha.\n\nNote that this means that in the normal release branching for CrOS, your repo will remain pinned to the particular revision you mention here.\n\nHow do you intend to create, and work on the firmware branches?",
+      "parentUuid": "ed56c9ec_789895bf",
+      "revId": "fa1fa550fb5e2cd005e419937c7e4315e41b1035",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
