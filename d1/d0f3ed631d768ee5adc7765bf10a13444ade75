@@ -1,0 +1,8 @@
+Code-Review+2: Prathmesh Prabhu <pprabhu@chromium.org>
+Commit-Queue+1: Julius Werner <jwerner@chromium.org>
+Verified+1: Julius Werner <jwerner@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Wed, 03 Jun 2015 02:10:01 +0000
+Reviewed-on: https://chromium-review.googlesource.com/273584
+Project: chromiumos/manifest
+Branch: refs/heads/master
