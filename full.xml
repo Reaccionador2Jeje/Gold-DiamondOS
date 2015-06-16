@@ -73,6 +73,8 @@ Your sources have been sync'd successfully.
   <project path="src/platform/gestures"
            name="chromiumos/platform/gestures" />
   <project path="src/platform/go-seccomp" name="chromiumos/platform/go-seccomp" />
+  <project path="src/third_party/go-glog" name="external/github.com/golang/glog" />
+  <project path="src/third_party/go-protobuf" name="external/github.com/golang/protobuf" />
   <project path="src/platform/google-breakpad"
            name="chromiumos/platform/google-breakpad" />
   <project path="src/platform/initramfs" name="chromiumos/platform/initramfs" />
