@@ -139,7 +139,9 @@ Your sources have been sync'd successfully.
   <project path="src/third_party/bsdiff"
            name="chromiumos/third_party/bsdiff" />
   <project path="src/third_party/cbootimage"
-           name="chromiumos/third_party/cbootimage" />
+           name="chromiumos/third_party/cbootimage" >
+    <annotation name="branch-mode" value="pin" />
+  </project>
   <project path="src/third_party/chrontel"
            name="chromiumos/third_party/chrontel" />
   <project path="src/third_party/cypress-tools"
