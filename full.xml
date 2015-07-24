@@ -308,12 +308,22 @@ Your sources have been sync'd successfully.
   <project path="src/platform/core"
            name="platform/system/core"
            remote="aosp" />
+  <project path="src/aosp/external/libchromeos"
+           name="platform/external/libchromeos"
+           remote="aosp" />
   <project path="src/platform/libhardware"
            name="platform/hardware/libhardware"
            remote="aosp" />
   <project path="src/third_party/modp_b64"
            name="platform/external/modp_b64"
            remote="aosp" />
+  <project path="src/aosp/system/update_engine"
+           name="platform/system/update_engine"
+           remote="aosp" />
+  <project path="src/aosp/system/wifi"
+           name="platform/system/wifi"
+           remote="aosp" />
+
 
   <!-- Manifests are not standard projects. -->
   <project path="manifest" name="chromiumos/manifest" />
