@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "2da466b9_799bbbfa",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1002363
+      },
+      "writtenOn": "2015-07-24T21:01:54Z",
+      "side": 1,
+      "message": "Just so we\u0027re on the same page: shill provides connectivity beyond wifi.  Also, there are going to be more connectivity pieces other than shill that will be necessary, so shill will be a subdirectory of whatever this will be named (my preference: \"connectivity\").  Just so we\u0027re on the same page.",
+      "range": {
+        "startLine": 324,
+        "startChar": 33,
+        "endLine": 324,
+        "endChar": 37
+      },
+      "revId": "0858a784baafc812dcb75b870766580539d777a8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
