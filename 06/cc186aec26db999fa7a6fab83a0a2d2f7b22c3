@@ -1,0 +1,9 @@
+Code-Review+2: Patrick Georgi <pgeorgi@chromium.org>
+Trybot-Ready+1: Patrick Georgi <pgeorgi@chromium.org>
+Commit-Queue+1: Patrick Georgi <pgeorgi@chromium.org>
+Verified+1: Patrick Georgi <pgeorgi@chromium.org>
+Submitted-by: ChromeOS Commit Bot <chromeos-commit-bot@chromium.org>
+Submitted-at: Sat, 25 Jul 2015 17:45:13 +0000
+Reviewed-on: https://chromium-review.googlesource.com/285241
+Project: chromiumos/manifest
+Branch: refs/heads/master
