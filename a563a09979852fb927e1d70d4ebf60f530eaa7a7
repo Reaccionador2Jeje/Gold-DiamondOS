@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad977653_a6a89a0f",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1001823
+      },
+      "writtenOn": "2015-07-27T14:22:13Z",
+      "side": 1,
+      "message": "Can we get libchrome in here too?",
+      "revId": "a563a09979852fb927e1d70d4ebf60f530eaa7a7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
