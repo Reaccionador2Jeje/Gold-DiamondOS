@@ -22,6 +22,30 @@
       "revId": "f4867f72633bf770c548b005c1c639b8f6c7c2e2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e4434d7f_815e1c47",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1001834
+      },
+      "writtenOn": "2015-08-13T21:26:06Z",
+      "side": 1,
+      "message": "I notice upload_symbols uses isolate server, how can i verify that upload_symbols still works?",
+      "parentUuid": "e4434d7f_a11b58a4",
+      "range": {
+        "startLine": 15,
+        "startChar": 5,
+        "endLine": 15,
+        "endChar": 9
+      },
+      "revId": "f4867f72633bf770c548b005c1c639b8f6c7c2e2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
