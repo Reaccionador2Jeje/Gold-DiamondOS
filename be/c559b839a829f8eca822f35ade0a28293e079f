@@ -1,0 +1,7 @@
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Verified+1: Fang Deng <fdeng@chromium.org>
+Submitted-by: Fang Deng <fdeng@chromium.org>
+Submitted-at: Mon, 24 Aug 2015 20:15:05 +0000
+Reviewed-on: https://chromium-review.googlesource.com/293305
+Project: chromiumos/manifest
+Branch: refs/heads/master
