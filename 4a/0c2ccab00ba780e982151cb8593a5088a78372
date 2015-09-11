@@ -1,0 +1,8 @@
+Code-Review+2: Aviv Keshet <akeshet@chromium.org>
+Commit-Queue+1: Fang Deng <fdeng@chromium.org>
+Verified+1: Fang Deng <fdeng@chromium.org>
+Submitted-by: ChromeOS bot <3su6n15k.default@developer.gserviceaccount.com>
+Submitted-at: Fri, 11 Sep 2015 19:59:29 +0000
+Reviewed-on: https://chromium-review.googlesource.com/297782
+Project: chromiumos/manifest
+Branch: refs/heads/release-R46-7390.B
