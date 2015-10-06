@@ -1,0 +1,8 @@
+Commit-Queue+1: Andrey Ulanov <andreyu@google.com>
+Verified+1: Andrey Ulanov <andreyu@google.com>
+Code-Review+2: Mike Frysinger <vapier@chromium.org>
+Submitted-by: Mike Frysinger <vapier@chromium.org>
+Submitted-at: Tue, 06 Oct 2015 18:53:39 +0000
+Reviewed-on: https://chromium-review.googlesource.com/304195
+Project: chromiumos/manifest
+Branch: refs/heads/master
