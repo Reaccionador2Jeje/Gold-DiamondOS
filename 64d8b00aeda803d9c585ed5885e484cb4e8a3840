@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "451b415b_c3dfd6e7",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1108779
+      },
+      "writtenOn": "2015-10-08T22:25:22Z",
+      "side": 1,
+      "message": "can you keep the list in alphabetical order?",
+      "range": {
+        "startLine": 297,
+        "startChar": 35,
+        "endLine": 297,
+        "endChar": 43
+      },
+      "revId": "64d8b00aeda803d9c585ed5885e484cb4e8a3840",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
