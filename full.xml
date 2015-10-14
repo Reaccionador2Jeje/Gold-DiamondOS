@@ -315,6 +315,9 @@ Your sources have been sync'd successfully.
   <project path="src/aosp/system/connectivity/shill"
            name="platform/system/connectivity/shill"
            remote="aosp" />
+  <project path="src/aosp/system/core"
+           name="platform/system/core"
+           remote="aosp" />
   <project path="src/aosp/system/firewalld"
            name="platform/system/firewalld"
            remote="aosp" />
