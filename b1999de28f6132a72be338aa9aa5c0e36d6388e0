@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bbc4277e_9963fbc0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000758
+      },
+      "writtenOn": "2015-11-23T23:51:50Z",
+      "side": 1,
+      "message": "nit: s/remove/converge",
+      "revId": "b1999de28f6132a72be338aa9aa5c0e36d6388e0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
