@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "25e49625_ccf08f50",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000487
+      },
+      "writtenOn": "2015-12-16T00:21:13Z",
+      "side": 1,
+      "message": "You meant a76b9eed7a56c4fd587ace548226e8e8697dbd15 ?",
+      "range": {
+        "startLine": 35,
+        "startChar": 27,
+        "endLine": 35,
+        "endChar": 28
+      },
+      "revId": "e77f7ff4ae7536d55ecd6094c326b81a4dcad1d7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
