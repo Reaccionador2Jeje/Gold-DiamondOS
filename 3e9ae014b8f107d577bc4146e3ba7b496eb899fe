@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b4a43ebb_041b264d",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1119004
+      },
+      "writtenOn": "2016-01-26T19:31:14Z",
+      "side": 1,
+      "message": "The latest commit on that repo is \"08056836f2b4a5747daff75435d10d649bed22f6\", which is one commit ahead of this one. Is there any specific reason to stick with this commit?",
+      "range": {
+        "startLine": 143,
+        "startChar": 21,
+        "endLine": 143,
+        "endChar": 61
+      },
+      "revId": "3e9ae014b8f107d577bc4146e3ba7b496eb899fe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
