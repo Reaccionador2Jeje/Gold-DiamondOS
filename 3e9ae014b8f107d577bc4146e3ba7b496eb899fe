@@ -46,6 +46,30 @@
       "revId": "3e9ae014b8f107d577bc4146e3ba7b496eb899fe",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "54c4e260_09425941",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1119004
+      },
+      "writtenOn": "2016-01-26T19:55:35Z",
+      "side": 1,
+      "message": "Sure, and if possible, add a comment in the DEPS file that any change there should be reflected here.\nAlternately, the ebuild should have a comment on how to keep these in sync.",
+      "parentUuid": "14beeac6_e21b785b",
+      "range": {
+        "startLine": 143,
+        "startChar": 21,
+        "endLine": 143,
+        "endChar": 61
+      },
+      "revId": "3e9ae014b8f107d577bc4146e3ba7b496eb899fe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
