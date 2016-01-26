@@ -164,6 +164,8 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/hwcplus-drm" />
   <project path="src/third_party/khronos"
            name="chromiumos/third_party/khronos" />
+  <project path="src/third_party/libdrm"
+           name="chromiumos/third_party/libdrm" />
   <project path="src/third_party/libmbim"
            name="chromiumos/third_party/libmbim" />
   <project path="src/third_party/libqmi"
