@@ -70,6 +70,30 @@
       "revId": "3e9ae014b8f107d577bc4146e3ba7b496eb899fe",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b4a43ebb_1f244fef",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-01-26T21:16:29Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "54c4e260_09425941",
+      "range": {
+        "startLine": 143,
+        "startChar": 21,
+        "endLine": 143,
+        "endChar": 61
+      },
+      "revId": "3e9ae014b8f107d577bc4146e3ba7b496eb899fe",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
