@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "14950abd_30e7ee41",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-02-01T21:54:34Z",
+      "side": 1,
+      "message": "pretty sure you don\u0027t want that trailing comma",
+      "revId": "1ce3a8472f17a0744bfaa2ede53ae8c0a5cc02c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "9489faaa_285b0a3a",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-02-01T21:54:34Z",
+      "side": 1,
+      "message": "usually we put a space before the /",
+      "revId": "1ce3a8472f17a0744bfaa2ede53ae8c0a5cc02c7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
