@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "349a0eef_ce038524",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-02-02T00:12:50Z",
+      "side": 1,
+      "message": "this needs to be the name as it exists on the server.  so you\u0027ll want \"external/github.com/google/oauth2client\".",
+      "revId": "961d4f06a6994e6814016908e46635ee687bd5c1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
