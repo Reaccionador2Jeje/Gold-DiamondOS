@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "14950abd_c73c5111",
+        "filename": "full.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-02-02T01:22:42Z",
+      "side": 1,
+      "message": "\"o\" before \"p\" :)",
+      "revId": "3b92ef952278ee5e681d157901d0da8d90895037",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
