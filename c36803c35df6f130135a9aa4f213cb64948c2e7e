@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "31fce07c_165a5978",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1001834
+      },
+      "writtenOn": "2016-02-04T00:07:35Z",
+      "side": 1,
+      "message": "oh, here it is. ignore my comment on the other cl.",
+      "range": {
+        "startLine": 35,
+        "startChar": 21,
+        "endLine": 35,
+        "endChar": 61
+      },
+      "revId": "c36803c35df6f130135a9aa4f213cb64948c2e7e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
