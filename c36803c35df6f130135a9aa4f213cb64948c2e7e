@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "d19b848b_01d08aed",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1127650
+      },
+      "writtenOn": "2016-02-04T00:32:28Z",
+      "side": 1,
+      "message": "For that, we need https://chromium-review.googlesource.com/#/c/325831/",
+      "parentUuid": "31fce07c_961f699c",
+      "revId": "c36803c35df6f130135a9aa4f213cb64948c2e7e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "31fce07c_165a5978",
         "filename": "full.xml",
         "patchSetId": 1
