@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "31fce07c_961f699c",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1001834
+      },
+      "writtenOn": "2016-02-04T00:08:14Z",
+      "side": 1,
+      "message": "same here, will chromite still be able to import oauth2client?",
+      "revId": "c36803c35df6f130135a9aa4f213cb64948c2e7e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "31fce07c_165a5978",
         "filename": "full.xml",
         "patchSetId": 1
