@@ -342,6 +342,9 @@ Your sources have been sync'd successfully.
   <project path="src/aosp/toolchain/binutils"
            name="toolchain/binutils"
            remote="aosp" />
+  <project path="src/aosp/toolchain/gdb"
+           name="toolchain/gdb"
+           remote="aosp" />
   <project path="src/platform/bt"
            name="platform/system/bt"
            remote="aosp" />
