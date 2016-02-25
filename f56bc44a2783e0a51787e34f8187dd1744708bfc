@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "22fe51bd_28fb8390",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1129199
+      },
+      "writtenOn": "2016-02-25T02:22:29Z",
+      "side": 1,
+      "message": "Might be better to point it a a known good commit in the past, e.g. 85320724af73d0015d2cb0e99d59c292290b6ce5, which is what my local HEAD is at, currently.",
+      "revId": "f56bc44a2783e0a51787e34f8187dd1744708bfc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
