@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c9fbec84_0fdc091d",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-06-18T04:55:41Z",
+      "side": 1,
+      "message": "you want to use a note instead ?\n\n *** note\n * **Important**: Changes to .......\n ***",
+      "revId": "d8f3e0490fc917fd980158dd38c0c33d0d0e4cb6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c9fbec84_6fe14dd9",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-06-18T04:55:41Z",
+      "side": 1,
+      "message": "could link to that repo too ...",
+      "range": {
+        "startLine": 2,
+        "startChar": 46,
+        "endLine": 2,
+        "endChar": 75
+      },
+      "revId": "d8f3e0490fc917fd980158dd38c0c33d0d0e4cb6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c9fbec84_4fe611f3",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-06-18T04:55:41Z",
+      "side": 1,
+      "message": "somewhat of a personal preference, but if you use backticks, it renders nicer as fixed width text\n\n `default.xml`",
+      "range": {
+        "startLine": 7,
+        "startChar": 26,
+        "endLine": 7,
+        "endChar": 39
+      },
+      "revId": "d8f3e0490fc917fd980158dd38c0c33d0d0e4cb6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c9fbec84_afca154f",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-06-18T04:55:41Z",
+      "side": 1,
+      "message": "use `-m` for fixed width code marking",
+      "range": {
+        "startLine": 8,
+        "startChar": 17,
+        "endLine": 8,
+        "endChar": 19
+      },
+      "revId": "d8f3e0490fc917fd980158dd38c0c33d0d0e4cb6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
