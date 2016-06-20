@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6985a058_74062615",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2016-06-20T17:33:49Z",
+      "side": 1,
+      "message": "sorry, i misread the docs.  you\u0027ll want to drop the * on the start of each line here, otherwise gitiles creates a bulleted list.",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 4,
+        "endChar": 74
+      },
+      "revId": "ec5d0ecd8d054760bcdb4e9b3f145fc91018e8f4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
