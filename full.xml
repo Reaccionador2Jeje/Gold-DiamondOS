@@ -327,7 +327,7 @@ Your sources have been sync'd successfully.
            name="chromium/tools/depot_tools"
            revision="9d20675998f69ae543c3ebed4bcc14f748f3797e"
            remote="chromium"
-           groups="minilayout,buildtools" />
+           groups="minilayout,buildtools,labtools" />
   <project path="chromium/src/third_party/hwcplus"
            name="chromium/src/third_party/hwcplus"
            revision="refs/heads/master" remote="chromium" />
