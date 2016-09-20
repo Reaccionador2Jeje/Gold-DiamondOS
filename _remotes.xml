@@ -6,10 +6,4 @@
   <remote  name="chromium"
            fetch="https://chromium.googlesource.com/"
            alias="cros" />
-  <remote  name="aosp"
-           fetch="https://android.googlesource.com"
-           review="https://android-review.googlesource.com" />
-  <remote  name="weave"
-           fetch="https://weave.googlesource.com"
-           review="https://weave-review.googlesource.com" />
 </manifest>
