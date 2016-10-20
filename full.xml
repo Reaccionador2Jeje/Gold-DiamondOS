@@ -298,8 +298,6 @@ Your sources have been sync'd successfully.
   <project path="src/third_party/kernel/v4.4"
            name="chromiumos/third_party/kernel"
            revision="refs/heads/chromeos-4.4" />
-  <project path="src/third_party/gcc"
-           name="chromiumos/third_party/gcc" />
   <project path="src/third_party/u-boot/files"
            name="chromiumos/third_party/u-boot"
            revision="refs/heads/chromeos-v2013.06" />
@@ -363,7 +361,7 @@ Your sources have been sync'd successfully.
            remote="aosp" />
   <project path="src/aosp/toolchain/gcc"
            name="toolchain/gcc"
-           revision="fe767fbb6d580458aeea609ac5c82b600acce63d"
+           revision="41f3e25635616c067b9ee272304e6f86ac8ee9db"
            remote="aosp" />
 
   <!-- Weave repository. -->
