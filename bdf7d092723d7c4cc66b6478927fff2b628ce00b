@@ -22,6 +22,30 @@
       "revId": "bdf7d092723d7c4cc66b6478927fff2b628ce00b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2d8f4f3f_2e19e7a2",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1123360
+      },
+      "writtenOn": "2016-12-05T07:33:02Z",
+      "side": 1,
+      "message": "Sort by path, right? Then it should be after go-seccomp.",
+      "parentUuid": "2d8f4f3f_8e8c9bc7",
+      "range": {
+        "startLine": 101,
+        "startChar": 2,
+        "endLine": 102,
+        "endChar": 40
+      },
+      "revId": "bdf7d092723d7c4cc66b6478927fff2b628ce00b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
