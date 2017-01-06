@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d7f72608_db76d343",
+        "filename": "full.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-01-06T20:11:13Z",
+      "side": 1,
+      "message": "we don\u0027t use tabs in this file",
+      "revId": "a0b549e53f8c633acb0a89f89b407f2c721bfcd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d7f72608_3b7c1721",
+        "filename": "full.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-01-06T20:11:13Z",
+      "side": 1,
+      "message": "does this need to be minilayout ?  i don\u0027t think it does.",
+      "revId": "a0b549e53f8c633acb0a89f89b407f2c721bfcd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
