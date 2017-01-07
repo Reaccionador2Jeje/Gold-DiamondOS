@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "b7b632e5_53da1779",
+        "filename": "full.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1001271
+      },
+      "writtenOn": "2017-01-07T01:50:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d7f72608_db76d343",
+      "revId": "a0b549e53f8c633acb0a89f89b407f2c721bfcd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d7f72608_3b7c1721",
         "filename": "full.xml",
         "patchSetId": 5
@@ -30,6 +48,24 @@
       "writtenOn": "2017-01-06T20:11:13Z",
       "side": 1,
       "message": "does this need to be minilayout ?  i don\u0027t think it does.",
+      "revId": "a0b549e53f8c633acb0a89f89b407f2c721bfcd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b7b632e5_d39f079b",
+        "filename": "full.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 1001271
+      },
+      "writtenOn": "2017-01-07T01:50:08Z",
+      "side": 1,
+      "message": "I dont think so either. I was just copying from before.",
+      "parentUuid": "d7f72608_3b7c1721",
       "revId": "a0b549e53f8c633acb0a89f89b407f2c721bfcd5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
