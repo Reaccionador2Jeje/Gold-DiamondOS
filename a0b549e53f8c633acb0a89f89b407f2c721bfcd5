@@ -37,6 +37,23 @@
     },
     {
       "key": {
+        "uuid": "b7b632e5_2b41ad59",
+        "filename": "full.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2017-01-10T19:47:12Z",
+      "side": 1,
+      "message": "These should be spaces, not tabs.",
+      "revId": "a0b549e53f8c633acb0a89f89b407f2c721bfcd5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d7f72608_3b7c1721",
         "filename": "full.xml",
         "patchSetId": 5
