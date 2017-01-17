@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "43aa999c_f1045036",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2017-01-17T23:13:13Z",
+      "side": 1,
+      "message": "Can you mention why you are creating the new group in here?",
+      "revId": "ad16a84e39dc6688b7ac09c3cc5a6c182ca04e1d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
