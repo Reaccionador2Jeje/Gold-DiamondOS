@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "65e50296_b0f20400",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-02-15T23:52:05Z",
+      "side": 1,
+      "message": "i know kvmtool is misplaced, but we normally try to keep this list sorted",
+      "revId": "13c58b0b0f57acbaa40de58152ab7d7a73a93268",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "86d1a2ec_9ba7cae6",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-02-15T23:52:05Z",
+      "side": 1,
+      "message": "pretty sure you don\u0027t need the remote\u003d",
+      "revId": "13c58b0b0f57acbaa40de58152ab7d7a73a93268",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
