@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "37e90c49_c80a24b5",
+        "filename": "full.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1002983
+      },
+      "writtenOn": "2017-02-27T21:56:54Z",
+      "side": 1,
+      "message": "Do we want to change this to V2.3-stable to match the internal manifest as well?",
+      "revId": "03bded8b6a0012e391988ef5b9b5fe938f78b2b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
