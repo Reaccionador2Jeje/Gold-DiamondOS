@@ -52,6 +52,24 @@
       "revId": "03bded8b6a0012e391988ef5b9b5fe938f78b2b1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a0817617_b357e5d7",
+        "filename": "full.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-03-01T21:22:53Z",
+      "side": 1,
+      "message": "as long as they\u0027re the same value in both places, i\u0027m happy.  i have no opinion as to which value you use ;).",
+      "parentUuid": "8cb4230b_e7628a9d",
+      "revId": "03bded8b6a0012e391988ef5b9b5fe938f78b2b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
