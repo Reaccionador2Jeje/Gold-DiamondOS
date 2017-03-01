@@ -34,6 +34,24 @@
       "revId": "03bded8b6a0012e391988ef5b9b5fe938f78b2b1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8cb4230b_e7628a9d",
+        "filename": "full.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1000994
+      },
+      "writtenOn": "2017-03-01T19:22:21Z",
+      "side": 1,
+      "message": "This puts them in sync, then we can make the downgrade change to both.  Does that work?",
+      "parentUuid": "db307908_fe235bc1",
+      "revId": "03bded8b6a0012e391988ef5b9b5fe938f78b2b1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
