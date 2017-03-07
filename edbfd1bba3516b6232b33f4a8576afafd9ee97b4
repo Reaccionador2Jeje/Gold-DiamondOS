@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1af28524_e60ed639",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 358,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-03-07T04:01:53Z",
+      "side": 1,
+      "message": "are the explicit \"master\" branches needed ?  i wouldn\u0027t think so.",
+      "revId": "edbfd1bba3516b6232b33f4a8576afafd9ee97b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "0971ddad_1f2adb83",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2017-03-07T04:01:53Z",
+      "side": 1,
+      "message": "same here",
+      "revId": "edbfd1bba3516b6232b33f4a8576afafd9ee97b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
