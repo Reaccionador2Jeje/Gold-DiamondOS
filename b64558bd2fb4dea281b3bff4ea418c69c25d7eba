@@ -22,6 +22,30 @@
       "revId": "b64558bd2fb4dea281b3bff4ea418c69c25d7eba",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "00094891_0398c826",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2017-05-09T01:34:47Z",
+      "side": 1,
+      "message": "I think this is a byproduct of the branching script editing differently than vim, it does not seem to have any functional impact.\n\nI am not sure how to edit it without causing this spurious line change to appear, I guess we would need to look at a lower level than vim?",
+      "parentUuid": "0f596a01_3897b437",
+      "range": {
+        "startLine": 194,
+        "startChar": 0,
+        "endLine": 195,
+        "endChar": 11
+      },
+      "revId": "b64558bd2fb4dea281b3bff4ea418c69c25d7eba",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
