@@ -361,7 +361,7 @@ Your sources have been sync'd successfully.
   <!-- Chromium repositories. -->
   <project path="chromium/tools/depot_tools"
            name="chromium/tools/depot_tools"
-           revision="1c822ade1f731ec35a3d2d3be8805f773df22c4c"
+           revision="fc6905908d38fd49928c15de786f7bd005d76b31"
            remote="chromium"
            groups="minilayout,buildtools,labtools" />
   <project path="chromium/src/third_party/libmtp"
