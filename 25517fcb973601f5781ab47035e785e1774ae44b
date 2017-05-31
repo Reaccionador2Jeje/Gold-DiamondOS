@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f25e8e25_44b8eb28",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2017-05-31T21:13:55Z",
+      "side": 1,
+      "message": "Whitespace?",
+      "revId": "25517fcb973601f5781ab47035e785e1774ae44b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
