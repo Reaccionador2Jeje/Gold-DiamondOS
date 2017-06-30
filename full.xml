@@ -197,6 +197,8 @@ Your sources have been sync'd successfully.
   <project path="src/third_party/dbus-spy"
            name="chromiumos/third_party/dbus-spy" />
   <project path="src/third_party/em100" name="chromiumos/third_party/em100" />
+  <project path="src/third_party/epson-inkjet-printer-escpr"
+           name="chromiumos/third_party/epson-inkjet-printer-escpr" />
   <project path="src/third_party/flashmap"
            name="chromiumos/third_party/flashmap" />
   <project path="src/third_party/flashrom"
