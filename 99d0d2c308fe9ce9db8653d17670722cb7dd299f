@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3489afec_3ecf8d1e",
+        "filename": "cr-buildbucket.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1114299
+      },
+      "writtenOn": "2017-07-10T17:42:54Z",
+      "side": 1,
+      "message": "it is unlikely that this file will have buckets for buildbots. Consider removing this",
+      "range": {
+        "startLine": 1,
+        "startChar": 75,
+        "endLine": 2,
+        "endChar": 14
+      },
+      "revId": "99d0d2c308fe9ce9db8653d17670722cb7dd299f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a2bbaf75_25d4f034",
+        "filename": "cr-buildbucket.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1114299
+      },
+      "writtenOn": "2017-07-10T17:42:54Z",
+      "side": 1,
+      "message": "nit: please place this before bucket definitions",
+      "revId": "99d0d2c308fe9ce9db8653d17670722cb7dd299f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
