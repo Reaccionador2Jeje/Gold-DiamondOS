@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "f9aefdaf_2cd19d1f",
+        "filename": "cr-buildbucket.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2017-07-26T23:19:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3489afec_3ecf8d1e",
+      "range": {
+        "startLine": 1,
+        "startChar": 75,
+        "endLine": 2,
+        "endChar": 14
+      },
+      "revId": "99d0d2c308fe9ce9db8653d17670722cb7dd299f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a2bbaf75_25d4f034",
         "filename": "cr-buildbucket.cfg",
         "patchSetId": 1
@@ -36,6 +60,24 @@
       "writtenOn": "2017-07-10T17:42:54Z",
       "side": 1,
       "message": "nit: please place this before bucket definitions",
+      "revId": "99d0d2c308fe9ce9db8653d17670722cb7dd299f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98b2ebc1_9a55768b",
+        "filename": "cr-buildbucket.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2017-07-26T23:19:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a2bbaf75_25d4f034",
       "revId": "99d0d2c308fe9ce9db8653d17670722cb7dd299f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
