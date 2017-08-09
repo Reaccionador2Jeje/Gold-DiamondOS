@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e05e167a_631c8131",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1002377
+      },
+      "writtenOn": "2017-08-09T16:59:02Z",
+      "side": 1,
+      "message": "What\u0027s the reason for this first part of the change? Seems risky to rename this manifest that lots of developers depend on today.",
+      "revId": "c3f5a365c38ff8e676d868540aa16b90e49d1d7f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b8699075_384b8e94",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1002377
+      },
+      "writtenOn": "2017-08-09T16:59:02Z",
+      "side": 1,
+      "message": "Can we just call it the \"prod manifest\" and have it point at prod-pushing branch?\n\nAlso, the other manifest names don\u0027t include the word \"manifest\". It\u0027s clear from context already (name of this repo) that they are manifests. So just prod.xml is probably sufficient.",
+      "revId": "c3f5a365c38ff8e676d868540aa16b90e49d1d7f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
