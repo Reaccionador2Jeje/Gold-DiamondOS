@@ -159,6 +159,7 @@ Your sources have been sync'd successfully.
   <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v3.14" revision="refs/heads/release-R61-9765.B-chromeos-3.14" />
   <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v3.18" revision="refs/heads/release-R61-9765.B-chromeos-3.18" />
   <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v4.4" revision="refs/heads/release-R61-9765.B-chromeos-4.4" />
+  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/eve-v4.4" revision="refs/heads/release-R61-9765.B-chromeos-4.4-evebt" />
   <project name="chromiumos/third_party/gcc" path="src/third_party/gcc" />
   <project name="chromiumos/third_party/u-boot" path="src/third_party/u-boot/files" revision="refs/heads/release-R61-9765.B-chromeos-v2013.06" />
   <project name="chromiumos/third_party/u-boot" path="src/third_party/u-boot/next" revision="refs/heads/release-R61-9765.B-chromeos-v2015.07-rc1" />
