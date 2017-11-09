@@ -22,6 +22,30 @@
       "revId": "a2bf651d0903c7568b56248456108c3cb3f224b8",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7afe750a_479a1d53",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2017-11-09T20:32:21Z",
+      "side": 1,
+      "message": "True. The end result that is command line arguments to cbuildbot_launch get stripped out.",
+      "parentUuid": "d300bc37_1828d427",
+      "range": {
+        "startLine": 9,
+        "startChar": 41,
+        "endLine": 9,
+        "endChar": 50
+      },
+      "revId": "a2bf651d0903c7568b56248456108c3cb3f224b8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
