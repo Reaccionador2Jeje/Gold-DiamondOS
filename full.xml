@@ -140,6 +140,8 @@ Your sources have been sync'd successfully.
            name="chromiumos/platform/jabra_vold" />
   <project path="src/platform/libevdev" name="chromiumos/platform/libevdev" />
   <project path="src/platform/minigbm" name="chromiumos/platform/minigbm" />
+  <project path="src/platform/microbenchmarks"
+           name="chromiumos/platform/microbenchmarks" />
   <project path="src/platform/moblab" name="chromiumos/platform/moblab" />
   <project path="src/platform/monitor_reconfig"
            name="chromiumos/platform/monitor_reconfig" />
