@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ae3159d7_b67f46cc",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1002124
+      },
+      "writtenOn": "2017-12-14T03:33:36Z",
+      "side": 1,
+      "message": "That\u0027s not where it\u0027s destined. Also, we aren\u0027t picking upa  specific branch. We need a chromeos and cnl specific branch for tracking.",
+      "revId": "99655436cf2eb8bd5c9f32a0e758af4f0e35d940",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
