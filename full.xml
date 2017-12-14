@@ -121,6 +121,10 @@ Your sources have been sync'd successfully.
            groups="firmware"
            name="chromiumos/third_party/edk2"
            revision="refs/heads/chromeos-2017.08" />
+  <project path="src/third_party/intel-framework/cannonlake/edk2"
+           groups="firmware"
+           name="chromiumos/third_party/edk2"
+           revision="refs/heads/upstream/UDK2017" />
   <project path="src/platform/factory"
            name="chromiumos/platform/factory" />
   <project path="src/platform/factory_installer"
