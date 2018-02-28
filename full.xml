@@ -169,6 +169,8 @@ Your sources have been sync'd successfully.
            name="chromiumos/platform/vboot_reference" />
   <project path="src/platform/vpd" name="chromiumos/platform/vpd" />
   <project path="src/platform/webplot" name="chromiumos/platform/webplot" />
+  <project path="src/platform/wifi_pci_rescan"
+           name="chromiumos/platform/wifi_pci_rescan" />
   <project path="src/platform/xf86-input-cmt"
            name="chromiumos/platform/xf86-input-cmt" />
   <project path="src/platform/xorg-conf"
