@@ -34,6 +34,24 @@
       "revId": "30a6fdf9c8390a5710d29ad01c5f4330a975b9f1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2d1d8831_9a8d37ab",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1158909
+      },
+      "writtenOn": "2018-03-01T19:24:49Z",
+      "side": 1,
+      "message": "even if the local change worked, I would expect it to crap out since it would not find an \"upstream\" (cros server) git repository at that path?",
+      "parentUuid": "8459fcae_30f19086",
+      "revId": "30a6fdf9c8390a5710d29ad01c5f4330a975b9f1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
