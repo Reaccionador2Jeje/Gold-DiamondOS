@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f2e352ef_ec4a7038",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000034
+      },
+      "writtenOn": "2018-03-01T17:32:18Z",
+      "side": 1,
+      "message": "Yes one can. Just locally commit - don\u0027t have to repo upload (aka \"git push\")\n\nI don\u0027t understand why, but I often have to manually rebase \"tracking branches\" (this is what \"repo start foo .\" creates) even though sometimes repo sync will automagically do it for me.",
+      "revId": "30a6fdf9c8390a5710d29ad01c5f4330a975b9f1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
