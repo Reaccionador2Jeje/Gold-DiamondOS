@@ -52,6 +52,24 @@
       "revId": "30a6fdf9c8390a5710d29ad01c5f4330a975b9f1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cfaf50f1_ac92dc44",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000034
+      },
+      "writtenOn": "2018-03-01T19:31:01Z",
+      "side": 1,
+      "message": "Correct, someone needs to create the repo for you. But repo sync will just ignore the directory until it\u0027s addded to the manifest and the ebuild will work fine locally only.\n\nIn other words, the sequence is:\n1) create git repo\n2) populate repo with required content\n3) add to manifest\n\nAFAIK, repo sync only cares about (3). Ebuilds can be tested without any of this.\n\nMaybe you are already heading down this sequence. I have the impression I don\u0027t understand what the current state is. My point is there are two sequences that will lead to avoiding \"can\u0027t repo sync\" state.",
+      "parentUuid": "2d1d8831_9a8d37ab",
+      "revId": "30a6fdf9c8390a5710d29ad01c5f4330a975b9f1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
