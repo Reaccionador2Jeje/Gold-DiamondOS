@@ -397,6 +397,9 @@ Your sources have been sync'd successfully.
   <project path="src/third_party/nfs-ganesha"
            name="chromiumos/third_party/nfs-ganesha"
            revision="refs/heads/V2.3-stable" />
+  <project path="src/third_party/upstart"
+           name="chromiumos/third_party/upstart"
+           revision="refs/heads/chromeos-1.2" />
   <project path="src/weave/libweave"
            name="weave/libweave" />
 
