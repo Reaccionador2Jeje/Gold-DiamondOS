@@ -57,7 +57,7 @@ Your sources have been sync'd successfully.
   <project path="chromite/third_party/swarming.client"
            groups="minilayout,firmware,buildtools,chromeos-admin"
            name="external/swarming.client"
-           revision="715861067a7cc8d20d2d629b6d76d796c004feb4"
+           revision="3543e21830b9549e5b70c8c49482c8c28da2ba9"
            remote="chromium" />
   <project path="src/aosp/external/libbrillo"
            name="aosp/platform/external/libbrillo" />
