@@ -409,6 +409,8 @@ Your sources have been sync'd successfully.
            name="weave/libweave" />
   <project path="src/third_party/cros-adapta"
            name="chromiumos/third_party/cros-adapta" />
+  <project path="src/third_party/virglrenderer"
+           name="chromiumos/third_party/virglrenderer" />
 
   <!-- Chromium repositories. -->
   <!-- Please keep depot_tools pin in sync with our build recipe at:
