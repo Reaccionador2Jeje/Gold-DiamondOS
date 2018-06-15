@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7bae097_510a53c2",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 365,
+      "author": {
+        "id": 1000868
+      },
+      "writtenOn": "2018-06-15T20:21:25Z",
+      "side": 1,
+      "message": "Same here, alphabetical is superior IMO :).",
+      "revId": "a2d2cc2d60a179ce634a284b2d508523cd6c4e63",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
