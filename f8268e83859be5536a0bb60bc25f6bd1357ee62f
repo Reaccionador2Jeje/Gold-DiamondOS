@@ -93,6 +93,30 @@
       "revId": "f8268e83859be5536a0bb60bc25f6bd1357ee62f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bb925cd2_4d71be84",
+        "filename": "luci-logdog-dev.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1002539
+      },
+      "writtenOn": "2018-08-10T22:41:27Z",
+      "side": 1,
+      "message": "What do you mean by \"new project\" exactly? New repository? There\u0027s a lot of steps involved to setup all LUCI services for it.",
+      "parentUuid": "41498011_a5e4394b",
+      "range": {
+        "startLine": 14,
+        "startChar": 20,
+        "endLine": 14,
+        "endChar": 42
+      },
+      "revId": "f8268e83859be5536a0bb60bc25f6bd1357ee62f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
