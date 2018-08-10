@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8c2be5fc_e018429d",
+        "filename": "luci-logdog-dev.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1002539
+      },
+      "writtenOn": "2018-08-10T19:58:20Z",
+      "side": 1,
+      "message": "nit: please add \\n between sections. Otherwise the file looks like one unreadable blob.",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 7,
+        "endChar": 1
+      },
+      "revId": "f8268e83859be5536a0bb60bc25f6bd1357ee62f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "055ba8bd_55b7eed9",
+        "filename": "luci-logdog-dev.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1002539
+      },
+      "writtenOn": "2018-08-10T19:58:20Z",
+      "side": 1,
+      "message": "We\u0027ll need to allow luci-logdog-dev to use this bucket:\n  luci-logdog-dev@appspot.gserviceaccount.com will need \"Storage Object Creator\" and \"Storage Object Viewer\" \n  38892607523-compute@developer.gserviceaccount.com will need \"Storage Object Creator\"",
+      "range": {
+        "startLine": 14,
+        "startChar": 20,
+        "endLine": 14,
+        "endChar": 42
+      },
+      "revId": "f8268e83859be5536a0bb60bc25f6bd1357ee62f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
