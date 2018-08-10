@@ -117,6 +117,30 @@
       "revId": "f8268e83859be5536a0bb60bc25f6bd1357ee62f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbef65f9_8d0b5ee6",
+        "filename": "luci-logdog-dev.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1161844
+      },
+      "writtenOn": "2018-08-10T22:46:59Z",
+      "side": 1,
+      "message": "I mean a LUCI project, I think.  As in, there is a LUCI project named chromiumos that is configured in this repository.\n\nThe problem is that the chromiumos project here already has a logdog configuration using a bucket that is ACLed publically viewable, whereas we want to log to both luci-logdog-dev and luci-logdog to a privately ACLed bucket.",
+      "parentUuid": "bb925cd2_4d71be84",
+      "range": {
+        "startLine": 14,
+        "startChar": 20,
+        "endLine": 14,
+        "endChar": 42
+      },
+      "revId": "f8268e83859be5536a0bb60bc25f6bd1357ee62f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
