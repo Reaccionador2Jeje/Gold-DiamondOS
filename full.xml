@@ -283,8 +283,8 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/kernel"
            revision="refs/heads/chromeos-4.14-mistral" />
   <project path="src/third_party/kernel/next"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/next/chromeos-next" />
+           name="chromiumos/third_party/kernel-next"
+           revision="refs/heads/chromeos-4.19-merge-181008-2" />
   <project path="src/third_party/kernel/experimental"
            name="chromiumos/third_party/kernel"
            revision="refs/heads/next/chromeos-experimental" />
