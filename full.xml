@@ -285,6 +285,9 @@ Your sources have been sync'd successfully.
   <project path="src/third_party/kernel/experimental"
            name="chromiumos/third_party/kernel"
            revision="refs/heads/next/chromeos-experimental" />
+  <project path="src/third_party/kernel/next"
+           name="chromiumos/third_party/kernel-next"
+           revision="refs/heads/chromeos-4.19-merge-181010" />
   <project path="src/third_party/khronos"
            name="chromiumos/third_party/khronos" />
   <project path="src/third_party/kvmtool"
