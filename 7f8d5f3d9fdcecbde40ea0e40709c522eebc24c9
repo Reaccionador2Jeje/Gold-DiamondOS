@@ -16,6 +16,24 @@
       "revId": "7f8d5f3d9fdcecbde40ea0e40709c522eebc24c9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "695df1f5_4c4cf692",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1000325
+      },
+      "writtenOn": "2018-10-19T19:14:25Z",
+      "side": 1,
+      "message": "Yes, but it looks like someone didn\u0027t keep these two files in sync, so it\u0027s being fixed.\n\nI really, really need to get around to automating this update.",
+      "parentUuid": "49ee7a07_b4fac414",
+      "revId": "7f8d5f3d9fdcecbde40ea0e40709c522eebc24c9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
