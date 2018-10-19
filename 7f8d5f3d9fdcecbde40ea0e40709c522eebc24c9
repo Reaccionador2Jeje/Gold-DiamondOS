@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "49ee7a07_b4fac414",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 1001907
+      },
+      "writtenOn": "2018-10-19T19:02:50Z",
+      "side": 1,
+      "message": "unrelated?",
+      "revId": "7f8d5f3d9fdcecbde40ea0e40709c522eebc24c9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
