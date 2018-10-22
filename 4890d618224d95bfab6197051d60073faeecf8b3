@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0d4b5f5f_8e895879",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2018-10-22T17:10:36Z",
+      "side": 1,
+      "message": "the summary should talk about adding the sof repo.  \"rectifying extenal manifest\" is a generic message that doesn\u0027t explain much.",
+      "revId": "4890d618224d95bfab6197051d60073faeecf8b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
