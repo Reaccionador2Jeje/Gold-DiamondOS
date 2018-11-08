@@ -176,6 +176,8 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/autotest" />
   <project path="src/third_party/aver-updater"
            name="chromiumos/third_party/aver-updater" />
+  <project path="src/third_party/blktests"
+           name="external/github.com/osandov/blktests" />
   <project path="src/third_party/bluez"
            name="chromiumos/third_party/bluez"
            revision="refs/heads/chromeos-5.44" />
