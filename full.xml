@@ -178,7 +178,7 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/aver-updater" />
   <project path="src/third_party/bluez"
            name="chromiumos/third_party/bluez"
-           revision="refs/heads/chromeos-5.44" />
+           revision="refs/sandbox/mcchou/bluez-5.44-le-fixes" />
   <project path="src/third_party/bootstub"
            groups="firmware"
            name="chromiumos/third_party/bootstub" />
