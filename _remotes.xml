@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote  name="cros"
-           fetch="https://chromium.googlesource.com"
-           review="https://chromium-review.googlesource.com" />
+           fetch="//chromium.googlesource.com"
+           review="//chromium-review.googlesource.com" />
   <remote  name="chromium"
-           fetch="https://chromium.googlesource.com/"
+           fetch="//chromium.googlesource.com/"
            alias="cros" />
   <remote  name="aosp"
-           fetch="https://android.googlesource.com"
-           review="https://android-review.googlesource.com" />
+           fetch="//android.googlesource.com"
+           review="//android-review.googlesource.com" />
 </manifest>
