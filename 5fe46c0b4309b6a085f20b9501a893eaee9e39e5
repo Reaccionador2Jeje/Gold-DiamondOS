@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c1b064d1_bdc20163",
+        "filename": "luci-scheduler.cfg",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1210164
+      },
+      "writtenOn": "2019-02-28T00:00:07Z",
+      "side": 1,
+      "message": "I wonder if we need to continue duplicating the bucket name into the builder name.",
+      "revId": "5fe46c0b4309b6a085f20b9501a893eaee9e39e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
