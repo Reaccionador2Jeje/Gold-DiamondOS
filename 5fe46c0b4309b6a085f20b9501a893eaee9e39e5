@@ -16,6 +16,24 @@
       "revId": "5fe46c0b4309b6a085f20b9501a893eaee9e39e5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3cb3b429_3026f00c",
+        "filename": "luci-scheduler.cfg",
+        "patchSetId": 3
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1325055
+      },
+      "writtenOn": "2019-02-28T01:44:00Z",
+      "side": 1,
+      "message": "I think it will be useful on the UI in places. E.g. if you look at the build page, it only displays the builder name prominently, the bucket is less obvious (https://screenshot.googleplex.com/vtSCwLuFhWR, the Annealing build, since that\u0027s the only example right now). If the title was just \"Builder Coral Build 123...\" you\u0027d need to know to look down at the bucket or recipe.",
+      "parentUuid": "c1b064d1_bdc20163",
+      "revId": "5fe46c0b4309b6a085f20b9501a893eaee9e39e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
