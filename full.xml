@@ -64,11 +64,12 @@ Your sources have been sync'd successfully.
            name="aosp/platform/system/core/libsync" />
   <project path="src/aosp/system/update_engine"
            name="aosp/platform/system/update_engine"
-           groups="devserver" />
+           groups="devserver,minilayout" />
   <project path="src/overlays"
            name="chromiumos/overlays/board-overlays"
            groups="minilayout,firmware" />
-  <project path="src/platform2" name="chromiumos/platform2" />
+  <project path="src/platform2" name="chromiumos/platform2"
+           groups="minilayout" />
   <project path="src/platform/experimental"
            name="chromiumos/platform/experimental" />
   <project path="src/platform/assets" name="chromiumos/platform/assets" />
@@ -126,8 +127,11 @@ Your sources have been sync'd successfully.
   <project path="src/platform/newblue" name="chromiumos/platform/newblue" />
   <project path="src/platform/punybench"
            name="chromiumos/platform/punybench" />
-  <project path="src/platform/tast" name="chromiumos/platform/tast" />
+  <project path="src/platform/tast"
+           groups="minilayout"
+           name="chromiumos/platform/tast" />
   <project path="src/platform/tast-tests"
+           groups="minilayout"
            name="chromiumos/platform/tast-tests" />
   <project path="src/platform/tremplin"
            name="chromiumos/platform/tremplin" />
@@ -143,7 +147,7 @@ Your sources have been sync'd successfully.
   <project path="src/platform/uboot-env" name="chromiumos/platform/uboot-env" />
   <project path="src/platform/verity" name="chromiumos/platform/dm-verity" />
   <project path="src/platform/vboot_reference"
-           groups="firmware,buildtools"
+           groups="firmware,buildtools,minilayout"
            name="chromiumos/platform/vboot_reference" />
   <project path="src/platform/vpd" name="chromiumos/platform/vpd" />
   <project path="src/platform/webplot" name="chromiumos/platform/webplot" />
@@ -196,7 +200,7 @@ Your sources have been sync'd successfully.
            name="chromiumos/overlays/chromiumos-overlay"
            groups="minilayout,firmware,labtools" />
   <project path="src/third_party/coreboot"
-           groups="firmware"
+           groups="firmware,minilayout"
            name="chromiumos/third_party/coreboot"
            revision="refs/heads/chromeos-2016.05" />
   <project path="src/third_party/coreboot/3rdparty/blobs"
@@ -232,7 +236,7 @@ Your sources have been sync'd successfully.
            groups="firmware"
            name="chromiumos/third_party/flashmap" />
   <project path="src/third_party/flashrom"
-           groups="firmware"
+           groups="firmware,minilayout"
            name="chromiumos/third_party/flashrom" />
   <project path="src/third_party/fsp/cnl/edk2"
            groups="firmware"
@@ -254,7 +258,7 @@ Your sources have been sync'd successfully.
   <project path="src/third_party/gobi3k-sdk"
            name="chromiumos/third_party/gobi3k-sdk" />
   <project path="src/third_party/hdctools"
-           groups="labtools"
+           groups="minilayout,labtools"
            name="chromiumos/third_party/hdctools" />
   <project path="src/third_party/huddly-updater"
            name="chromiumos/third_party/huddly-updater" />
@@ -370,6 +374,7 @@ Your sources have been sync'd successfully.
   <project path="src/third_party/tlsdate"
            name="chromiumos/third_party/tlsdate" />
   <project path="src/third_party/toolchain-utils"
+           groups="minilayout"
            name="chromiumos/third_party/toolchain-utils" />
   <project path="src/third_party/tpm"
            groups="firmware"
