@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c3c66add_a501e973",
+        "filename": "full.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1210164
+      },
+      "writtenOn": "2019-03-15T15:49:31Z",
+      "side": 1,
+      "message": "We should add a comment about regenerating the python when this is updated.",
+      "revId": "e5c9416cf96f30cb1e882b2a972d63e5fdff9733",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
