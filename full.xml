@@ -24,7 +24,7 @@ Your sources have been sync'd successfully.
   <!--The chromite/api/compile_build_api_proto script is used to do so.-->
   <project path="chromite/infra/proto"
            name="chromiumos/infra/proto"
-           revision="358439535a4e76100c818ebcfc8c238a943c7f51" />
+           revision="5acaa2528b546f005fd563a96cdcecb220c93f7c" />
   <project path="infra/bad_cl_detector"
            name="chromiumos/infra/bad_cl_detector" />
   <project path="infra/dummies/general-sandbox"
