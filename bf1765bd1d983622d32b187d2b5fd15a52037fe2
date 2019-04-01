@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c51d49dd_62502797",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1304940
+      },
+      "writtenOn": "2019-04-01T16:13:15Z",
+      "side": 1,
+      "message": "these should probably be annotated tot so they are not branched or pinned?\n\n\u003cannotation name\u003d\"branch-mode\" value\u003d\"tot\" /\u003e",
+      "revId": "bf1765bd1d983622d32b187d2b5fd15a52037fe2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
