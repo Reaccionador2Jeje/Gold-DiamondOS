@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "803a9b49_0b42daa0",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1304940
+      },
+      "writtenOn": "2019-04-02T15:45:30Z",
+      "side": 1,
+      "message": "We should not branch this repo. Add \u003cannotation name\u003d\"branch-mode\" value\u003d\"tot\" /\u003e",
+      "revId": "21126fab3598ed04dfcef60e34f3c65ac944cd10",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
