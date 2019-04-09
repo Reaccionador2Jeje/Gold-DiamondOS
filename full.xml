@@ -48,6 +48,13 @@ Your sources have been sync'd successfully.
            name="chromiumos/infra/logstock" />
   <project path="infra/lucifer"
            name="chromiumos/infra/lucifer" />
+  <!-- This repo is also included above as a subdirectory of chromite, but that one doesn't get
+       indexed by Code Search. -->
+  <project path="infra/proto"
+           groups="chromeos-admin"
+           name="chromiumos/infra/proto">
+    <annotation name="branch-mode" value="tot" />
+  </project>
   <project path="infra/recipes"
            groups="chromeos-admin"
            name="chromiumos/infra/recipes">
@@ -60,6 +67,11 @@ Your sources have been sync'd successfully.
            name="chromiumos/infra/suite_scheduler" />
   <project path="infra/test_analyzer"
            name="chromiumos/infra/test_analyzer" />
+  <project path="infra/test_planner"
+           groups="chromeos-admin"
+           name="chromiumos/infra/test_planner">
+    <annotation name="branch-mode" value="tot" />
+  </project>
   <project path="chromite/third_party/pyelftools"
            groups="minilayout,firmware,buildtools"
            name="chromiumos/third_party/pyelftools"
