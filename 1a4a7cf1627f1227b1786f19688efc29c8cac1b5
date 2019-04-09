@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "de29c2fe_e21d7e22",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1206284
+      },
+      "writtenOn": "2019-04-09T20:37:44Z",
+      "side": 1,
+      "message": "it error\u0027d in the cq on a conflict that the manifest had 2 repos mapped to separate dirs",
+      "parentUuid": "fd95782a_2d188380",
+      "range": {
+        "startLine": 53,
+        "startChar": 22,
+        "endLine": 53,
+        "endChar": 23
+      },
+      "revId": "1a4a7cf1627f1227b1786f19688efc29c8cac1b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "13e05528_347f8579",
         "filename": "full.xml",
         "patchSetId": 2
