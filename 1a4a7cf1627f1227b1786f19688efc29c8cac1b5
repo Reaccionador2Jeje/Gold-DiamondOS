@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fd95782a_2d188380",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1318707
+      },
+      "writtenOn": "2019-04-09T20:04:53Z",
+      "side": 1,
+      "message": "What did you try? I wasn\u0027t sure how to test this at all, beyond doing `repo sync` or `repo sync --force-sync`",
+      "parentUuid": "570f39f2_449eb346",
+      "range": {
+        "startLine": 53,
+        "startChar": 22,
+        "endLine": 53,
+        "endChar": 23
+      },
+      "revId": "1a4a7cf1627f1227b1786f19688efc29c8cac1b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "13e05528_347f8579",
         "filename": "full.xml",
         "patchSetId": 2
@@ -39,6 +63,24 @@
       "revId": "1a4a7cf1627f1227b1786f19688efc29c8cac1b5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c29b3b0f_28aad406",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1318707
+      },
+      "writtenOn": "2019-04-09T20:04:53Z",
+      "side": 1,
+      "message": "Agreed. This repo will be easy to collapse into another one at some point.",
+      "parentUuid": "13e05528_347f8579",
+      "revId": "1a4a7cf1627f1227b1786f19688efc29c8cac1b5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
