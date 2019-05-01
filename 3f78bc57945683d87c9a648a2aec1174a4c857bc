@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a0672af5_2521f11a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1104704
+      },
+      "writtenOn": "2019-05-01T19:55:24Z",
+      "side": 1,
+      "message": "TEST\u003d Apply change locally in .repo/manifests/external_full.xml\nAfter initial push as documented in\nhttps://www.chromium.org/chromium-os/how-tos-and-troubleshooting/git-server-side-information#TOC-How-do-I-make-a-copy-of-an-upstream-repository-on-the-git-server-\n\nCheck in ~/trunk/src/third_party that \u0027repo sync libiio\u0027 works:\nremote: Counting objects: 53, done\nremote: Finding sources: 100% (9/9)\nremote: Total 9 (delta 3), reused 9 (delta 3)\nFrom https://chrome-internal.googlesource.com/chromeos/manifest-internal\n   6d27cfc9..628f5076  snapshot         -\u003e origin/snapshot\n   64a0725a..ef43ff94  staging-snapshot -\u003e origin/staging-snapshot\nFetching project chromiumos/third_party/libiio\nremote: Counting objects: 2, done\nremote: Finding sources: 100% (5658/5658)\nremote: Total 5658 (delta 4003), reused 5658 (delta 4003)\nReceiving objects: 100% (5658/5658), 1.44 MiB | 3.58 MiB/s, done.\nResolving deltas: 100% (4003/4003), done.\nFrom https://chromium.googlesource.com/chromiumos/third_party/libiio\n   574ac67..40ff983  master     -\u003e cros/master\nFetching projects: 100% (1/1)\nFetching projects: 100% (1/1), done.\n\nYour sources have been sync\u0027d successfully.",
+      "revId": "3f78bc57945683d87c9a648a2aec1174a4c857bc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
