@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "f8aa3f27_8e6df614",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1132414
+      },
+      "writtenOn": "2019-05-20T22:08:27Z",
+      "side": 1,
+      "message": "Apparently, this needs to go after TEST\u003d\n\nhttps://chromium.googlesource.com/chromiumos/docs/+/master/contributing.md#cq-depend\n\n  \"Specify dependencies in the last paragraph of your change (after TEST\u003d lines) using Cq-Depend: chromium:12345.\"",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 34
+      },
+      "revId": "d28b5978123517d6cb6f214f7b7d6e0c2b1711b4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "668b3eb9_f7a009eb",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
