@@ -175,8 +175,6 @@ Your sources have been sync'd successfully.
            revision="refs/heads/chromeos" />
   <project path="src/third_party/arm-trusted-firmware"
            name="chromiumos/third_party/arm-trusted-firmware" />
-  <project path="src/third_party/atheros"
-           name="chromiumos/third_party/atheros" />
   <project path="src/third_party/atrusctl"
            name="chromiumos/third_party/atrusctl" />
   <project path="src/third_party/autotest/files"
