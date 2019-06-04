@@ -198,11 +198,13 @@ Your sources have been sync'd successfully.
            groups="firmware"
            name="chromiumos/third_party/bootstub" />
   <project path="src/third_party/breakpad"
+           groups="minilayout,firmware"
            name="chromiumos/platform/google-breakpad" />
   <!-- The lss project checked out beneath the breakpad repo is pinned to the
        version declared in the breakpad DEPS file.  Updates to that file should
        be reflected here by hand.  -->
   <project path="src/third_party/breakpad/src/third_party/lss"
+           groups="minilayout,firmware"
            name="linux-syscall-support"
            revision="a89bf7903f3169e6bc7b8efc10a73a7571de21cf" />
   <project path="src/third_party/broadcom"
@@ -394,6 +396,7 @@ Your sources have been sync'd successfully.
   <project path="src/third_party/tlsdate"
            name="chromiumos/third_party/tlsdate" />
   <project path="src/third_party/toolchain-utils"
+           groups="minilayout,firmware"
            name="chromiumos/third_party/toolchain-utils" />
   <project path="src/third_party/tpm"
            groups="firmware"
