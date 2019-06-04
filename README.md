@@ -16,7 +16,7 @@ part of the default chromiumos manifest.
 ## minilayout
 This group is the minimum subset of repos needed to do a full build of Chrome
 OS. It doesn't include all of the repos to necessarily test the OS image but
-does include all those needed to create an iamge.
+does include all those needed to create an image.
 
 ## buildtools
 The subset of repos needed to perform release actions i.e. payload generation,
@@ -26,3 +26,18 @@ isn't useful without a checkout of manifest-internal.
 ## labtools
 Tools needed to perform routine lab administrative actions like DUT
 re-allocation or lab server management.
+
+## firmware
+This group includes everything required to build and debug the Chrome OS
+firmware.
+
+## chromeos-admin
+A group to pull down the chromeos-admin repo and dependencies on test infra
+servers.
+
+## sysmon
+Repositories needed to run the sysmon service on test infra servers.
+
+
+## devserver
+Used to manage the repositories checked out on devservers.
