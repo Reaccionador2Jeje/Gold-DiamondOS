@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d3160d00_99d73113",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-06-06T14:44:46Z",
+      "side": 1,
+      "message": "not a new issue, but the style guide says there must be a blank line after # headers",
+      "revId": "fbebafba2420f0ab50aff4579082f58ecc7b3d55",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6cf482d6_570e8002",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-06-06T14:44:46Z",
+      "side": 1,
+      "message": "only one blank line",
+      "revId": "fbebafba2420f0ab50aff4579082f58ecc7b3d55",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "08c632da_25c4e052",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-06-06T14:44:46Z",
+      "side": 1,
+      "message": "could we linkify devservers somewhere appropriate ?  this seems to be a classic dictionary no-no: defining a word by the word itself.",
+      "revId": "fbebafba2420f0ab50aff4579082f58ecc7b3d55",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
