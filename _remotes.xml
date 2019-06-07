@@ -9,4 +9,6 @@
   <remote  name="aosp"
            fetch="https://android.googlesource.com"
            review="https://android-review.googlesource.com" />
+  <remote  name="thesofproject"
+	   fetch="https://github.com/thesofproject" />
 </manifest>
