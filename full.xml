@@ -483,6 +483,12 @@ Your sources have been sync'd successfully.
            name="platform/system/keymaster"
            remote="aosp" />
 
+
+   <!-- thesofproject Manifest-->
+  <project path="src/third_party/sof-infra/sof-source"
+           name="sof.git"
+           remote="thesofproject" />
+
   <!-- Manifests are not standard projects. -->
   <project path="manifest" name="chromiumos/manifest" />
 
