@@ -34,6 +34,24 @@
       "revId": "3ba7d771511cddd306a51a21f85ce25297f678f6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "73d85a93_3c11cfaa",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1192536
+      },
+      "writtenOn": "2019-08-16T17:27:59Z",
+      "side": 1,
+      "message": "We don\u0027t plan to make a branch for every minor release; we can just merge from upstream periodically.  The current thinking is that when upstream occasionally does 0.7 -\u003e 0.8 or similar, we may want to cut a new branch and rebase whatever patches weren\u0027t accepted upstream.  That should make it easier to keep track of which high-level features we\u0027re carrying locally over time.",
+      "parentUuid": "3d854e27_61adc5b8",
+      "revId": "3ba7d771511cddd306a51a21f85ce25297f678f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
