@@ -52,6 +52,24 @@
       "revId": "3ba7d771511cddd306a51a21f85ce25297f678f6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a6dabd2a_053180c0",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-08-16T17:46:20Z",
+      "side": 1,
+      "message": "\"chromeos-0.7\" branch then ?",
+      "parentUuid": "73d85a93_3c11cfaa",
+      "revId": "3ba7d771511cddd306a51a21f85ce25297f678f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
