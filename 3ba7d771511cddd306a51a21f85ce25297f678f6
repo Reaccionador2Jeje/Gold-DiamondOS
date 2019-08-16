@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "be302dc9_01db5c6b",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 417,
+      "author": {
+        "id": 1327553
+      },
+      "writtenOn": "2019-08-16T15:18:41Z",
+      "side": 1,
+      "message": "Let\u0027s not name it chromeos, but rather, \u0027cros\u0027 or chromiumos\u0027 since that is the Open Source name of the project. Also, I would prefer v0.7.0 (with the extra v) just to maintain exact match between the existing branch leaf name and ours. By that token, it may behoove us to just use a hierarchical namespace... \"cros/v0.7.0\" although there may be other implications there of which I am not aware. (Same comments as in internal version of this change.)",
+      "revId": "3ba7d771511cddd306a51a21f85ce25297f678f6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
