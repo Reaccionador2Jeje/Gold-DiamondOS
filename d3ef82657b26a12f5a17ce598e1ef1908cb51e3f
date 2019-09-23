@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "43e8ac02_5cb1cf7a",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 434,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-09-23T22:37:31Z",
+      "side": 1,
+      "message": "don\u0027t use tabs for indentation",
+      "revId": "d3ef82657b26a12f5a17ce598e1ef1908cb51e3f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
