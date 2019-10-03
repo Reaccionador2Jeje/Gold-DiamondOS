@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "369756ae_e71bfd5a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1123598
+      },
+      "writtenOn": "2019-10-03T05:30:57Z",
+      "side": 1,
+      "message": "nit: Blank line between description and BUG.",
+      "revId": "ddb4e4699f1c27deac60e3f330519e8ab848ead0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
