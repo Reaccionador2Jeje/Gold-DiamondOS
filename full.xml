@@ -354,8 +354,6 @@ Your sources have been sync'd successfully.
            revision="refs/heads/mesa-img" />
   <project path="src/third_party/mimo-updater"
            name="chromiumos/third_party/mimo-updater" />
-  <project path="src/third_party/modp_b64"
-           name="aosp/platform/external/modp_b64" />
   <project path="src/third_party/mmc-utils"
            name="chromiumos/third_party/mmc-utils" />
   <project path="src/third_party/modemmanager-next"
