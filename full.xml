@@ -88,7 +88,6 @@ Your sources have been sync'd successfully.
   <project path="src/overlays"
            name="chromiumos/overlays/board-overlays"
            groups="minilayout,firmware" />
-  <project path="src/platform2" name="chromiumos/platform2" />
   <project path="src/platform/experimental"
            name="chromiumos/platform/experimental" />
   <project path="src/platform/assets" name="chromiumos/platform/assets" />
@@ -273,42 +272,6 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/huddly-updater" />
   <project path="src/third_party/intel-wifi-fw-dump"
            name="chromiumos/third_party/intel-wifi-fw-dump"/>
-  <project path="src/third_party/kernel/v3.8"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-3.8" />
-  <project path="src/third_party/kernel/v3.10"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-3.10" />
-  <project path="src/third_party/kernel/v3.14"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-3.14" />
-  <project path="src/third_party/kernel/v3.18"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-3.18" />
-  <project path="src/third_party/kernel/v4.4"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-4.4" />
-  <project path="src/third_party/kernel/v4.14"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-4.14" />
-  <project path="src/third_party/kernel/v4.14-mistral"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-4.14-mistral" />
-  <project path="src/third_party/kernel/v4.14-gw"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-4.14-gw" />
-  <project path="src/third_party/kernel/v4.19"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-4.19" />
-  <project path="src/third_party/kernel/v4.19-lakitu"
-           name="chromiumos/third_party/kernel"
-           revision="refs/heads/chromeos-4.19-lakitu" />
-  <project path="src/third_party/kernel/next"
-           name="chromiumos/third_party/kernel-next"
-           revision="refs/heads/chromeos-next"
-           groups="notdefault,kernel-next">
-    <annotation name="branch-mode" value="tot" />
-  </project>
   <project path="src/third_party/khronos"
            name="chromiumos/third_party/khronos" />
   <project path="src/third_party/kvmtool"
