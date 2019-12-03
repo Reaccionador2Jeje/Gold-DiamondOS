@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c2ff8ff9_77cd7786",
+        "filename": "full.xml",
+        "patchSetId": 5
+      },
+      "lineNbr": 154,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-12-03T22:24:42Z",
+      "side": 1,
+      "message": "you want a space before the /\u003e",
+      "revId": "b68f12b89930990728b3d618b3d17e6cb7aa97ac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
