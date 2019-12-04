@@ -34,6 +34,24 @@
       "revId": "1f90722dd923b45a35a287bd2e261f01043d5da0",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f39d61f5_6b775821",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2019-12-04T00:33:57Z",
+      "side": 1,
+      "message": "the s-o-b tag is still here when it shouldn\u0027t be which repo upload would have caught \u0026 rejected",
+      "parentUuid": "e0026969_09f291c8",
+      "revId": "1f90722dd923b45a35a287bd2e261f01043d5da0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
