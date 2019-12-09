@@ -135,6 +135,9 @@ Your sources have been sync'd successfully.
   <project path="src/platform/gestures"
            name="chromiumos/platform/gestures" />
   <project path="src/platform/glbench" name="chromiumos/platform/glbench" />
+  <project path="src/platform/glbench-debian"
+	   name="chromiumos/platform/glbench"
+           revision="refs/heads/debian" />
   <project path="src/platform/go-seccomp" name="chromiumos/platform/go-seccomp" />
   <project path="src/platform/graphyte" name="chromiumos/graphyte" />
   <project path="src/platform/initramfs" name="chromiumos/platform/initramfs" />
@@ -209,6 +212,9 @@ Your sources have been sync'd successfully.
            name="chromiumos/third_party/arm-trusted-firmware" />
   <project path="src/third_party/apitrace"
            name="chromiumos/third_party/apitrace" />
+  <project path="src/third_party/apitrace-debian"
+           name="chromiumos/third_party/apitrace"
+           revision="refs/heads/debian" />
   <project path="src/third_party/atheros"
            name="chromiumos/third_party/atheros" />
   <project path="src/third_party/atrusctl"
