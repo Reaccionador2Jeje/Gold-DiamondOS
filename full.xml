@@ -254,6 +254,10 @@ Your sources have been sync'd successfully.
            groups="firmware"
            name="chromiumos/third_party/coreboot"
            revision="refs/heads/chromeos-2016.05" />
+  <project path="src/third_party/coreboot-zork"
+           groups="firmware"
+           name="chromiumos/third_party/coreboot"
+           revision="refs/heads/trembyle-bringup" />
   <project path="src/third_party/coreboot/3rdparty/blobs"
            groups="firmware"
            name="chromiumos/third_party/coreboot/blobs" />
