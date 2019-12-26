@@ -77,7 +77,9 @@ Your sources have been sync'd successfully.
     <annotation name="branch-mode" value="tot" />
   </project>
   <project path="src/aosp/external/libchrome"
-           name="aosp/platform/external/libchrome" />
+           name="aosp/platform/external/libchrome"
+	   # r576279
+	   revision="eebc7c126ea0d54657033229656c022d9e0b4c78" />
   <project path="src/aosp/external/minijail"
            name="platform/external/minijail"
            remote="aosp" />
