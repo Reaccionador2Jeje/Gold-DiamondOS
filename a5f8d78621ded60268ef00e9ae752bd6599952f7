@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "57c78afb_84e1b013",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1289152
+      },
+      "writtenOn": "2020-01-31T18:55:42Z",
+      "side": 1,
+      "message": "As Mike says, though, it might be good to explain what these packages are for in the commit message.",
+      "revId": "a5f8d78621ded60268ef00e9ae752bd6599952f7",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
