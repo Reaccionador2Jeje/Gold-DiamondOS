@@ -524,7 +524,7 @@ Your sources have been sync'd successfully.
     -->
   <project path="src/chromium/depot_tools"
            name="chromium/tools/depot_tools"
-           revision="9253a6857415ff9a401805b90dbefef70ec874a4"
+           revision="64c5af3a715f2d108412edadaf22003c2d18366f"
            remote="chromium"
            groups="minilayout,firmware,buildtools,labtools" />
   <project path="src/chromium/src/buildtools"
