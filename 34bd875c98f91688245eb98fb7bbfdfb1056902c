@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fe5186ec_5f2b3f20",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-02-12T22:25:35Z",
+      "side": 1,
+      "message": "we don\u0027t use tabs in this file",
+      "revId": "34bd875c98f91688245eb98fb7bbfdfb1056902c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
