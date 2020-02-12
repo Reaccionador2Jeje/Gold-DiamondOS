@@ -16,6 +16,24 @@
       "revId": "34bd875c98f91688245eb98fb7bbfdfb1056902c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d4b9bd06_0e84c62c",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1297361
+      },
+      "writtenOn": "2020-02-12T22:30:59Z",
+      "side": 1,
+      "message": "Good catch! Done.",
+      "parentUuid": "fe5186ec_5f2b3f20",
+      "revId": "34bd875c98f91688245eb98fb7bbfdfb1056902c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
