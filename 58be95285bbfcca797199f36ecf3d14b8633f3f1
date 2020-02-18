@@ -52,6 +52,24 @@
       "revId": "58be95285bbfcca797199f36ecf3d14b8633f3f1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eedcf08f_e3115c38",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1119399
+      },
+      "writtenOn": "2020-02-18T20:19:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7ebf003_24e98f11",
+      "revId": "58be95285bbfcca797199f36ecf3d14b8633f3f1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
