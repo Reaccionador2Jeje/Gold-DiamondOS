@@ -34,6 +34,24 @@
       "revId": "58be95285bbfcca797199f36ecf3d14b8633f3f1",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c7ebf003_24e98f11",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-02-18T20:18:06Z",
+      "side": 1,
+      "message": "i mean /\u003e should be merged with the line above it rather than being by itself\n\n           groups\u003d\"notdefault,moblab\" /\u003e",
+      "parentUuid": "bf469bf2_8c353f38",
+      "revId": "58be95285bbfcca797199f36ecf3d14b8633f3f1",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
