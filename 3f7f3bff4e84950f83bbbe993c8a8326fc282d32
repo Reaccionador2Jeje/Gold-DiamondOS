@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "72172c67_e3aa4018",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1192536
+      },
+      "writtenOn": "2020-03-04T17:38:27Z",
+      "side": 1,
+      "message": "Unfortunately tricium doesn\u0027t work on internal gerrit: crbug.com/1001170",
+      "revId": "3f7f3bff4e84950f83bbbe993c8a8326fc282d32",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
