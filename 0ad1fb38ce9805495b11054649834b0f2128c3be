@@ -75,6 +75,24 @@
       "revId": "0ad1fb38ce9805495b11054649834b0f2128c3be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8c9ac7fb_dd1316e2",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1104704
+      },
+      "writtenOn": "2020-05-06T22:12:45Z",
+      "side": 1,
+      "message": "buildtools is definitively wrong, it should have been firmware. Given the broken link should not matter in firmware group either, I drop that group as well.",
+      "parentUuid": "499fef57_dc2f70d8",
+      "revId": "0ad1fb38ce9805495b11054649834b0f2128c3be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
