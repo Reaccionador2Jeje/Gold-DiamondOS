@@ -39,6 +39,24 @@
       "revId": "0ad1fb38ce9805495b11054649834b0f2128c3be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "92b37747_9b0ead54",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1104704
+      },
+      "writtenOn": "2020-05-06T21:53:57Z",
+      "side": 1,
+      "message": "I added all these group to match llvm groups: my concern is third_party/chromiumos-overlay/sys-devel/llvm/files/bisect_driver.py pointing to third_party/toolchain-utils/binary_search_tool/bisect_driver.py, \nIf buildtools/labtools checkout does not have it, won\u0027t the link be invalid?",
+      "parentUuid": "5fdc5341_dca326d1",
+      "revId": "0ad1fb38ce9805495b11054649834b0f2128c3be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
