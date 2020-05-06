@@ -57,6 +57,24 @@
       "revId": "0ad1fb38ce9805495b11054649834b0f2128c3be",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "499fef57_dc2f70d8",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 498,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-06T22:01:05Z",
+      "side": 1,
+      "message": "what repo are you looking at when you say \"llvm groups\" ?  do you mean chromiumos/overlays/chromiumos-overlay ?  that repo is not in the \"buildtools\" group.\n\nas for \"labtools\", that repo won\u0027t do bisection or generally build+install llvm, so i don\u0027t think the broken link will matter iiuc.",
+      "parentUuid": "92b37747_9b0ead54",
+      "revId": "0ad1fb38ce9805495b11054649834b0f2128c3be",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
