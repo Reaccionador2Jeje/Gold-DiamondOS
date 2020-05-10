@@ -80,6 +80,8 @@
            groups="crosvm"
            name="platform/external/minijail"
            remote="aosp" />
+  <project path="src/aosp/system/core"
+           name="aosp/platform/system/core" />
   <project path="src/aosp/system/libsync"
            name="aosp/platform/system/core/libsync" />
   <project path="src/aosp/system/update_engine"
