@@ -399,6 +399,9 @@
            groups="notdefault,kernel-next">
     <annotation name="branch-mode" value="tot" />
   </project>
+  <project path="src/third_party/kernel/upstream"
+           name="chromiumos/third_party/kernel"
+           revision="refs/heads/merge/continuous/chromeos-kernelupstream-5.7-rc5" />
   <project path="src/third_party/khronos"
            name="chromiumos/third_party/khronos" />
   <project path="src/third_party/libapps"
