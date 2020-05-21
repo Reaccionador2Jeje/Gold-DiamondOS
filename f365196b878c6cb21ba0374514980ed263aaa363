@@ -16,6 +16,24 @@
       "revId": "f365196b878c6cb21ba0374514980ed263aaa363",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cb4e0da4_ad7c6ee7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1211710
+      },
+      "writtenOn": "2020-05-21T09:02:05Z",
+      "side": 1,
+      "message": "I\u0027m deleting the test files from the underlying repository that are ~ 19.5MB :)",
+      "parentUuid": "688a58d0_acb982db",
+      "revId": "f365196b878c6cb21ba0374514980ed263aaa363",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
