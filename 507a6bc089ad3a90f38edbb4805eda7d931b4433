@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0271eceb_655bd095",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-21T07:08:21Z",
+      "side": 1,
+      "message": "not quite ... you\u0027ll need to add a per-file directive to only match the kernel_upstream.xml fragment",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04aa1576_7deef57c",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-21T07:08:21Z",
+      "side": 1,
+      "message": "i\u0027m not sure if it matters wrt ordering \u0026 \u003cdefault\u003e tags (it might), but lets put includes like this after the \u003crepo-hooks\u003e section below and not worry about it",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9ac92155_7dddf943",
+        "filename": "kernel_upstream.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-21T07:08:21Z",
+      "side": 1,
+      "message": "since this file is not meant to be used by itself (i.e. it\u0027s a fragment), we prefix those with _ to make it clear",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e2e6b25_6b1c5e1c",
+        "filename": "kernel_upstream.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-21T07:08:21Z",
+      "side": 1,
+      "message": "please add a \u003c!-- --\u003e file comment explaining the intention of this file",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "297c0f9c_29cadfde",
+        "filename": "kernel_upstream.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-21T07:08:21Z",
+      "side": 1,
+      "message": "should add a comment explaining why we pin in branches.  prob should be doing that in general actually ... but i guess start here at least.",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
