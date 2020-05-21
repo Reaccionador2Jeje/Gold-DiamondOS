@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "a07b2654_208420e2",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1349498
+      },
+      "writtenOn": "2020-05-21T17:28:00Z",
+      "side": 1,
+      "message": "Is there an existing example to such fragmentation? I thought this might not be the proper way 😊",
+      "parentUuid": "0271eceb_655bd095",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "04aa1576_7deef57c",
         "filename": "full.xml",
         "patchSetId": 2
@@ -33,6 +51,24 @@
       "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0f836563_b3d417af",
+        "filename": "full.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1349498
+      },
+      "writtenOn": "2020-05-21T17:28:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "04aa1576_7deef57c",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     },
     {
       "key": {
@@ -53,6 +89,24 @@
     },
     {
       "key": {
+        "uuid": "c179c99f_37d8dd24",
+        "filename": "kernel_upstream.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1349498
+      },
+      "writtenOn": "2020-05-21T17:28:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "9ac92155_7dddf943",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9e2e6b25_6b1c5e1c",
         "filename": "kernel_upstream.xml",
         "patchSetId": 2
@@ -70,6 +124,24 @@
     },
     {
       "key": {
+        "uuid": "d9b7354d_4d1656fe",
+        "filename": "kernel_upstream.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1349498
+      },
+      "writtenOn": "2020-05-21T17:28:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "9e2e6b25_6b1c5e1c",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "297c0f9c_29cadfde",
         "filename": "kernel_upstream.xml",
         "patchSetId": 2
@@ -84,6 +156,24 @@
       "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ced43587_cae3fad0",
+        "filename": "kernel_upstream.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 1349498
+      },
+      "writtenOn": "2020-05-21T17:28:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "297c0f9c_29cadfde",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
