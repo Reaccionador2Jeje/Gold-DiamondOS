@@ -52,6 +52,24 @@
       "revId": "f365196b878c6cb21ba0374514980ed263aaa363",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "43d816a9_8d851f6f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1211710
+      },
+      "writtenOn": "2020-05-21T09:11:13Z",
+      "side": 1,
+      "message": "oh - OK.\n\nI guess that\u0027s because of the git history? No point deleting them then?",
+      "parentUuid": "ce044c58_9fad1a35",
+      "revId": "f365196b878c6cb21ba0374514980ed263aaa363",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
