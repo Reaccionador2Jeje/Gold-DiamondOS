@@ -34,6 +34,24 @@
       "revId": "f365196b878c6cb21ba0374514980ed263aaa363",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce044c58_9fad1a35",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-21T09:08:28Z",
+      "side": 1,
+      "message": "that doesn\u0027t matter to the `repo sync` checkout.  users will still get ~20MB at ~/chromiumos/src/aosp/system/core/libbacktrace/ which is the info we want to see here.",
+      "parentUuid": "cb4e0da4_ad7c6ee7",
+      "revId": "f365196b878c6cb21ba0374514980ed263aaa363",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
