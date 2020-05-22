@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "90aec996_38c6906a",
+        "filename": "OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-22T06:18:14Z",
+      "side": 1,
+      "message": "the path is as it exists on the server, not locally.  see the lines above.\n\nthere should be a : between the repo name and file name.",
+      "range": {
+        "startLine": 3,
+        "startChar": 37,
+        "endLine": 3,
+        "endChar": 61
+      },
+      "revId": "8fbe8ed68b89d31fdd14a30da7cd6dfb40f77d99",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e5a44782_f8f249c5",
+        "filename": "_kernel_upstream.xml",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-22T06:18:14Z",
+      "side": 1,
+      "message": "\u003c!-- tags should be aligned like any other, so this should match \u003cannotation below\n\nwrt content, how about:\n\n This repo is only used in ToT for upstream development syncing and will never be used in branches.  Pin to a commit when branching to avoid creating a lot of unused branches.",
+      "revId": "8fbe8ed68b89d31fdd14a30da7cd6dfb40f77d99",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
