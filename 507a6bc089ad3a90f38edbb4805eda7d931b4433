@@ -55,6 +55,24 @@
     },
     {
       "key": {
+        "uuid": "f60b42be_363b8475",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1349498
+      },
+      "writtenOn": "2020-05-22T03:32:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be9f3724_496269a9",
+      "revId": "507a6bc089ad3a90f38edbb4805eda7d931b4433",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "04aa1576_7deef57c",
         "filename": "full.xml",
         "patchSetId": 2
