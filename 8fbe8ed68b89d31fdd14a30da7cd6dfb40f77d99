@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "9812c6ad_73741632",
+        "filename": "OWNERS",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-22T16:19:40Z",
+      "side": 1,
+      "message": "sadly that file is broken, and the server-side checking isn\u0027t smart enough to detect it.  it only does basic syntax validation atm.",
+      "parentUuid": "9ccf5527_cb456e0a",
+      "range": {
+        "startLine": 3,
+        "startChar": 37,
+        "endLine": 3,
+        "endChar": 61
+      },
+      "revId": "8fbe8ed68b89d31fdd14a30da7cd6dfb40f77d99",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e5a44782_f8f249c5",
         "filename": "_kernel_upstream.xml",
         "patchSetId": 3
