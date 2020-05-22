@@ -70,6 +70,24 @@
       "revId": "f365196b878c6cb21ba0374514980ed263aaa363",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a4866af8_ce3473fc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-22T07:21:32Z",
+      "side": 1,
+      "message": "if the files compress well, it would help a little actually.  the .git/ content would be compressed and not show up in the checkout itself.\n\nthat would also give you an excuse to make a commit to our copy of the core repo which means you can do merge commits from now on to the upstream branch so you don\u0027t have to escalate to a git admin to do the refresh/push.  you can upload the merge commit to Gerrit like normal.",
+      "parentUuid": "43d816a9_8d851f6f",
+      "revId": "f365196b878c6cb21ba0374514980ed263aaa363",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
