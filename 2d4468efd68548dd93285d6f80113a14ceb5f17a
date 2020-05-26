@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ad3913a4_cccc31ed",
+        "filename": "_kernel_upstream.xml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1395927
+      },
+      "writtenOn": "2020-05-26T14:58:20Z",
+      "side": 1,
+      "message": "Typos\n\"kerenl\" \"Kerenl/upsream\"",
+      "range": {
+        "startLine": 2,
+        "startChar": 60,
+        "endLine": 3,
+        "endChar": 18
+      },
+      "revId": "2d4468efd68548dd93285d6f80113a14ceb5f17a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
