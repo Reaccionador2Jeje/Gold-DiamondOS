@@ -94,7 +94,7 @@
   <project path="src/aosp/system/core/libutils"
            name="aosp/platform/system/core/libutils" />
   <project path="src/aosp/system/libhidl"
-           name="aosp/platform/system/libhidl/" />
+           name="aosp/platform/system/libhidl" />
   <project path="src/aosp/system/libsync"
            name="aosp/platform/system/core/libsync" />
   <project path="src/aosp/system/update_engine"
