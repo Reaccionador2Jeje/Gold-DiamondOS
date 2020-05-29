@@ -16,6 +16,24 @@
       "revId": "fe3a0b8e1b70dcb6f2995046b9b9d471a945556f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "168ab8b3_a1a22ef4",
+        "filename": "utils/verify_no_manifest_change.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1345347
+      },
+      "writtenOn": "2020-05-29T23:07:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "db075b79_5daa3895",
+      "revId": "fe3a0b8e1b70dcb6f2995046b9b9d471a945556f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
