@@ -1,0 +1,123 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "41c66a8d_6be0bf5f",
+        "filename": "PRESUBMIT.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-29T17:21:34Z",
+      "side": 1,
+      "message": "\"no manifest change\" is confusing as there are a lot of manifests in here\n\nhow about \"no full.xml changes\" ?",
+      "revId": "c4427be0ec5deb108aedf857656e04650f798179",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7316ddf1_bed2f58c",
+        "filename": "utils/verify_no_manifest_change.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-29T17:21:34Z",
+      "side": 1,
+      "message": "add here:\n\n from pathlib import Path",
+      "revId": "c4427be0ec5deb108aedf857656e04650f798179",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ce65c25c_3713019f",
+        "filename": "utils/verify_no_manifest_change.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-29T17:21:34Z",
+      "side": 1,
+      "message": "set type\u003dPath",
+      "revId": "c4427be0ec5deb108aedf857656e04650f798179",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb43abd6_08a5e690",
+        "filename": "utils/verify_no_manifest_change.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-29T17:21:34Z",
+      "side": 1,
+      "message": "_ prefix is only for when the variable isn\u0027t used.  but you use it below.",
+      "revId": "c4427be0ec5deb108aedf857656e04650f798179",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ee6ed39c_40cbe3ff",
+        "filename": "utils/verify_no_manifest_change.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-29T17:21:34Z",
+      "side": 1,
+      "message": "change this to \u0027full.xml\u0027",
+      "revId": "c4427be0ec5deb108aedf857656e04650f798179",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2b962a9f_c0731610",
+        "filename": "utils/verify_no_manifest_change.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-29T17:21:34Z",
+      "side": 1,
+      "message": "here you can write:\n\n if external_full in {x.name for x in opts.PRESUBMIT_FILES}:\n\nthen you don\u0027t have to worry about the form the files take (absolute, relative, etc...)",
+      "revId": "c4427be0ec5deb108aedf857656e04650f798179",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6e1c6624_9c19ced9",
+        "filename": "utils/verify_no_manifest_change.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-05-29T17:21:34Z",
+      "side": 1,
+      "message": "two blank lines",
+      "revId": "c4427be0ec5deb108aedf857656e04650f798179",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
