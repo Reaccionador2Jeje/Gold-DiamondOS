@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "52592101_9569ba2c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1289508
+      },
+      "writtenOn": "2020-07-10T19:47:50Z",
+      "side": 1,
+      "message": "You can test locally by manually doing the same edit in chromiumos/.repo/manifests/full.xml and doing a sync (and then manually undoing it, or running repo init agian). There may be a better way, but that\u0027s how I always do it, it\u0027s definitely a bit of a pain.",
+      "revId": "0f24078000a89fe228414d43719c24f6d0e10c98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
