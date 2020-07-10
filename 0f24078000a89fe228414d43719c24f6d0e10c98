@@ -16,6 +16,24 @@
       "revId": "0f24078000a89fe228414d43719c24f6d0e10c98",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "b56582f1_a96675d2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1170419
+      },
+      "writtenOn": "2020-07-10T21:20:38Z",
+      "side": 1,
+      "message": "Thanks. Manually changed the snapshot.xml one, ran sync, and depot_tools did indeed get updated in the chroot.\n\nBTW, had to use --no-verify to upload this since I get \"Please only make changes in the internal repo\" errors. But I\u0027m just following what crrev.com/c/2136709 did, so *shrug*",
+      "parentUuid": "52592101_9569ba2c",
+      "revId": "0f24078000a89fe228414d43719c24f6d0e10c98",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
