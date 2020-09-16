@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7b8a07f1_92ce4edc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1349498
+      },
+      "writtenOn": "2020-09-16T17:22:40Z",
+      "side": 1,
+      "message": "I believe that there is a bug and that you have done some testing.\n\nalso, please add Cq-depend for both CLs pointing to each other",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 0
+      },
+      "revId": "fb5a37cd287bea5400a2bd5d9a65cc9c4d1f7e66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0d48ba87_d74c516c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1349498
+      },
+      "writtenOn": "2020-09-16T17:22:40Z",
+      "side": 1,
+      "message": "I",
+      "revId": "fb5a37cd287bea5400a2bd5d9a65cc9c4d1f7e66",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
