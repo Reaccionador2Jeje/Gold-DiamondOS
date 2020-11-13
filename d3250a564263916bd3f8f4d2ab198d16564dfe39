@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f494597_636d3e58",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1136349
+      },
+      "writtenOn": "2020-11-13T01:54:44Z",
+      "side": 1,
+      "message": "Hi YH,\nCan you also approve this?\nIt is the same as https://crrev.com/i/3385278.",
+      "revId": "d3250a564263916bd3f8f4d2ab198d16564dfe39",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
