@@ -39,6 +39,30 @@
       },
       "revId": "ab713c4049757d6caa4f1bd54b5142a5248424e2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eebf54db_9363bead",
+        "filename": "_kernel_upstream.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2020-11-17T17:59:28Z",
+      "side": 1,
+      "message": "right, i fixed those internally.  i\u0027ll do that here too.",
+      "parentUuid": "f11ebccb_b8aefceb",
+      "range": {
+        "startLine": 3,
+        "startChar": 5,
+        "endLine": 3,
+        "endChar": 11
+      },
+      "revId": "ab713c4049757d6caa4f1bd54b5142a5248424e2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
