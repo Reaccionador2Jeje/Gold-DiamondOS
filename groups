@@ -2,6 +2,7 @@
 #
 01a73144fa5ad77f01e2083c2bdfeb218a380d16	chromeos-staging-bot
 99d8472e7048286ce8a7386a221797d885ff3f91	Administrators
+9ed0b7e74c15606eeb990b7032ac3d08f5b8264e	chromeos-build-owners
 ddba77e93682ea7590fe38679b88932a977687ad	chromeos-ci-eng
 mdb:chrome-troopers                     	mdb/chrome-troopers
 mdb:chromeos-ci-oncalls                 	mdb/chromeos-ci-oncalls
