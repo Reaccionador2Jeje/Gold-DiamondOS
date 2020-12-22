@@ -16,6 +16,24 @@
       "message": "this will cause it to fire on all branches right ?",
       "revId": "becbfca9be7b19dbdacf52105b313ad30b010f2f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2bf5d71_e54589fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1355298
+      },
+      "writtenOn": "2020-12-22T22:29:40Z",
+      "side": 1,
+      "message": "Believe so, I figured it would be useful reminder that you\u0027re merging something shellcheck isn\u0027t happy about past dev.",
+      "parentUuid": "ec3a594c_29a60993",
+      "revId": "becbfca9be7b19dbdacf52105b313ad30b010f2f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
