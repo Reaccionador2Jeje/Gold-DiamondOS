@@ -2,6 +2,7 @@
 <manifest>
   <include name="_remotes.xml" />
   <default
+           revision="refs/heads/factory-zork-13427.B"
            remote="cros" sync-j="8" />
 
   <project path="src/repohooks" name="chromiumos/repohooks"
