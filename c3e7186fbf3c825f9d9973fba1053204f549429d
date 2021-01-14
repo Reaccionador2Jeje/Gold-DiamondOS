@@ -33,6 +33,24 @@
       "message": "In order for this to be activated, you\u0027ll need to add the following below:\n\nselections {\n  function: \"ChromiumosWrapper\"\n  platform: LINUX\n}\n\nAnd you can now remove all of the individual other \"selections\" entries below.",
       "revId": "c3e7186fbf3c825f9d9973fba1053204f549429d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44d5ba5f_ef66ea81",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1003190
+      },
+      "writtenOn": "2021-01-14T18:57:27Z",
+      "side": 1,
+      "message": "Actually indeed you\u0027ll definitely want to remove at least ShellCheck and PortageShellCheck as the definitions are removed in this CL.\n\nAfter this is committed and we verify that it works as intended, I\u0027ll deploy the new version of Tricium which removes support for legacy analyzers :-)",
+      "parentUuid": "30a87420_79c348a1",
+      "revId": "c3e7186fbf3c825f9d9973fba1053204f549429d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
