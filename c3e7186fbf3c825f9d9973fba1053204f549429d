@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdb6e963_5f7daa88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003190
+      },
+      "writtenOn": "2021-01-14T18:55:36Z",
+      "side": 1,
+      "message": "Before submitting to make it work you\u0027ll want to add a new \"selections\" entry and probably remove others, as noted in the other comment.",
+      "revId": "c3e7186fbf3c825f9d9973fba1053204f549429d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30a87420_79c348a1",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1003190
+      },
+      "writtenOn": "2021-01-14T18:55:36Z",
+      "side": 1,
+      "message": "In order for this to be activated, you\u0027ll need to add the following below:\n\nselections {\n  function: \"ChromiumosWrapper\"\n  platform: LINUX\n}\n\nAnd you can now remove all of the individual other \"selections\" entries below.",
+      "revId": "c3e7186fbf3c825f9d9973fba1053204f549429d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
