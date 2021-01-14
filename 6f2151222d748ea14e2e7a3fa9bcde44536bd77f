@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f271a1b8_398c4d0d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003190
+      },
+      "writtenOn": "2021-01-14T19:16:39Z",
+      "side": 1,
+      "message": "LGTM\n\nIf you submit as is (with legacy spellchecker still enabled) then the expected result is that when you test it you might see two comments for each spelling issue (one from legacy, one from recipe) until later today when I remove support for legacy ",
+      "revId": "6f2151222d748ea14e2e7a3fa9bcde44536bd77f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
