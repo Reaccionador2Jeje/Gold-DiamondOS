@@ -16,6 +16,24 @@
       "message": "LGTM\n\nIf you submit as is (with legacy spellchecker still enabled) then the expected result is that when you test it you might see two comments for each spelling issue (one from legacy, one from recipe) until later today when I remove support for legacy ",
       "revId": "6f2151222d748ea14e2e7a3fa9bcde44536bd77f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "105e63dc_9cc03e64",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2021-01-14T19:19:20Z",
+      "side": 1,
+      "message": "Got it. Removed the legacy spellchecker, will add to the recipe later.",
+      "parentUuid": "f271a1b8_398c4d0d",
+      "revId": "6f2151222d748ea14e2e7a3fa9bcde44536bd77f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
