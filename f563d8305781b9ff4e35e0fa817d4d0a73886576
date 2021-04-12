@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f84883ba_be19dbb9",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 1308774
+      },
+      "writtenOn": "2021-04-12T20:34:47Z",
+      "side": 1,
+      "message": "refs/heads/chromeos-next",
+      "revId": "f563d8305781b9ff4e35e0fa817d4d0a73886576",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
