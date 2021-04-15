@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d71974ab_957320b5",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1003190
+      },
+      "writtenOn": "2021-04-15T17:05:00Z",
+      "side": 0,
+      "message": "Do we want to also update owner?",
+      "revId": "01b8a2f028496aaf8d6a79dfedaf81a94c05483e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
