@@ -34,6 +34,24 @@
       "parentUuid": "d71974ab_957320b5",
       "revId": "01b8a2f028496aaf8d6a79dfedaf81a94c05483e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0a267db_5e2b2591",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1192536
+      },
+      "writtenOn": "2021-04-15T21:17:26Z",
+      "side": 0,
+      "message": "I\u0027m happy to keep being listed here.  If you prefer to have someone from the infra side, I won\u0027t object to being replaced either :)",
+      "parentUuid": "be591dcb_f71fcbe8",
+      "revId": "01b8a2f028496aaf8d6a79dfedaf81a94c05483e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
