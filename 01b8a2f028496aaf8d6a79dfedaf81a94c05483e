@@ -52,6 +52,24 @@
       "parentUuid": "be591dcb_f71fcbe8",
       "revId": "01b8a2f028496aaf8d6a79dfedaf81a94c05483e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16d1a3b1_4d68154a",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1003190
+      },
+      "writtenOn": "2021-04-15T22:55:11Z",
+      "side": 0,
+      "message": "Thanks, will keep as-is. (As you know, this only affects who gets ccd if bugs are filed, so if you\u0027re a good point of contact for triaging bugs then you\u0027re a good owner.)",
+      "parentUuid": "e0a267db_5e2b2591",
+      "revId": "01b8a2f028496aaf8d6a79dfedaf81a94c05483e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
