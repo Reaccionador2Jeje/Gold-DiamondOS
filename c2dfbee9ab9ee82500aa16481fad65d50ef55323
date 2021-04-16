@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9e7ac2d_b3855eb5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2021-04-16T03:58:58Z",
+      "side": 1,
+      "message": "could you use a more generic toplevel name ?  i don\u0027t see how one could reasonably guess as to what this dir is for at a glance.",
+      "revId": "c2dfbee9ab9ee82500aa16481fad65d50ef55323",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
