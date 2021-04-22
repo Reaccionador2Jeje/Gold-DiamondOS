@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19524ecd_f63b6d8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2021-04-22T17:28:38Z",
+      "side": 1,
+      "message": "Rubber stamp since the old component no longer exists, but sorta weird that these bugs fall to the Build component yet nobody on the team really knows how to triage them.",
+      "revId": "bd3e38625a4cd96a50a67aa62e8b5dea0eaefbd8",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
