@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0132e5cf_7fe3e9fe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1192536
+      },
+      "writtenOn": "2021-05-17T15:23:49Z",
+      "side": 1,
+      "message": "This should probably be b:187795834 according to the last comment on the bug.",
+      "revId": "a752de9dfed79c066fc0d05daf5daf9bafd99616",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
