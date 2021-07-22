@@ -261,6 +261,30 @@
       },
       "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8053f7ba_45c9aba1",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2021-07-22T21:43:11Z",
+      "side": 1,
+      "message": "Ah yeah, I got turned around - sorry.\n\nI think I just got that from the example CL qyearsley had shared. I can\u0027t see the path filter hurting, although I do wonder if it includes the project path or not (src/platform2/**/*.rs vs **/*.rs).",
+      "parentUuid": "833019d5_efd7c03e",
+      "range": {
+        "startLine": 39,
+        "startChar": 16,
+        "endLine": 39,
+        "endChar": 37
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
