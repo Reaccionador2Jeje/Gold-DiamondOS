@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2708045a_f1cc2da5",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2021-07-22T19:31:39Z",
+      "side": 1,
+      "message": "sorry, I meant recipes OR [infra/]config",
+      "parentUuid": "bbb8887e_ffb50596",
+      "range": {
+        "startLine": 33,
+        "startChar": 2,
+        "endLine": 33,
+        "endChar": 22
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2a58c9ce_73c30f2c",
         "filename": "tricium-prod.cfg",
         "patchSetId": 1
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "Fixed thanks, I misunderstood what the field meant. Is there a way to filter this to only run in platform2? In the past I did this with `run_when` in the builder_config, but I don\u0027t know if that will still be respected here?",
       "parentUuid": "2a58c9ce_73c30f2c",
+      "range": {
+        "startLine": 39,
+        "startChar": 16,
+        "endLine": 39,
+        "endChar": 37
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "06efcec6_72b0b5c9",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2021-07-22T19:31:39Z",
+      "side": 1,
+      "message": "There are the repo blocks down lower, I don\u0027t know that they allow you to choose which functions{} blocks you want for each one (maybe there is if you poke around in documentation). If we need to do further filtering maybe inside recipes is the way to go, although I can see that quickly becoming kind of hacky. qyearsley is definitely the one we\u0027d want to ask, but he\u0027s out for a while.",
+      "parentUuid": "956993ca_48179641",
       "range": {
         "startLine": 39,
         "startChar": 16,
