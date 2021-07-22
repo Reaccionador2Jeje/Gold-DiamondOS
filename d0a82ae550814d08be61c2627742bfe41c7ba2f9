@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ee303dba_8acf31da",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1474597
+      },
+      "writtenOn": "2021-07-22T20:11:20Z",
+      "side": 1,
+      "message": "Ah, ok, sorry I misunderstood. I have very early exiting in the recipe if there are no rust changes, and I have a run_when in the builder_config in infra/config. Perhaps these could be sufficient for this.",
+      "parentUuid": "2708045a_f1cc2da5",
+      "range": {
+        "startLine": 33,
+        "startChar": 2,
+        "endLine": 33,
+        "endChar": 22
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2a58c9ce_73c30f2c",
         "filename": "tricium-prod.cfg",
         "patchSetId": 1
@@ -133,6 +157,30 @@
       "side": 1,
       "message": "There are the repo blocks down lower, I don\u0027t know that they allow you to choose which functions{} blocks you want for each one (maybe there is if you poke around in documentation). If we need to do further filtering maybe inside recipes is the way to go, although I can see that quickly becoming kind of hacky. qyearsley is definitely the one we\u0027d want to ask, but he\u0027s out for a while.",
       "parentUuid": "956993ca_48179641",
+      "range": {
+        "startLine": 39,
+        "startChar": 16,
+        "endLine": 39,
+        "endChar": 37
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94e9ed07_a8d82709",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1474597
+      },
+      "writtenOn": "2021-07-22T20:11:20Z",
+      "side": 1,
+      "message": "Ok, I looked through the protos for the configuration and it doesn\u0027t look like functions{} or repos{} blocks can do this. If path_filters were still supported, I should be able to do something like, `path_filters:\"src/platform2/**/*.rs\"`. The only other alternative I can think of would be to tell the recipe to exit early if we aren\u0027t in platform2, which wouldn\u0027t be ideal since it would still create more jobs than necessary but would at least make them less expensive.",
+      "parentUuid": "06efcec6_72b0b5c9",
       "range": {
         "startLine": 39,
         "startChar": 16,
