@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bbb8887e_ffb50596",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1474597
+      },
+      "writtenOn": "2021-07-22T18:46:53Z",
+      "side": 1,
+      "message": "Ok thanks, that\u0027s good to know. In that case I can remove this line. Just to clarify though, what do you mean by recipes/config? I couldn\u0027t find a directory or proto message with that name. Do you mean inside the builder_config using run_when?",
+      "parentUuid": "84b45798_f0b7f1d7",
+      "range": {
+        "startLine": 33,
+        "startChar": 2,
+        "endLine": 33,
+        "endChar": 22
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2a58c9ce_73c30f2c",
         "filename": "tricium-prod.cfg",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2021-07-22T18:29:19Z",
       "side": 1,
       "message": "This should still be chromeos, it\u0027s the part of the url https://ci.chromium.org/ui/p/chromeos/builders/cq/atlas-linters-cq/2/overview",
+      "range": {
+        "startLine": 39,
+        "startChar": 16,
+        "endLine": 39,
+        "endChar": 37
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "956993ca_48179641",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1474597
+      },
+      "writtenOn": "2021-07-22T18:46:53Z",
+      "side": 1,
+      "message": "Fixed thanks, I misunderstood what the field meant. Is there a way to filter this to only run in platform2? In the past I did this with `run_when` in the builder_config, but I don\u0027t know if that will still be respected here?",
+      "parentUuid": "2a58c9ce_73c30f2c",
       "range": {
         "startLine": 39,
         "startChar": 16,
