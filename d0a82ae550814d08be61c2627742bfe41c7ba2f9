@@ -237,6 +237,30 @@
       },
       "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "833019d5_efd7c03e",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1474597
+      },
+      "writtenOn": "2021-07-22T21:37:59Z",
+      "side": 1,
+      "message": "I may be mistaken, but I thought that in this case atlas-linters-cq would not be a child of the tricium but would just be triggered at the same time as it? Or were you suggesting that if path_filter isn\u0027t available switching to a model where it was may be preferable? \n\nAlso, I was looking ay https://chromium.googlesource.com/infra/infra/+/refs/heads/main/go/src/infra/tricium/api/v1/function.proto which documents several fields as obsoleted since the transition to recipes, but doesn\u0027t say anything like this for `path_filters`. Do you happen to have a bug or a design doc where deprecation of these is mentioned? Perhaps the same document might have useful discussion of the alternatives.",
+      "parentUuid": "e5396c4c_8a0cf45a",
+      "range": {
+        "startLine": 39,
+        "startChar": 16,
+        "endLine": 39,
+        "endChar": 37
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
