@@ -309,6 +309,30 @@
       },
       "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a810f61_2618d23c",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2021-07-23T17:01:00Z",
+      "side": 1,
+      "message": "2) sounds like a bigger project. What about the following:\na) add short circuiting logic, but set the allowlist of supported projects in infra/config via an input property rather than hardcode in the recipe \nb) get to 2) eventually so that other projects can reap the benefits of rust linting",
+      "parentUuid": "9f3b2638_d393cb74",
+      "range": {
+        "startLine": 39,
+        "startChar": 16,
+        "endLine": 39,
+        "endChar": 37
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
