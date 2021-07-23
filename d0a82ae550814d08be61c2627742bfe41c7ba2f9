@@ -285,6 +285,30 @@
       },
       "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f3b2638_d393cb74",
+        "filename": "tricium-prod.cfg",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1474597
+      },
+      "writtenOn": "2021-07-23T12:08:00Z",
+      "side": 1,
+      "message": "Ok, thanks. Looking at that same link it says \"Defined as a glob. The path filters only apply to the last part of the path. Default: *\" I suppose there is a bit of ambiguity in what \"last part\" means, but I think that if the default is * then it must be ignoring all directories and just look at the file names and extensions, otherwise it would only match changes at the root of a repository, in which case I think this CL is unfortunately as good as I can get it, but we would see some unwanted overhead from triggering on Rust changes outside platform2. Things I can think of that would still offer some improvement:\n1. Short circuit the recipe when it is run in an unsupported repo\n2. Prioritize extending support for linting more rust projects outside of platform2 to make this less annoying",
+      "parentUuid": "8053f7ba_45c9aba1",
+      "range": {
+        "startLine": 39,
+        "startChar": 16,
+        "endLine": 39,
+        "endChar": 37
+      },
+      "revId": "d0a82ae550814d08be61c2627742bfe41c7ba2f9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
