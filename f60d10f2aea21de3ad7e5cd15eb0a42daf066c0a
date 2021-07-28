@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3869a18_f2c92c05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474597
+      },
+      "writtenOn": "2021-07-28T23:51:34Z",
+      "side": 1,
+      "message": "This CL follows up on https://crrev.com/c/3045255 with a small fix.",
+      "revId": "f60d10f2aea21de3ad7e5cd15eb0a42daf066c0a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
