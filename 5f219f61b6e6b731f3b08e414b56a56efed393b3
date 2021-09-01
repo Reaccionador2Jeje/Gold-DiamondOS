@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e86eb7a8_53b57382",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381059
+      },
+      "writtenOn": "2021-09-01T23:36:26Z",
+      "side": 1,
+      "message": "hmmm.. I think the merge is already done[1] with the hack I added in lucicfg. Besides, I don\u0027t even see Tricium config anymore in this Project. I don\u0027t know if there\u0027s any other usage of this project. I think we can let the OWNER to decide whether they still need it or not.\n\n[1]: https://crrev.com/i/4050494",
+      "parentUuid": "abae9ba9_1ff0458e",
+      "revId": "5f219f61b6e6b731f3b08e414b56a56efed393b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9941e12d_d17843a2",
