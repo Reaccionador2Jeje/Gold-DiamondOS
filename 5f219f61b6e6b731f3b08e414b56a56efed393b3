@@ -70,6 +70,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "96ed9d00_fd4ef8f5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2021-09-02T17:27:31Z",
+      "side": 1,
+      "message": "I\u0027m not sure if we use this project for anything other than tricium. Tricium was moved to our infra/config repo, though, so if there isn\u0027t any other use then we should just delete all cfg files. Is there an way to tell if this project is being used for anything else? (It predates me).",
+      "parentUuid": "e86eb7a8_53b57382",
+      "revId": "5f219f61b6e6b731f3b08e414b56a56efed393b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9941e12d_d17843a2",
