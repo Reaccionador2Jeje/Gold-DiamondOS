@@ -105,6 +105,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "96e2e57c_011b2d82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002539
+      },
+      "writtenOn": "2021-09-02T19:39:23Z",
+      "side": 1,
+      "message": "Tricium was the only thing that required this project to be registered. If the Tricium move sticks (it was already reverted once), better to just unregister this project (and delete all configs here). I\u0027ll wait for a couple of days and then do that.",
+      "parentUuid": "96ed9d00_fd4ef8f5",
+      "revId": "5f219f61b6e6b731f3b08e414b56a56efed393b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9941e12d_d17843a2",
