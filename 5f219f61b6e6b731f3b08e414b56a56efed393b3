@@ -36,6 +36,23 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "31a49858_c2679d6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2021-09-02T15:47:34Z",
+      "side": 1,
+      "message": "Thanks for doing this!",
+      "revId": "5f219f61b6e6b731f3b08e414b56a56efed393b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9941e12d_d17843a2",
@@ -54,6 +71,29 @@
         "startChar": 30,
         "endLine": 11,
         "endChar": 51
+      },
+      "revId": "5f219f61b6e6b731f3b08e414b56a56efed393b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "861aa5f5_dad51da5",
+        "filename": "main.star",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2021-09-02T15:47:34Z",
+      "side": 1,
+      "message": "this was removed in crrev.com/c/3138295, is this line still necessary?",
+      "range": {
+        "startLine": 11,
+        "startChar": 30,
+        "endLine": 11,
+        "endChar": 49
       },
       "revId": "5f219f61b6e6b731f3b08e414b56a56efed393b3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
