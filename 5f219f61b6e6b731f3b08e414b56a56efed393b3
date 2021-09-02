@@ -53,6 +53,23 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5117ff78_3a6d9892",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1301133
+      },
+      "writtenOn": "2021-09-02T16:55:08Z",
+      "side": 1,
+      "message": "removing myself from reviewers here: Jack is an OWNER and I trust he knows more about this config than I do.",
+      "revId": "5f219f61b6e6b731f3b08e414b56a56efed393b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9941e12d_d17843a2",
