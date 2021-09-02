@@ -123,6 +123,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dad63adc_f9272e6e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1350839
+      },
+      "writtenOn": "2021-09-02T20:22:42Z",
+      "side": 1,
+      "message": "Ack, that sounds good. Tricium is still triggering without the config file in this repo (https://ci.chromium.org/p/chromeos/builders/infra/tricium), so I\u0027d say you\u0027re good to delete it, but happy to let it soak for a few days.",
+      "parentUuid": "96e2e57c_011b2d82",
+      "revId": "5f219f61b6e6b731f3b08e414b56a56efed393b3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9941e12d_d17843a2",
