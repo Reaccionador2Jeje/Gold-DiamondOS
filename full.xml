@@ -146,6 +146,7 @@ Your sources have been sync'd successfully.
   <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v4.14-gw" revision="refs/heads/factory-kukui-12587.B-chromeos-4.14-gw" />
   <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v4.19" revision="refs/heads/factory-kukui-12587.B-chromeos-4.19" />
   <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v4.19-lakitu" revision="refs/heads/factory-kukui-12587.B-chromeos-4.19-lakitu" />
+  <project name="chromiumos/third_party/kernel" path="src/third_party/kernel/v5.10" revision="refs/heads/chromeos-5.10" />
   <project name="chromiumos/third_party/khronos" path="src/third_party/khronos" revision="refs/heads/factory-kukui-12587.B" />
   <project name="chromiumos/third_party/kvmtool" path="src/third_party/kvmtool" revision="refs/heads/factory-kukui-12587.B" />
   <project name="apps/libapps" path="src/third_party/libapps" revision="34af3075c92e9684dda5b9ef6f0ede4adeea540f">
