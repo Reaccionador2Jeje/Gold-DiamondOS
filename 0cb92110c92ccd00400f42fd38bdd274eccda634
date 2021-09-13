@@ -16,6 +16,23 @@
       "message": "PTAL. Removing all configs as discussed previously.",
       "revId": "0cb92110c92ccd00400f42fd38bdd274eccda634",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b243e11c_dcf90305",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1114919
+      },
+      "writtenOn": "2021-09-13T23:11:35Z",
+      "side": 1,
+      "message": "I can also give you OWNERS override.",
+      "revId": "0cb92110c92ccd00400f42fd38bdd274eccda634",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
