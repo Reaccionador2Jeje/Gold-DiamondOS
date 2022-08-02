@@ -2,7 +2,6 @@
 #
 01a73144fa5ad77f01e2083c2bdfeb218a380d16	chromeos-staging-bot
 ldap:chrome-git-admins                  	ldap/chrome-git-admins
-mdb:chrome-git-admins                   	mdb/chrome-git-admins
 mdb:chrome-troopers                     	mdb/chrome-troopers
 mdb:chromeos-ci-eng                     	mdb/chromeos-ci-eng
 mdb:chromeos-ci-oncalls                 	mdb/chromeos-ci-oncalls
