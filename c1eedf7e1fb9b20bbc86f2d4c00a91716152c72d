@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "942b0eb6_99266bf3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1390635
+      },
+      "writtenOn": "2022-09-07T15:43:51Z",
+      "side": 1,
+      "message": "I still see bluetooth-next failing in the build, which does not make sense. Trying CQ+2 one more time to be sure. ",
+      "revId": "c1eedf7e1fb9b20bbc86f2d4c00a91716152c72d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
