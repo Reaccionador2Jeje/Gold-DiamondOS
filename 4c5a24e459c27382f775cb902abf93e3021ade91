@@ -33,6 +33,23 @@
       "message": "FYI - Alex\n\nCC Martin who may have some historical context.",
       "revId": "4c5a24e459c27382f775cb902abf93e3021ade91",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c81171df_18024c26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1265046
+      },
+      "writtenOn": "2022-11-24T04:42:41Z",
+      "side": 1,
+      "message": "Sorry, I got the CQ error:\n\nChanges must be made in manifest-internal: DIR_METADATA, README.md, _kernel_upstream.xml, _remotes.xml, codesearch-chromiumos.xml, full.xml\n\nIt looks like the full.xml should be from the external_full.xml and we can\u0027t change this file directly? https://source.corp.google.com/h/chromium/chromiumos/codesearch/+/main:infra/recipes/recipe_modules/cros_source/api.py;l\u003d978?q\u003d%22Changes%20must%20be%20made%20in%20manifest-internal%22\n\nIf so, why the public full.xml is not synced?",
+      "revId": "4c5a24e459c27382f775cb902abf93e3021ade91",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
