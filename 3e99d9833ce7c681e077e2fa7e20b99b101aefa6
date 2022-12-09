@@ -16,6 +16,24 @@
       "message": "CrOS Sheriff here.\n\n```\nChanges must be made in manifest-internal: DIR_METADATA, README.md, _kernel_upstream.xml, _remotes.xml, codesearch-chromiumos.xml, full.xml\n```\n\nI don\u0027t think this failure is from CQ problems but more likely the CL itself.",
       "revId": "3e99d9833ce7c681e077e2fa7e20b99b101aefa6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e2d3ff5b_40c4c6b1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1532377
+      },
+      "writtenOn": "2022-12-09T15:07:00Z",
+      "side": 1,
+      "message": "That is very likely. I have 3 other CLs removing relevant code, see bottom, and I believe this implies once the updates to those (include manifest-internal/full.xml) are landed, this should pass. I reran the tests this morning to double-check that it was indeed this issue and not a CQ issue as I\u0027ve been warned of the flakiness of CrOS.\n\nCLs removing relevant code:\n\nhttps://chrome-internal-review.googlesource.com/c/chromeos/manifest-internal/+/5161968?attempt\u003d1\u0026checksRunsSelected\u003dtest-manifest\u0026tab\u003dchecks\nhttps://chromium-review.googlesource.com/c/chromiumos/platform/libva-fake-driver/+/4070724?tab\u003dchecks\nhttps://chromium-review.googlesource.com/c/chromiumos/overlays/chromiumos-overlay/+/4070624?attempt\u003d3\u0026tab\u003dchecks",
+      "parentUuid": "9a3b7b74_d7e72cc8",
+      "revId": "3e99d9833ce7c681e077e2fa7e20b99b101aefa6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
