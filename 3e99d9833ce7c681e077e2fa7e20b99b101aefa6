@@ -52,6 +52,23 @@
       "parentUuid": "e2d3ff5b_40c4c6b1",
       "revId": "3e99d9833ce7c681e077e2fa7e20b99b101aefa6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2e2013a_a97aebe9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1532377
+      },
+      "writtenOn": "2022-12-11T18:11:27Z",
+      "side": 1,
+      "message": "It appears removing this entry from full.xml in manifest-internal automatically removed this one, so I\u0027m abandoning this change as it does not appear to be needed.\n\nHere a link showing it is gone from full.xml in manifest (external):\nhttps://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:manifest/full.xml;l\u003d167-170",
+      "revId": "3e99d9833ce7c681e077e2fa7e20b99b101aefa6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
