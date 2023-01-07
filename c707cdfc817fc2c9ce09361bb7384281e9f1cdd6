@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "280f6de4_665bfd45",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1160139
+      },
+      "writtenOn": "2023-01-07T01:04:08Z",
+      "side": 1,
+      "message": "Based on comment from crbug.com/1405529#c3, propagating the entries manually.",
+      "revId": "c707cdfc817fc2c9ce09361bb7384281e9f1cdd6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
