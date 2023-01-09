@@ -33,6 +33,23 @@
       "message": "Per https://crbug.com/1405529#c8 we can probably submit the change and bypassing CQ.\n\nBut we\u0027d need owners approval, though.\n\nThanks.",
       "revId": "c707cdfc817fc2c9ce09361bb7384281e9f1cdd6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "021de0f2_7abe38b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474888
+      },
+      "writtenOn": "2023-01-09T20:36:30Z",
+      "side": 1,
+      "message": "do you have a link to the corresponding change to internal manifest?\nif it is https://chrome-internal-review.googlesource.com/c/chromeos/manifest-internal/+/4575993, then it seems to miss `revision` field, while this CL has it",
+      "revId": "c707cdfc817fc2c9ce09361bb7384281e9f1cdd6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
