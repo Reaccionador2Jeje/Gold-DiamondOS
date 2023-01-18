@@ -16,6 +16,23 @@
       "message": "Used `--no-verify` to bypass the no full.xml change hook.",
       "revId": "c5ecb47c0d53747f01b68c720fdd3ce2e228b528",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f008c2db_e0cd198d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1516607
+      },
+      "writtenOn": "2023-01-18T19:54:11Z",
+      "side": 1,
+      "message": "Pretty sure CQ will block this change to manifests and this CL will need to be chumped, but let\u0027s double check.",
+      "revId": "c5ecb47c0d53747f01b68c720fdd3ce2e228b528",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
