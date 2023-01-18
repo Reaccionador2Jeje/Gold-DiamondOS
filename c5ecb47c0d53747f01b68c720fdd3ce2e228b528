@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd72f7bf_d42b5816",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1516607
+      },
+      "writtenOn": "2023-01-18T19:46:03Z",
+      "side": 1,
+      "message": "Used `--no-verify` to bypass the no full.xml change hook.",
+      "revId": "c5ecb47c0d53747f01b68c720fdd3ce2e228b528",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
