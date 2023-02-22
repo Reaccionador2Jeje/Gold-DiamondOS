@@ -16,6 +16,24 @@
       "message": "Do I need to chump this?",
       "revId": "945082877bd3b78ebd8c12d506b464502144efca",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ff0ff6f_48a718eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1516607
+      },
+      "writtenOn": "2023-02-22T17:06:50Z",
+      "side": 1,
+      "message": "Yes, you\u0027ll need to chump. Changes to manifest/ are disallowed. In this case, annealing (which typically takes care of this) does not run on branches, so due to the change in uwb from internal to external, a direct change is needed to apply the change to the public manifest.",
+      "parentUuid": "b83085e7_10748fc3",
+      "revId": "945082877bd3b78ebd8c12d506b464502144efca",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
