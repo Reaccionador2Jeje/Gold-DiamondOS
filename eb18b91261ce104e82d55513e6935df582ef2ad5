@@ -16,6 +16,23 @@
       "message": "Seems the bot will not sync from manifest-internal for firmware branch. \nManually submit this patch to add the new zephyr/picolibc repo for nissa firmware branch.",
       "revId": "eb18b91261ce104e82d55513e6935df582ef2ad5",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70473aba_8821cf81",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1361259
+      },
+      "writtenOn": "2023-10-16T22:27:12Z",
+      "side": 1,
+      "message": "https://crbug.com/1405529#c8 suggests this kind of CQ failure (\"Changes must be made in manifest-internal\") should be ignored and this change should bypass CQ.",
+      "revId": "eb18b91261ce104e82d55513e6935df582ef2ad5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
