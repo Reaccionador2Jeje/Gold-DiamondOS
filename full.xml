@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+src/third_party/zephyr/picolibc<?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <include name="_remotes.xml" />
   <default
@@ -12,7 +12,7 @@
            name="chromiumos/repohooks"
            groups="minilayout,paygen,firmware,buildtools,labtools,crosvm" revision="refs/heads/firmware-corsola-15194.B" />
   <repo-hooks in-project="chromiumos/repohooks"
-              enabled-list="pre-upload" />
+              enabled-list="pre-upload" />src/third_party/zephyr/picolibc
   <project path="chromite"
            name="chromiumos/chromite"
            groups="minilayout,paygen,firmware,buildtools,chromeos-admin,labtools,sysmon,devserver,crosvm" revision="refs/heads/firmware-corsola-15194.B">
@@ -678,6 +678,9 @@
   <project path="src/third_party/zephyr/nanopb"
            name="chromiumos/third_party/zephyr/nanopb"
            groups="firmware,zephyr" revision="refs/heads/firmware-corsola-15194.B" />
+  <project path="src/third_party/zephyr/picolibc"
+           name="chromiumos/third_party/zephyr/picolibc"
+           groups="firmware,zephyr,fwsdk" revision="refs/heads/firmware-corsola-15194.B" />
 
   <!-- Chromium repositories.
        We try to check out repos under src/chromium/ using the same layout as a
