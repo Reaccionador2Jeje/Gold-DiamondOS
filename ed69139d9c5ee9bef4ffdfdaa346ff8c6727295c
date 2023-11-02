@@ -16,6 +16,24 @@
       "message": "Got permission for chump in after check with sheriff.\nIt\u0027s the same fail as crrev/c/4938155 did.",
       "revId": "ed69139d9c5ee9bef4ffdfdaa346ff8c6727295c",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "43ea226c_4e7775e9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1525237
+      },
+      "writtenOn": "2023-11-02T05:45:34Z",
+      "side": 1,
+      "message": "```\nChanges must be made in manifest-internal: DIR_METADATA, README.md, _kernel_upstream.xml, _remotes.xml, _toolchain.xml, codesearch-chromiumos.xml, full.xml\n```",
+      "parentUuid": "06c07fbf_a0c3282f",
+      "revId": "ed69139d9c5ee9bef4ffdfdaa346ff8c6727295c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
