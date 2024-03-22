@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1066ef79_2fc46150",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2024-03-22T20:02:01Z",
+      "side": 0,
+      "message": "I think I remember commenting on this when we added it to the manifest, but we should ensure that Pigweed changes get tested in our CQ if we\u0027re blindly going to pull in their `main` branch.\n\nI.e., it\u0027s not safe to list `refs/heads/upstream/main` here, but you should list a pin (like your CL changes to), or use copybot instead.",
+      "range": {
+        "startLine": 665,
+        "startChar": 21,
+        "endLine": 665,
+        "endChar": 45
+      },
+      "revId": "a73a8b05e57503eeb0a9eb7397f577a3ed703af0",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8a69609_4ba0f319",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1330845
+      },
+      "writtenOn": "2024-03-22T20:02:01Z",
+      "side": 1,
+      "message": "Changes to the external manifest are automatically overwritten with the contents from the internal manifest.  Send your change to the internal manifest instead.",
+      "revId": "846d43f8a7e0b096e9f1779f63cd4f8de5553165",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
