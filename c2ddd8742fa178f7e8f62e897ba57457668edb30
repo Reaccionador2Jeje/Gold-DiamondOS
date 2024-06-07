@@ -52,6 +52,24 @@
       "parentUuid": "c778aecb_a31135fd",
       "revId": "c2ddd8742fa178f7e8f62e897ba57457668edb30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4719a0c_e178bd52",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1531958
+      },
+      "writtenOn": "2024-06-07T23:47:13Z",
+      "side": 1,
+      "message": "LTS kernels have picked up the right branch as pointed by the manifest-internal change. I don\u0027t think this change is needed.\n\nEven if the change is needed (Navil, please guide) as per b/187795758#comment3, we need to chump it.",
+      "parentUuid": "c778aecb_a31135fd",
+      "revId": "c2ddd8742fa178f7e8f62e897ba57457668edb30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
