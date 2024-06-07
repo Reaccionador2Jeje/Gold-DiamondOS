@@ -34,6 +34,24 @@
       "parentUuid": "abfe685f_5e50ea00",
       "revId": "c2ddd8742fa178f7e8f62e897ba57457668edb30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "78904e08_7c575b88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1146659
+      },
+      "writtenOn": "2024-06-07T23:46:25Z",
+      "side": 1,
+      "message": "... but that bug is more than three years old and it looks like it is still not fixed.",
+      "parentUuid": "c778aecb_a31135fd",
+      "revId": "c2ddd8742fa178f7e8f62e897ba57457668edb30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
