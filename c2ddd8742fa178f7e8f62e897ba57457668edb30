@@ -88,6 +88,23 @@
       "parentUuid": "f4719a0c_e178bd52",
       "revId": "c2ddd8742fa178f7e8f62e897ba57457668edb30",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e210e5e3_149ce815",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1355298
+      },
+      "writtenOn": "2024-06-10T17:10:12Z",
+      "side": 1,
+      "message": "LGTM. The checks is for ToT where automatic syncing is still ongoing.",
+      "revId": "c2ddd8742fa178f7e8f62e897ba57457668edb30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
