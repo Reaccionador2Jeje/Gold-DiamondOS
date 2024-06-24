@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12f7e112_c2ee2b3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1477752
+      },
+      "writtenOn": "2024-06-24T07:30:34Z",
+      "side": 1,
+      "message": "```\nChanges must be made in manifest-internal: DIR_METADATA, README.md, _kernel_upstream.xml, _remotes.xml, _toolchain.xml, codesearch-chromiumos.xml, full.xml\n```\nb/40252358#comment9, this is curent limitation for firmware branches, we can just upload submit the CL.",
+      "revId": "e7d49afff842f98e67adf04f53dc7ebd1c4b81e5",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
