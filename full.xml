@@ -209,33 +209,15 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            name="chromiumos/platform/redaction_tool" revision="refs/heads/firmware-android-15949.B" />
   <!-- EC-based release firmware.
        See http://go/cros-fingerprint-firmware-branching-and-signing -->
-  <project path="src/platform/release-firmware/fpmcu-bloonchipper"
-           name="chromiumos/platform/ec"
-           revision="eba1cc54781aeb274598a95d47bbd0c4e712a256"
-           groups="firmware">
-    <annotation name="branch-mode" value="pin" />
-  </project>
   <project path="src/platform/release-firmware/fpmcu-bloonchipper/ec"
            name="chromiumos/platform/ec"
            revision="eba1cc54781aeb274598a95d47bbd0c4e712a256"
            groups="firmware">
     <annotation name="branch-mode" value="pin" />
   </project>
-  <project path="src/platform/release-firmware/fpmcu-dartmonkey"
-           name="chromiumos/platform/ec"
-           revision="bed40244d96f69f71e523cbb839b147b39569118"
-           groups="firmware">
-    <annotation name="branch-mode" value="pin" />
-  </project>
   <project path="src/platform/release-firmware/fpmcu-dartmonkey/ec"
            name="chromiumos/platform/ec"
            revision="bed40244d96f69f71e523cbb839b147b39569118"
-           groups="firmware">
-    <annotation name="branch-mode" value="pin" />
-  </project>
-  <project path="src/platform/release-firmware/fpmcu-helipilot"
-           name="chromiumos/platform/ec"
-           revision="25e6d0e5f357d0b82927b5b8f9e6c75eb022e86b"
            groups="firmware">
     <annotation name="branch-mode" value="pin" />
   </project>
