@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57a66e94_17ceabaa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1531958
+      },
+      "writtenOn": "2024-07-31T20:09:34Z",
+      "side": 1,
+      "message": "We wud probably have to chump it like crrev/c/5607312.",
+      "revId": "33e757152e6ba3f867dc70bf89069cd815762cb2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
