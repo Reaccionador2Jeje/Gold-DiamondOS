@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4a201c5_9b631a0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1477752
+      },
+      "writtenOn": "2024-08-14T07:12:50Z",
+      "side": 1,
+      "message": "From b/b/40252358#comment9, it\u0027s expected to fail the CQ, we can bypass the CQ and submit the patch.",
+      "revId": "85ab6ae72b064b2fe427e3f19e7458e96a506a30",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
