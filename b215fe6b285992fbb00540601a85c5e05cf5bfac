@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcae35c0_19d09a55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1531958
+      },
+      "writtenOn": "2024-09-06T23:40:50Z",
+      "side": 1,
+      "message": "see comments in crrev/c/5607312 for the rationale behind chumping.",
+      "revId": "b215fe6b285992fbb00540601a85c5e05cf5bfac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
