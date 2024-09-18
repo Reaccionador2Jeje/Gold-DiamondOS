@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b596ce00_76789a5b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1477752
+      },
+      "writtenOn": "2024-09-18T13:14:13Z",
+      "side": 1,
+      "message": "From b/b/40252358#comment9, it\u0027s expected to fail the CQ, we can bypass the CQ and submit the patch.\n\nFor validation, we may need to use local build to verify.",
+      "revId": "6e1a4dd0f32721becfe5c465608fdf5c1e1b03d2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
