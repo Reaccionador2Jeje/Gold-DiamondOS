@@ -572,7 +572,7 @@
            groups="notdefault,touch-firmware-tests" revision="refs/heads/firmware-nissa-15217.B" />
   <project path="src/third_party/pigweed"
            name="external/pigweed/pigweed/pigweed"
-           revision="d5dfbb13d9f1cdfa676257b2e5c160f1084b4d3e" />
+           revision="a9f055a32cc1ac0349a86455c28ea9d7440b4c79" />
   <project path="src/third_party/poly-updater"
            name="chromiumos/third_party/poly-updater" revision="refs/heads/firmware-nissa-15217.B" />
   <project path="src/third_party/portage-stable"
