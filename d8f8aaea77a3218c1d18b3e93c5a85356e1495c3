@@ -16,6 +16,23 @@
       "message": "We also need to do the same for the internal manifest.",
       "revId": "d8f8aaea77a3218c1d18b3e93c5a85356e1495c3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71274716_97f7df04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1353551
+      },
+      "writtenOn": "2025-03-13T16:02:21Z",
+      "side": 1,
+      "message": "Per b/395493330#comment5, I think we need to chump this. CQ won\u0027t work.",
+      "revId": "d8f8aaea77a3218c1d18b3e93c5a85356e1495c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
