@@ -33,6 +33,24 @@
       "message": "Per b/395493330#comment5, I think we need to chump this. CQ won\u0027t work.",
       "revId": "d8f8aaea77a3218c1d18b3e93c5a85356e1495c3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a568216_5821e89b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1531147
+      },
+      "writtenOn": "2025-03-13T16:32:23Z",
+      "side": 1,
+      "message": "Thanks, did this in a rush.  This CL should be synced automatically.  Abandonding for now, but I\u0027ll restore if that doesn\u0027t happen.",
+      "parentUuid": "c946e1ca_bfca29ca",
+      "revId": "d8f8aaea77a3218c1d18b3e93c5a85356e1495c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
