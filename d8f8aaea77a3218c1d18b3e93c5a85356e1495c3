@@ -51,6 +51,24 @@
       "parentUuid": "c946e1ca_bfca29ca",
       "revId": "d8f8aaea77a3218c1d18b3e93c5a85356e1495c3",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9d6b292_e4566795",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1353551
+      },
+      "writtenOn": "2025-03-13T16:47:08Z",
+      "side": 1,
+      "message": "@vapier said the public manifest gets auto-synced from the internal one only on the main branch. It\u0027d be good for non-googlers to build FW on this branch, so I\u0027d still prefer merging this (by chumping).",
+      "parentUuid": "3a568216_5821e89b",
+      "revId": "d8f8aaea77a3218c1d18b3e93c5a85356e1495c3",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
