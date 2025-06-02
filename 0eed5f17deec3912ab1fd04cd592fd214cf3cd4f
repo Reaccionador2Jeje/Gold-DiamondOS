@@ -16,6 +16,23 @@
       "message": "How do you generate this CL?  It may be useful to include that information in the commit message.",
       "revId": "0eed5f17deec3912ab1fd04cd592fd214cf3cd4f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9dfff2bc_82470f40",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2025-06-02T18:09:45Z",
+      "side": 1,
+      "message": "Is it wrong that we need an OWNER +2 when this is our own private branch?  Do we need to get this fixed?\n\nOne possible fix is to add ourselves to the owner, with the comment \"for private branches only\".  And then we just be googley ;)",
+      "revId": "0eed5f17deec3912ab1fd04cd592fd214cf3cd4f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
