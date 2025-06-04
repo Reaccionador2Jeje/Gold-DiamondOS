@@ -16,6 +16,24 @@
       "message": "Sorry I\u0027m a bit confused -- shouldn\u0027t we sync the other way around? That is, copy public manifest to internal?",
       "revId": "77792aca70fc1a5a2f9dee744f234206fe4cc3af",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d57e8dc1_e9ed48c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1531147
+      },
+      "writtenOn": "2025-06-04T21:47:57Z",
+      "side": 1,
+      "message": "No, changes should always be made in the manifest-internal repo.  Normally then a bot would copy it to the manifest repo, the bot isn\u0027t doing that on our branches, so we need to do it manually.  It won\u0027t pass CQ, so we\u0027ll need to chump",
+      "parentUuid": "82d48676_33a3fe68",
+      "revId": "77792aca70fc1a5a2f9dee744f234206fe4cc3af",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
