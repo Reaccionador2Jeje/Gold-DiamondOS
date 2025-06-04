@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82d48676_33a3fe68",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1160139
+      },
+      "writtenOn": "2025-06-04T20:53:46Z",
+      "side": 1,
+      "message": "Sorry I\u0027m a bit confused -- shouldn\u0027t we sync the other way around? That is, copy public manifest to internal?",
+      "revId": "77792aca70fc1a5a2f9dee744f234206fe4cc3af",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
