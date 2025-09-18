@@ -369,7 +369,7 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            groups="firmware" />
   <project path="src/third_party/breakpad"
            name="breakpad/breakpad"
-           revision="85bae784aa5fb59ba63e230a934e7dcc0e00b810" />  <!-- autoroll:breakpad -->
+           revision="baa562ba435b01bf887ee71427256c40da7dcc49" />  <!-- autoroll:breakpad -->
   <project path="src/third_party/canon-sane-backend"
            name="chromiumos/third_party/canon-sane-backend" />
   <project path="src/third_party/cbootimage"
