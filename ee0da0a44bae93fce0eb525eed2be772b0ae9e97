@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b58d296_ff0f03f1",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 718,
+      "author": {
+        "id": 1270601
+      },
+      "writtenOn": "2026-02-18T16:00:16Z",
+      "side": 1,
+      "message": "https://chromium.googlesource.com/chromiumos/manifest/+/main/full.xml#787 has the `groups` tag.\n\n```suggestion\n  \u003cproject path\u003d\"src/aosp/external/avb\"\n           remote\u003d\"aosp\"\n           name\u003d\"platform/external/avb\"\n           revision\u003d\"0e55aeca367c80a0b8570535b4e50e18897eed9d\"\n           groups\u003d\"firmware,fwsdk\" /\u003e\n```",
+      "range": {
+        "startLine": 715,
+        "startChar": 0,
+        "endLine": 718,
+        "endChar": 65
+      },
+      "revId": "ee0da0a44bae93fce0eb525eed2be772b0ae9e97",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
