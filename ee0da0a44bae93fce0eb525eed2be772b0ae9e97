@@ -22,6 +22,30 @@
       },
       "revId": "ee0da0a44bae93fce0eb525eed2be772b0ae9e97",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ea49e71_94916d7c",
+        "filename": "full.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 718,
+      "author": {
+        "id": 4637586
+      },
+      "writtenOn": "2026-02-19T09:29:07Z",
+      "side": 1,
+      "message": "Thanks, added the groups.",
+      "parentUuid": "4b58d296_ff0f03f1",
+      "range": {
+        "startLine": 715,
+        "startChar": 0,
+        "endLine": 718,
+        "endChar": 65
+      },
+      "revId": "ee0da0a44bae93fce0eb525eed2be772b0ae9e97",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
