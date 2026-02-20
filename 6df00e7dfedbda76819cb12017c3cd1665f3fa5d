@@ -51,6 +51,24 @@
       "message": "Hrmm, is the firmware-cq-orchestrator broken?",
       "revId": "6df00e7dfedbda76819cb12017c3cd1665f3fa5d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da0207a0_a265c271",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4637586
+      },
+      "writtenOn": "2026-02-20T10:15:57Z",
+      "side": 1,
+      "message": "Seems to be.",
+      "parentUuid": "af833de9_6d534be9",
+      "revId": "6df00e7dfedbda76819cb12017c3cd1665f3fa5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
