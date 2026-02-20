@@ -87,6 +87,23 @@
       "parentUuid": "da0207a0_a265c271",
       "revId": "6df00e7dfedbda76819cb12017c3cd1665f3fa5d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03e78e44_521a1942",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1270601
+      },
+      "writtenOn": "2026-02-20T16:03:32Z",
+      "side": 1,
+      "message": "Hrmm, the CQ is saying: `Changes must be made in manifest-internal: DIR_METADATA, README.md, _kernel_upstream.xml, _remotes.xml, _toolchain.xml, codesearch-chromiumos.xml, full.xml`\n\nThe change already exists in the `manifest-internal` branch: https://chrome-internal.googlesource.com/chromeos/manifest-internal/+/refs/heads/firmware-android-brya-14505.885.B/full.xml#714\n\nDid the manifest sync fail for some reason?\n\nShould we just chump this CL?",
+      "revId": "6df00e7dfedbda76819cb12017c3cd1665f3fa5d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
