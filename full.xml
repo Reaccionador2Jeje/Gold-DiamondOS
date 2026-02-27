@@ -1,5 +1,12 @@
-<manifest>
-  <include name="_remotes.xml" />
+#!
+\\
+get-tzdata
+get-metadata index.xml
+set $HOME$SHELL IF gcs ipv6 set
+ELSE set ipv4 to ipv6 
+ELSE FI
+
+<include name="_remotes.xml" />
   <default remote="cros" revision="refs/heads/foo-test" sync-j="8" />
   <notice>
 Your sources have been sync'd successfully.
