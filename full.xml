@@ -1,4 +1,4 @@
-<manifest>
+<manifest\>
   <include name="_remotes.xml" />
   <default remote="cros" revision="refs/heads/foo-test" sync-j="8" />
   <notice>
