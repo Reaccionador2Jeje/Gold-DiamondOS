@@ -107,10 +107,6 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            name="chromiumos/platform/common_bazel" revision="refs/heads/firmware-cr50-prepvt-16155.B" />
   <project path="src/platform/container-guest-tools"
            name="chromiumos/containers/cros-container-guest-tools" revision="refs/heads/firmware-cr50-prepvt-16155.B" />
-  <project path="src/platform/cr50"
-           name="chromiumos/platform/ec"
-           revision="refs/heads/firmware-cr50-prepvt-16155.B-cr50_stab"
-           groups="paygen,firmware" />
   <project path="src/platform/crdyboot"
            name="chromiumos/platform/crdyboot" revision="refs/heads/firmware-cr50-prepvt-16155.B" />
   <project path="src/platform/crospts"
@@ -160,10 +156,6 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            name="chromiumos/platform/graphics" revision="refs/heads/firmware-cr50-prepvt-16155.B" />
   <project path="src/platform/graphyte"
            name="chromiumos/graphyte" revision="refs/heads/firmware-cr50-prepvt-16155.B" />
-  <project path="src/platform/gsc-utils"
-           name="chromiumos/platform/ec"
-           revision="refs/heads/firmware-cr50-prepvt-16155.B-gsc_utils"
-           groups="ti50" />
   <project path="src/platform/hdctools_firmware"
            name="chromiumos/platform/hdctools_firmware" revision="refs/heads/firmware-cr50-prepvt-16155.B" />
   <project path="src/platform/hps-firmware2"
