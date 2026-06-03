@@ -447,7 +447,7 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            revision="refs/heads/chromeos-5.54" />
   <project path="src/third_party/boringssl"
            name="external/gob/boringssl/boringssl"
-           revision="3e89a7e8db8139db356b892ca9993172346c80cf"
+           revision="0ef36ca7bce0b1b1a63dc07775a4f3d4f49efd73"
            groups="firmware" />
   <project path="src/third_party/breakpad"
            name="breakpad/breakpad"
