@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33da1f4a_f81feb8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2026-07-22T21:14:33Z",
+      "side": 1,
+      "message": "this file is synced from the internal project and must not be modified",
+      "revId": "70b19c3ec5ac1ed3056080c6e26ae9b0fd704313",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
