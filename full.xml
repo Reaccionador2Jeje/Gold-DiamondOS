@@ -886,12 +886,6 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            name="platform/external/puffin"
            revision="refs/heads/master"
            groups="paygen" />
-  <project path="src/aosp/external/uwb/local"
-           name="aosp/platform/external/uwb"
-           revision="bd1726205e818ebd52e0cf6ca273e0608cdc998d" />
-  <project path="src/aosp/external/uwb/upstream"
-           name="aosp/platform/external/uwb"
-           revision="refs/heads/upstream/master" />
   <project path="src/aosp/frameworks/ml"
            name="aosp/platform/frameworks/ml" />
   <project path="src/aosp/frameworks/native"
@@ -906,8 +900,6 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
   <project path="src/aosp/hardware/interfaces/neuralnetworks"
            name="aosp/platform/hardware/interfaces/neuralnetworks"
            revision="refs/heads/master" />
-  <project path="src/aosp/hardware/nxp/uwb"
-           name="aosp/platform/hardware/nxp/uwb" />
   <project path="src/aosp/packages/modules/Bluetooth/local"
            name="aosp/platform/packages/modules/Bluetooth"
            groups="notdefault,bluetooth,bazel" />
