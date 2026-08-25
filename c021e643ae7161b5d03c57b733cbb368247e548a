@@ -16,6 +16,24 @@
       "message": "CLs for reference:\n\nInternal Main branch:\nhttps://chrome-internal-review.git.corp.google.com/c/chromeos/manifest-internal/+/9613316\n\nPublic Main branch:\nhttps://chromium.googlesource.com/chromiumos/manifest/+/4ac1def7e5a40c240ad0601e4420f21233434b94%5E%21/#F0\n\nInternal firmware branch:\nhttps://chrome-internal-review.git.corp.google.com/c/chromeos/manifest-internal/+/9618475\n\nPublic FW branch:\nDue to `b/40252358: Not sync\u0027ing full.xml on firmware branch?`, we need this CL to sync the manifests manually.",
       "revId": "c021e643ae7161b5d03c57b733cbb368247e548a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a501fa9_74aab406",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381658
+      },
+      "writtenOn": "2026-08-25T03:31:11Z",
+      "side": 1,
+      "message": "Sorry, I mixed up the CL links for the internal main branch and the internal firmware branch above. Here is the corrected update:\n\nInternal main branch: https://chrome-internal-review.git.corp.google.com/c/chromeos/manifest-internal/+/9618475\nPublic main branch (auto-synced): https://chromium.googlesource.com/chromiumos/manifest/+/4ac1def7e5a40c240ad0601e4420f21233434b94%5E%21/#F0\n\nInternal firmware branch: https://chrome-internal-review.git.corp.google.com/c/chromeos/manifest-internal/+/9613316\nPublic firmware branch: Due to b/40252358 (Not sync\u0027ing full.xml on firmware branch?), we need crrev/c/8282284 to manually sync the manifests.",
+      "parentUuid": "05398c6f_6ea81070",
+      "revId": "c021e643ae7161b5d03c57b733cbb368247e548a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
