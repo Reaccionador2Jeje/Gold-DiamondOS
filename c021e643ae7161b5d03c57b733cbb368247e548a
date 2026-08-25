@@ -34,6 +34,24 @@
       "parentUuid": "05398c6f_6ea81070",
       "revId": "c021e643ae7161b5d03c57b733cbb368247e548a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ccb72979_2a66f3d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1381658
+      },
+      "writtenOn": "2026-08-25T03:55:46Z",
+      "side": 1,
+      "message": "CQ failed: \nChanges must be made in manifest-internal: DIR_METADATA, README.md, _kernel_upstream.xml, _remotes.xml, _toolchain.xml, codesearch-chromiumos.xml, full.xml\n\nWe still have to submit the change and bypassing CQ.\n(like crrev/c/4143991 and b/40252358)\n\nBut we\u0027d need owners approval.",
+      "parentUuid": "6a501fa9_74aab406",
+      "revId": "c021e643ae7161b5d03c57b733cbb368247e548a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
