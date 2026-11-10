@@ -19,7 +19,7 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
               enabled-list="pre-upload" />
   <project path="chromite"
            name="chromiumos/chromite"
-           groups="minilayout,paygen,firmware,buildtools,chromeos-admin,labtools,sysmon,devserver,crosvm,fwsdk,ti50">
+           groups="minilayout,paygen,firmware,buildtools,chromeos-admin,labtools,sysmon,devserver,crosvm,fwsdk,ti50,qualbot">
     <copyfile src="AUTHORS" dest="AUTHORS" />
     <copyfile src="LICENSE" dest="LICENSE" />
   </project>
@@ -38,10 +38,11 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
   <project path="infra/proto_branched"
            name="chromiumos/infra/proto" />
   <project path="manifest"
-           name="chromiumos/manifest" />
+           name="chromiumos/manifest"
+           groups="qualbot" />
   <project path="src/config"
            name="chromiumos/config"
-           groups="paygen,config,partner-config" />
+           groups="paygen,config,partner-config,qualbot" />
   <project path="src/overlays"
            name="chromiumos/overlays/board-overlays"
            groups="minilayout,paygen,firmware" />
@@ -981,7 +982,8 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
     <annotation name="branch-mode" value="tot" />
   </project>
   <project path="infra/proto"
-           name="chromiumos/infra/proto">
+           name="chromiumos/infra/proto"
+           groups="qualbot">
     <annotation name="branch-mode" value="tot" />
   </project>
   <project path="infra/recipes"
